@@ -7,6 +7,7 @@ const ALLOWED_ORIGINS = [
   'http://localhost:5173',
   'http://localhost:3000',
   'http://127.0.0.1:5173',
+  'https://pro-riddler.vercel.app',
 ];
 
 // Dev tunnel pattern (VS Code devtunnels.ms + GitHub Codespaces + Gitpod)
@@ -16,9 +17,17 @@ const DEV_TUNNEL_PATTERNS = [
   /^https:\/\/[a-z0-9-]+\.gitpod\.io$/,                     // Gitpod
 ];
 
-// Production origins from env
-if (env.clientUrl && !ALLOWED_ORIGINS.includes(env.clientUrl)) {
-  ALLOWED_ORIGINS.push(env.clientUrl);
+// Vercel deployment URLs (production + preview deployments)
+const VERCEL_PATTERNS = [
+  /^https:\/\/[a-z0-9-]+\.vercel\.app$/,
+];
+
+// Production origins from env (strip trailing slash if present)
+if (env.clientUrl) {
+  const normalizedClientUrl = env.clientUrl.replace(/\/+$/, '');
+  if (!ALLOWED_ORIGINS.includes(normalizedClientUrl)) {
+    ALLOWED_ORIGINS.push(normalizedClientUrl);
+  }
 }
 
 const isAllowedOrigin = (origin) => {
@@ -27,6 +36,11 @@ const isAllowedOrigin = (origin) => {
 
   // Check static list
   if (ALLOWED_ORIGINS.includes(origin)) return true;
+
+  // Allow any Vercel deployment URL
+  for (const pattern of VERCEL_PATTERNS) {
+    if (pattern.test(origin)) return true;
+  }
 
   // In development: allow dev tunnel patterns
   if (!env.isProd) {
