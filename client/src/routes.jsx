@@ -50,16 +50,16 @@ const AdminSubjects         = lazy(() => import('@/Pages/admin/AdminSubjects'));
 const AdminQuestionReports  = lazy(() => import('@/Pages/admin/AdminQuestionReports'));
 
 // ── Teacher pages ────────────────────────────────────────────────
-// CRITICAL: uppercase T in Teacher folder — matches actual file system
-const TeacherDashboard   = lazy(() => import('@/Pages/Teacher/TeacherDashboard'));
-const TeacherStudents    = lazy(() => import('@/Pages/Teacher/TeacherStudents'));
-const TeacherInvite      = lazy(() => import('@/Pages/Teacher/TeacherInvite'));
-const TeacherAssignments = lazy(() => import('@/Pages/Teacher/TeacherAssignments'));
-const AssignmentCreate   = lazy(() => import('@/Pages/Teacher/AssignmentCreate'));
-const AssignmentDetail   = lazy(() => import('@/Pages/Teacher/AssignmentDetail'));
+// ── Teacher pages ────────────────────────────────────────────────
+const TeacherDashboard   = lazy(() => import('@/Pages/teacher/TeacherDashboard'));
+const TeacherStudents    = lazy(() => import('@/Pages/teacher/TeacherStudents'));
+const TeacherInvite      = lazy(() => import('@/Pages/teacher/TeacherInvite'));
+const TeacherAssignments = lazy(() => import('@/Pages/teacher/TeacherAssignments'));
+const AssignmentCreate   = lazy(() => import('@/Pages/teacher/AssignmentCreate'));
+const AssignmentDetail   = lazy(() => import('@/Pages/teacher/AssignmentDetail'));
 
 // ── v12 NEW: Teacher Question Manager ────────────────────────────
-const TeacherQuestionManager = lazy(() => import('@/Pages/Teacher/TeacherQuestionManager'));
+const TeacherQuestionManager = lazy(() => import('@/Pages/teacher/TeacherQuestionManager'));
 
 // ── Class Group pages ────────────────────────────────────────────
 const TeacherClasses = lazy(() => import('@/Pages/teacher/classes/TeacherClasses'));
