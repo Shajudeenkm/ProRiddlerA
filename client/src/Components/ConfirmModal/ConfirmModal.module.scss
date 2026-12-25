@@ -1,0 +1,168 @@
+// client/src/Components/ConfirmModal/ConfirmModal.module.scss
+
+@use '@/styles/variables' as v;
+
+/* ─── Backdrop ────────────────────────────────────────────── */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(3, 13, 71, 0.55);
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+/* ─── Modal ───────────────────────────────────────────────── */
+.modal {
+  background: var(--color-card);
+  border-radius: v.$radius-lg;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+/* ─── Icon strip ──────────────────────────────────────────── */
+.iconStrip {
+  padding: 28px 0 12px;
+  display: flex;
+  justify-content: center;
+}
+
+.iconCircle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+
+  &.danger {
+    background: rgba(220, 53, 69, 0.1);
+    color: v.$color-error;
+  }
+
+  &.warning {
+    background: rgba(242, 177, 21, 0.12);
+    color: #b58500;
+  }
+
+  &.info {
+    background: rgba(8, 19, 92, 0.08);
+    color: v.$color-secondary;
+  }
+}
+
+/* ─── Body ────────────────────────────────────────────────── */
+.body {
+  padding: 8px 32px 20px;
+  text-align: center;
+
+  @media (max-width: v.$bp-sm) {
+    padding: 8px 20px 16px;
+  }
+}
+
+.title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0 0 8px;
+}
+
+.message {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ─── Footer ──────────────────────────────────────────────── */
+.footer {
+  display: flex;
+  gap: 10px;
+  padding: 16px 32px 28px;
+  justify-content: center;
+
+  @media (max-width: v.$bp-sm) {
+    padding: 12px 20px 24px;
+    flex-direction: column-reverse;
+  }
+}
+
+.cancelBtn {
+  flex: 1;
+  max-width: 160px;
+  padding: 11px 20px;
+  border: 1.5px solid var(--color-border);
+  border-radius: v.$radius-sm;
+  background: var(--color-card);
+  font-family: v.$font-primary;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: v.$transition;
+  min-height: 44px;
+
+  &:hover {
+    border-color: var(--color-text-muted);
+    color: var(--color-text);
+  }
+
+  @media (max-width: v.$bp-sm) {
+    max-width: 100%;
+  }
+}
+
+.confirmBtn {
+  flex: 1;
+  max-width: 160px;
+  padding: 11px 20px;
+  border: none;
+  border-radius: v.$radius-sm;
+  font-family: v.$font-primary;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  transition: v.$transition;
+  min-height: 44px;
+
+  &.danger {
+    background: v.$color-error;
+
+    &:hover:not(:disabled) {
+      background: #c82333;
+    }
+  }
+
+  &.warning {
+    background: v.$color-accent;
+    color: v.$color-dark;
+
+    &:hover:not(:disabled) {
+      background: #d9a10e;
+    }
+  }
+
+  &.info {
+    background: v.$color-secondary;
+
+    &:hover:not(:disabled) {
+      background: #061048;
+    }
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  @media (max-width: v.$bp-sm) {
+    max-width: 100%;
+  }
+}

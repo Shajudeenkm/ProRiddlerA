@@ -1,0 +1,792 @@
+// client/src/Pages/admin/UserManager.module.scss
+
+@use '@/styles/variables' as v;
+
+/* ─── Page Shell ─────────────────────────────────────────── */
+.page {
+  min-height: 100vh;
+  background: var(--color-bg-alt);
+  padding: 2rem;
+
+  @media (max-width: v.$bp-md) {
+    padding: 1rem;
+  }
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.backBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: none;
+  border: none;
+  color: var(--color-text);
+  font-family: v.$font-primary;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.4rem 0.8rem;
+  border-radius: v.$radius-sm;
+  transition: v.$transition;
+
+  &:hover {
+    background: v.$color-secondary;
+    color: #fff;
+  }
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0;
+
+  span {
+    color: v.$color-primary;
+  }
+}
+
+.totalBadge {
+  background: v.$color-secondary;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
+/* ─── Toolbar ─────────────────────────────────────────────── */
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+  background: var(--color-card);
+  padding: 1rem 1.25rem;
+  border-radius: v.$radius-md;
+  box-shadow: var(--shadow-sm);
+}
+
+.searchWrap {
+  position: relative;
+  flex: 1;
+  min-width: 200px;
+
+  svg {
+    position: absolute;
+    left: 0.75rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--color-text-muted);
+    font-size: 1rem;
+    pointer-events: none;
+  }
+}
+
+.searchInput {
+  width: 100%;
+  padding: 0.55rem 0.75rem 0.55rem 2.25rem;
+  border: 1.5px solid var(--color-border);
+  border-radius: v.$radius-sm;
+  font-family: v.$font-primary;
+  font-size: 0.875rem;
+  color: var(--color-text);
+  background: var(--color-input-bg);
+  transition: v.$transition;
+  box-sizing: border-box;
+
+  &:focus {
+    outline: none;
+    border-color: v.$color-secondary;
+    background: var(--color-card);
+  }
+
+  &::placeholder {
+    color: var(--color-text-muted);
+  }
+}
+
+.filterSelect {
+  padding: 0.55rem 0.75rem;
+  border: 1.5px solid var(--color-border);
+  border-radius: v.$radius-sm;
+  font-family: v.$font-primary;
+  font-size: 0.875rem;
+  color: var(--color-text);
+  background: var(--color-input-bg);
+  cursor: pointer;
+  min-width: 140px;
+  transition: v.$transition;
+
+  &:focus {
+    outline: none;
+    border-color: v.$color-secondary;
+  }
+}
+
+.clearBtn {
+  background: none;
+  border: 1.5px solid var(--color-border);
+  border-radius: v.$radius-sm;
+  padding: 0.5rem 0.9rem;
+  font-family: v.$font-primary;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: v.$transition;
+  white-space: nowrap;
+
+  &:hover {
+    border-color: v.$color-primary;
+    color: v.$color-primary;
+  }
+}
+
+/* ─── Table Card ──────────────────────────────────────────── */
+.tableCard {
+  background: var(--color-card);
+  border-radius: v.$radius-md;
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  background: v.$color-secondary;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.85rem 1rem;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 0.85rem 1rem;
+  font-size: 0.875rem;
+  color: var(--color-text);
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: middle;
+}
+
+.table tbody tr {
+  transition: background 0.15s;
+
+  &:hover {
+    background: var(--color-bg-alt);
+  }
+
+  &:last-child td {
+    border-bottom: none;
+  }
+
+  &.selfRow {
+    background: rgba(242, 177, 21, 0.06);
+
+    &:hover {
+      background: rgba(242, 177, 21, 0.1);
+    }
+  }
+}
+
+/* ─── User Cell ───────────────────────────────────────────── */
+.userCell {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: v.$color-secondary;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  text-transform: uppercase;
+}
+
+.userName {
+  font-weight: 600;
+  color: var(--color-text);
+  display: block;
+  line-height: 1.2;
+}
+
+.userEmail {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  display: block;
+}
+
+.youTag {
+  font-size: 0.68rem;
+  background: v.$color-accent;
+  color: v.$color-dark;
+  padding: 0.1rem 0.4rem;
+  border-radius: 999px;
+  font-weight: 700;
+  margin-left: 0.3rem;
+}
+
+/* ─── Role Badges ─────────────────────────────────────────── */
+.roleBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+
+  &.roleStudent {
+    background: #e8f5e9;
+    color: #2e7d32;
+  }
+
+  &.roleTeacher {
+    background: #e3f2fd;
+    color: #1565c0;
+  }
+
+  &.roleCollege {
+    background: #f3e5f5;
+    color: #6a1b9a;
+  }
+
+  &.roleAdmin {
+    background: #fce4ec;
+    color: #c62828;
+  }
+}
+
+/* ─── Status Badges ───────────────────────────────────────── */
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+
+  &.statusActive {
+    background: #e8f5e9;
+    color: #2e7d32;
+  }
+
+  &.statusInactive {
+    background: var(--color-bg-alt);
+    color: var(--color-text-muted);
+    border: 1px solid var(--color-border);
+  }
+
+  &.statusLocked {
+    background: #fff3e0;
+    color: #e65100;
+  }
+}
+
+.statusDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+/* ─── Date Cells ──────────────────────────────────────────── */
+.dateText {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.neverText {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  font-style: italic;
+  opacity: 0.5;
+}
+
+/* ─── Action Buttons ──────────────────────────────────────── */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.editBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: v.$radius-sm;
+  background: rgba(8, 19, 92, 0.08);
+  color: v.$color-secondary;
+  cursor: pointer;
+  transition: v.$transition;
+  font-size: 0.9rem;
+
+  &:hover:not(:disabled) {
+    background: v.$color-secondary;
+    color: #fff;
+  }
+
+  &:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+  }
+}
+
+.deleteBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: v.$radius-sm;
+  background: rgba(228, 26, 43, 0.08);
+  color: v.$color-primary;
+  cursor: pointer;
+  transition: v.$transition;
+  font-size: 0.9rem;
+
+  &:hover:not(:disabled) {
+    background: v.$color-primary;
+    color: #fff;
+  }
+
+  &:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+  }
+}
+
+/* ─── Empty / Loading States ──────────────────────────────── */
+.stateRow td {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--color-text-muted);
+}
+
+.spinner {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  border: 3px solid var(--color-border);
+  border-top-color: v.$color-secondary;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  margin-bottom: 0.5rem;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.emptyIcon {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.emptyText {
+  font-weight: 600;
+  color: var(--color-text);
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.emptySubtext {
+  font-size: 0.82rem;
+}
+
+/* ─── Pagination ──────────────────────────────────────────── */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  border-top: 1px solid var(--color-border);
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.pageInfo {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+.pageButtons {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.pageBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid var(--color-border);
+  border-radius: v.$radius-sm;
+  background: var(--color-card);
+  color: var(--color-text);
+  font-family: v.$font-primary;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: v.$transition;
+
+  &:hover:not(:disabled) {
+    background: v.$color-secondary;
+    color: #fff;
+    border-color: v.$color-secondary;
+  }
+
+  &.active {
+    background: v.$color-secondary;
+    color: #fff;
+    border-color: v.$color-secondary;
+  }
+
+  &:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+  }
+}
+
+/* ─── Modal Backdrop ──────────────────────────────────────── */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(3, 13, 71, 0.55);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+/* ─── Edit Modal ──────────────────────────────────────────── */
+.modal {
+  background: var(--color-card);
+  border-radius: v.$radius-lg;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 1.5rem;
+  background: v.$color-secondary;
+  color: #fff;
+}
+
+.modalTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.modalClose {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.3rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s;
+  padding: 0.2rem;
+
+  &:hover {
+    color: #fff;
+  }
+}
+
+.modalBody {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* ─── Modal User Info Strip ───────────────────────────────── */
+.modalUserInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  background: var(--color-bg-alt);
+  border-radius: v.$radius-md;
+}
+
+.modalAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: v.$color-secondary;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.modalUserName {
+  font-weight: 700;
+  color: var(--color-text);
+  display: block;
+}
+
+.modalUserEmail {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  display: block;
+}
+
+/* ─── Form Fields ─────────────────────────────────────────── */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.select {
+  padding: 0.6rem 0.75rem;
+  border: 1.5px solid var(--color-border);
+  border-radius: v.$radius-sm;
+  font-family: v.$font-primary;
+  font-size: 0.9rem;
+  color: var(--color-text);
+  background: var(--color-input-bg);
+  transition: v.$transition;
+  cursor: pointer;
+
+  &:focus {
+    outline: none;
+    border-color: v.$color-secondary;
+    background: var(--color-card);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+/* ─── Toggle Row ──────────────────────────────────────────── */
+.toggleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  background: var(--color-bg-alt);
+  border-radius: v.$radius-md;
+}
+
+.toggleLabel {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.toggleSub {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  display: block;
+}
+
+.toggle {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  flex-shrink: 0;
+
+  input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    position: absolute;
+
+    &:checked + .toggleSlider {
+      background: v.$color-success;
+
+      &::before {
+        transform: translateX(20px);
+      }
+    }
+
+    &:disabled + .toggleSlider {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+  }
+}
+
+.toggleSlider {
+  position: absolute;
+  inset: 0;
+  background: var(--color-border);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: 0.3s;
+
+  &::before {
+    content: '';
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    left: 3px;
+    top: 3px;
+    background: #fff;
+    border-radius: 50%;
+    transition: 0.3s;
+  }
+}
+
+/* ─── Unlock Button ───────────────────────────────────────── */
+.unlockBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  width: 100%;
+  padding: 0.6rem;
+  border: 1.5px solid v.$color-accent;
+  border-radius: v.$radius-sm;
+  background: rgba(242, 177, 21, 0.08);
+  color: #b58500;
+  font-family: v.$font-primary;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: v.$transition;
+
+  &:hover:not(:disabled) {
+    background: v.$color-accent;
+    color: v.$color-dark;
+    border-color: v.$color-accent;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.selfNote {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  background: rgba(242, 177, 21, 0.08);
+  border: 1px solid rgba(242, 177, 21, 0.3);
+  border-radius: v.$radius-sm;
+  padding: 0.6rem 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* ─── Modal Footer ────────────────────────────────────────── */
+.modalFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.cancelBtn {
+  padding: 0.6rem 1.25rem;
+  border: 1.5px solid var(--color-border);
+  border-radius: v.$radius-sm;
+  background: var(--color-card);
+  font-family: v.$font-primary;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: v.$transition;
+
+  &:hover {
+    border-color: var(--color-text-muted);
+    color: var(--color-text);
+  }
+}
+
+.saveBtn {
+  padding: 0.6rem 1.5rem;
+  border: none;
+  border-radius: v.$radius-sm;
+  background: v.$color-secondary;
+  font-family: v.$font-primary;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  transition: v.$transition;
+
+  &:hover:not(:disabled) {
+    background: v.$color-primary;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}

@@ -1,0 +1,260 @@
+@use '@/styles/variables' as v;
+
+/* ─── Backdrop ────────────────────────────────────────────── */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(3, 13, 71, 0.6);
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  backdrop-filter: blur(6px);
+}
+
+/* ─── Modal ───────────────────────────────────────────────── */
+.modal {
+  background: var(--color-card);
+  border-radius: v.$radius-lg;
+  width: 100%;
+  max-width: 460px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+/* ─── Header strip ────────────────────────────────────────── */
+.headerStrip {
+  background: linear-gradient(135deg, v.$color-primary 0%, v.$color-accent 100%);
+  padding: 36px 32px 28px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+
+  /* Decorative orb */
+  &::before {
+    content: '';
+    position: absolute;
+    top: -40px;
+    right: -40px;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.15);
+    pointer-events: none;
+  }
+
+  @media (max-width: v.$bp-sm) {
+    padding: 28px 22px 22px;
+  }
+}
+
+.iconCircle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  color: #fff;
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px;
+  position: relative;
+  z-index: 1;
+}
+
+.headerTitle {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 6px;
+  position: relative;
+  z-index: 1;
+
+  @media (max-width: v.$bp-sm) {
+    font-size: 1.15rem;
+  }
+}
+
+.headerSub {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+  position: relative;
+  z-index: 1;
+  line-height: 1.5;
+}
+
+/* ─── Body ────────────────────────────────────────────────── */
+.body {
+  padding: 28px 32px 8px;
+
+  @media (max-width: v.$bp-sm) {
+    padding: 22px 22px 6px;
+  }
+}
+
+.message {
+  font-size: 0.9rem;
+  color: v.$color-text-light;
+  line-height: 1.65;
+  margin: 0 0 22px;
+  text-align: center;
+}
+
+/* ─── Feature list (why sign up) ──────────────────────────── */
+.featureList {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.82rem;
+  color: v.$color-text;
+  padding: 8px 12px;
+  background: var(--color-bg-alt);
+  border-radius: v.$radius-sm;
+  border-left: 3px solid v.$color-primary;
+
+  &:nth-child(2) { border-left-color: v.$color-accent; }
+  &:nth-child(3) { border-left-color: v.$color-success; }
+}
+
+.featureIcon {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: v.$color-primary;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.65rem;
+
+  .featureItem:nth-child(2) & { background: v.$color-accent; color: v.$color-dark; }
+  .featureItem:nth-child(3) & { background: v.$color-success; }
+}
+
+/* ─── Footer / Actions ────────────────────────────────────── */
+.footer {
+  padding: 8px 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  @media (max-width: v.$bp-sm) {
+    padding: 6px 22px 22px;
+  }
+}
+
+.signupBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  padding: 12px 20px;
+  background: v.$color-primary;
+  color: #fff;
+  border: 2px solid v.$color-primary;
+  border-radius: v.$radius-sm;
+  font-family: v.$font-primary;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: v.$transition;
+  min-height: 46px;
+
+  &:hover {
+    background: v.$color-primary-dark;
+    border-color: v.$color-primary-dark;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(228, 26, 43, 0.35);
+  }
+}
+
+.loginBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  padding: 12px 20px;
+  background: transparent;
+  color: v.$color-secondary;
+  border: 2px solid var(--color-border);
+  border-radius: v.$radius-sm;
+  font-family: v.$font-primary;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: v.$transition;
+  min-height: 46px;
+
+  &:hover {
+    border-color: v.$color-secondary;
+    background: var(--color-bg-alt);
+  }
+
+  /* Dark mode — adjust color */
+  [data-theme="dark"] & {
+    color: var(--color-text);
+  }
+}
+
+.cancelBtn {
+  background: none;
+  border: none;
+  color: v.$color-text-muted;
+  font-family: v.$font-primary;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 10px;
+  margin-top: 4px;
+  transition: color 0.2s;
+  min-height: 40px;
+
+  &:hover {
+    color: v.$color-text;
+    text-decoration: underline;
+  }
+}
+
+/* ─── Close X (top right) ─────────────────────────────────── */
+.closeBtn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 30px;
+  height: 30px;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 50%;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  z-index: 2;
+  transition: v.$transition;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transform: rotate(90deg);
+  }
+}

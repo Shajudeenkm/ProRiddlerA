@@ -1,0 +1,717 @@
+// client/src/Pages/Quiz.module.scss
+//
+// Complete redesign (v10):
+//   • Theme-aware (light + dark via CSS variables)
+//   • Fixed selected option text visibility
+//   • Smooth animations + transitions
+//   • Sticky top bar (always visible)
+//   • Progress dots (visual question tracker)
+//   • Theme toggle button slot
+//   • Better mobile layout
+//   • Improved feedback panel
+//   • Subtle hover/active micro-interactions
+
+@use '@/styles/variables' as v;
+@use 'sass:color';
+
+/* ─── Page wrapper ────────────────────────────────────────── */
+.wrapper {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at top, rgba(228, 26, 43, 0.08) 0%, transparent 50%),
+    var(--color-bg);
+  padding: 20px 20px 60px;
+  transition: background 0.3s ease;
+
+  @media (max-width: v.$bp-md) {
+    padding: 14px 14px 40px;
+  }
+
+  @media (max-width: v.$bp-sm) {
+    padding: 10px 10px 30px;
+  }
+}
+
+/* ─── Loading state ───────────────────────────────────────── */
+.loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 16px;
+  color: var(--color-text);
+  font-family: v.$font-primary;
+  font-size: 0.95rem;
+  background: var(--color-bg);
+}
+
+.loadingSpinner {
+  width: 44px;
+  height: 44px;
+  border: 3px solid var(--color-border);
+  border-top-color: v.$color-primary;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ─── Sticky top bar ──────────────────────────────────────── */
+.topBar {
+  position: sticky;
+  top: 12px;
+  z-index: 50;
+  max-width: 920px;
+  margin: 0 auto 20px;
+  display: grid;
+  grid-template-columns: auto 1fr auto auto auto;
+  align-items: center;
+  gap: 16px;
+  color: var(--color-text);
+  background: var(--color-card);
+  padding: 12px 20px;
+  border: 1px solid var(--color-border);
+  border-radius: v.$radius-lg;
+  box-shadow: var(--shadow-md);
+  backdrop-filter: blur(12px);
+  transition: background 0.3s ease, border-color 0.3s ease;
+
+  @media (max-width: v.$bp-sm) {
+    padding: 10px 12px;
+    gap: 10px;
+    grid-template-columns: auto 1fr auto auto;
+  }
+}
+
+.progress {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-text);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+
+  @media (max-width: v.$bp-sm) {
+    font-size: 0.8rem;
+  }
+}
+
+/* Progress dots (visual tracker) */
+.progressDots {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  @media (max-width: v.$bp-sm) {
+    display: none; /* Hide on mobile — saves space */
+  }
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-border);
+  transition: all 0.3s ease;
+
+  &.dotDone {
+    background: v.$color-success;
+    transform: scale(1.1);
+  }
+
+  &.dotActive {
+    background: v.$color-primary;
+    transform: scale(1.25);
+    box-shadow: 0 0 0 3px rgba(228, 26, 43, 0.2);
+  }
+}
+
+.timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-text);
+  background: var(--color-bg-alt);
+  padding: 6px 12px;
+  border-radius: v.$radius-sm;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+  transition: all 0.25s ease;
+
+  @media (max-width: v.$bp-sm) {
+    font-size: 0.85rem;
+    padding: 5px 10px;
+  }
+}
+
+.timerWarning {
+  color: #fff;
+  background: v.$color-error;
+  animation: pulse 1s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1);    box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.4); }
+  50%      { transform: scale(1.06); box-shadow: 0 0 0 8px rgba(220, 53, 69, 0);  }
+}
+
+.hints {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: v.$color-accent;
+  background: rgba(242, 177, 21, 0.12);
+  padding: 6px 12px;
+  border-radius: v.$radius-sm;
+
+  @media (max-width: v.$bp-sm) {
+    font-size: 0.82rem;
+    padding: 5px 9px;
+  }
+}
+
+/* Theme toggle button (inside topBar) */
+.themeBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--color-bg-alt);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.25s ease;
+
+  &:hover {
+    background: var(--color-card);
+    border-color: v.$color-primary;
+    transform: rotate(15deg);
+  }
+
+  @media (max-width: v.$bp-sm) {
+    width: 32px;
+    height: 32px;
+    font-size: 0.9rem;
+  }
+}
+
+/* ─── Progress bar strip ──────────────────────────────────── */
+.progressBar {
+  max-width: 920px;
+  margin: 0 auto 20px;
+  height: 5px;
+  background: var(--color-border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, v.$color-primary, v.$color-accent, v.$color-primary);
+  background-size: 200% 100%;
+  border-radius: 999px;
+  transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: shimmer 3s linear infinite;
+}
+
+@keyframes shimmer {
+  0%   { background-position: 0% 0%;   }
+  100% { background-position: 200% 0%; }
+}
+
+/* ─── Championship mode warning strip ─────────────────────── */
+.champWarning {
+  max-width: 920px;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  border-left: 4px solid v.$color-warning;
+  border-radius: v.$radius-sm;
+  color: var(--color-text);
+  font-size: 0.83rem;
+  line-height: 1.5;
+
+  svg {
+    color: v.$color-warning;
+    flex-shrink: 0;
+    font-size: 1.05rem;
+  }
+
+  strong {
+    color: v.$color-warning;
+    font-weight: 700;
+  }
+
+  @media (max-width: v.$bp-sm) {
+    font-size: 0.78rem;
+    padding: 9px 14px;
+  }
+}
+
+/* ─── Question card ───────────────────────────────────────── */
+.card {
+  max-width: 920px;
+  margin: 0 auto;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: v.$radius-lg;
+  padding: 36px 40px;
+  box-shadow: var(--shadow-lg);
+  transition: background 0.3s ease, border-color 0.3s ease;
+  animation: slideIn 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+  @media (max-width: v.$bp-md) {
+    padding: 28px 24px;
+  }
+
+  @media (max-width: v.$bp-sm) {
+    padding: 22px 18px;
+    border-radius: v.$radius-md;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Shake animation on wrong answer */
+.cardShake {
+  animation: shake 0.4s cubic-bezier(0.36, 0.07, 0.19, 0.97);
+}
+
+@keyframes shake {
+  10%, 90% { transform: translateX(-2px); }
+  20%, 80% { transform: translateX(4px);  }
+  30%, 50%, 70% { transform: translateX(-6px); }
+  40%, 60% { transform: translateX(6px);  }
+}
+
+/* ─── Question header ─────────────────────────────────────── */
+.questionTitle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: v.$color-accent;
+  background: v.$color-secondary;
+  padding: 6px 16px;
+  border-radius: v.$radius-sm;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.questionText {
+  font-size: clamp(1.05rem, 2.5vw, 1.3rem);
+  color: var(--color-text);
+  margin-bottom: 16px;
+  line-height: 1.65;
+  font-weight: 500;
+}
+
+/* ─── Code block ──────────────────────────────────────────── */
+.code {
+  background: #1e1e1e;
+  color: #d4d4d4;
+  padding: 18px 22px;
+  border-radius: v.$radius-sm;
+  margin-bottom: 18px;
+  overflow-x: auto;
+  font-family: v.$font-mono;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  border-left: 3px solid v.$color-primary;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+
+  @media (max-width: v.$bp-sm) {
+    font-size: 0.82rem;
+    padding: 14px 16px;
+  }
+}
+
+/* ─── Instruction ─────────────────────────────────────────── */
+.instruction {
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  margin-bottom: 22px;
+  font-style: italic;
+}
+
+/* ─── Options list ────────────────────────────────────────── */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  background: var(--color-bg-alt);
+  border: 2px solid transparent;
+  border-radius: v.$radius-sm;
+  cursor: pointer;
+  text-align: left;
+  font-size: 0.95rem;
+  font-family: v.$font-primary;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  min-height: 56px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+
+  &:hover:not(:disabled) {
+    background: var(--color-card);
+    border-color: v.$color-primary;
+    box-shadow: 0 4px 14px rgba(228, 26, 43, 0.12);
+    transform: translateY(-1px);
+  }
+
+  &:active:not(:disabled) {
+    transform: translateY(0);
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+  }
+
+  @media (max-width: v.$bp-sm) {
+    padding: 12px 14px;
+    gap: 10px;
+    font-size: 0.9rem;
+    min-height: 50px;
+  }
+}
+
+.optionKey {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: var(--color-border);
+  color: var(--color-text);
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+
+  @media (max-width: v.$bp-sm) {
+    width: 30px;
+    height: 30px;
+    font-size: 0.82rem;
+  }
+}
+
+.optionText {
+  color: var(--color-text);
+  line-height: 1.5;
+  font-weight: 500;
+  flex: 1;
+}
+
+/* ─── Option states ───────────────────────────────────────── */
+.optionSelected {
+  background: rgba(228, 26, 43, 0.08);
+  border-color: v.$color-primary;
+
+  .optionKey {
+    background: v.$color-primary;
+    color: #fff;
+  }
+
+  .optionText {
+    color: var(--color-text);
+    font-weight: 600;
+  }
+}
+
+.optionCorrect {
+  background: rgba(40, 167, 69, 0.12);
+  border-color: v.$color-success;
+  animation: correctPop 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+  .optionKey {
+    background: v.$color-success;
+    color: #fff;
+  }
+
+  .optionText {
+    color: var(--color-text);
+    font-weight: 600;
+  }
+}
+
+@keyframes correctPop {
+  0%   { transform: scale(1);    }
+  50%  { transform: scale(1.02); }
+  100% { transform: scale(1);    }
+}
+
+.optionWrong {
+  background: rgba(220, 53, 69, 0.1);
+  border-color: v.$color-error;
+
+  .optionKey {
+    background: v.$color-error;
+    color: #fff;
+  }
+
+  .optionText {
+    color: var(--color-text);
+    font-weight: 600;
+  }
+}
+
+/* Reveal correct answer when user picked wrong */
+.optionReveal {
+  background: rgba(40, 167, 69, 0.08);
+  border-color: v.$color-success;
+  border-style: dashed;
+
+  .optionKey {
+    background: v.$color-success;
+    color: #fff;
+  }
+
+  .optionText {
+    color: var(--color-text);
+    font-weight: 600;
+  }
+}
+
+/* ─── Hint box ────────────────────────────────────────────── */
+.hintBox {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: rgba(242, 177, 21, 0.08);
+  border: 1px solid rgba(242, 177, 21, 0.3);
+  border-left: 4px solid v.$color-accent;
+  padding: 14px 18px;
+  border-radius: v.$radius-sm;
+  color: var(--color-text);
+  margin-bottom: 20px;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  animation: fadeSlide 0.3s ease-out;
+}
+
+.hintIcon {
+  font-size: 1.15rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ─── Feedback panel ──────────────────────────────────────── */
+.feedback {
+  padding: 16px 20px;
+  border-radius: v.$radius-sm;
+  margin-bottom: 22px;
+  animation: fadeSlide 0.35s ease-out;
+
+  strong {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+
+  p {
+    color: var(--color-text);
+    font-size: 0.92rem;
+    margin: 0;
+    line-height: 1.6;
+  }
+}
+
+.feedbackCorrect {
+  background: rgba(40, 167, 69, 0.1);
+  border: 1px solid rgba(40, 167, 69, 0.25);
+  border-left: 4px solid v.$color-success;
+
+  strong { color: v.$color-success; }
+}
+
+.feedbackWrong {
+  background: rgba(220, 53, 69, 0.08);
+  border: 1px solid rgba(220, 53, 69, 0.25);
+  border-left: 4px solid v.$color-error;
+
+  strong { color: v.$color-error; }
+}
+
+/* ─── Action buttons ──────────────────────────────────────── */
+.actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+
+  @media (max-width: v.$bp-sm) {
+    flex-direction: column-reverse;
+    justify-content: stretch;
+  }
+}
+
+/* Hint button */
+.hintBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 12px 22px;
+  background: var(--color-bg-alt);
+  color: var(--color-text);
+  border: 1.5px solid v.$color-accent;
+  border-radius: v.$radius-sm;
+  font-weight: 700;
+  font-size: 0.88rem;
+  font-family: v.$font-primary;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-height: 46px;
+
+  &:hover:not(:disabled) {
+    background: v.$color-accent;
+    color: v.$color-dark;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(242, 177, 21, 0.3);
+  }
+
+  &:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+
+  @media (max-width: v.$bp-sm) {
+    width: 100%;
+  }
+}
+
+/* Confirm / Next / Submit button */
+.confirmBtn,
+.nextBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 32px;
+  min-width: 180px;
+  background: linear-gradient(135deg, v.$color-primary 0%, v.$color-primary-dark 100%);
+  color: #fff;
+  border: none;
+  border-radius: v.$radius-sm;
+  font-weight: 700;
+  font-size: 0.92rem;
+  font-family: v.$font-primary;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  min-height: 46px;
+  box-shadow: 0 4px 14px rgba(228, 26, 43, 0.25);
+
+  &:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(228, 26, 43, 0.4);
+  }
+
+  &:active:not(:disabled) {
+    transform: translateY(0);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+  }
+
+  @media (max-width: v.$bp-sm) {
+    width: 100%;
+    min-width: unset;
+  }
+}
+
+/* ─── Keyboard hint strip ─────────────────────────────────── */
+.kbdHint {
+  max-width: 920px;
+  margin: 16px auto 0;
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+
+  kbd {
+    display: inline-block;
+    padding: 2px 7px;
+    margin: 0 3px;
+    font-family: v.$font-mono;
+    font-size: 0.72rem;
+    color: var(--color-text);
+    background: var(--color-bg-alt);
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    box-shadow: 0 1px 0 var(--color-border);
+  }
+
+  @media (max-width: v.$bp-sm) {
+    display: none;
+  }
+}
+
+/* ─── Exit link ───────────────────────────────────────────── */
+.exitLink {
+  display: block;
+  text-align: center;
+  margin: 20px auto 0;
+  color: var(--color-text-muted);
+  font-size: 0.82rem;
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-family: v.$font-primary;
+  transition: color 0.2s;
+  max-width: 920px;
+
+  &:hover {
+    color: v.$color-error;
+  }
+}

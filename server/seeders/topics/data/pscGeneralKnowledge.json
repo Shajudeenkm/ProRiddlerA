@@ -1,0 +1,897 @@
+{
+  "topic": "General Knowledge",
+  "subject": {
+    "name": "PSC Kerala"
+  },
+  "quiz": {
+    "displayName": "PSC Kerala",
+    "description": "Kerala PSC exam preparation — General Knowledge (India, Kerala, World, Science). Bilingual (English + Malayalam).",
+    "iconUrl": "/images/categories/psc.png",
+    "totalLevels": 5,
+    "questionsPerLevel": 5,
+    "totalDurationSec": 600,
+    "passingScorePct": 50,
+    "maxHintsPerSession": 3
+  },
+  "defaultLevel": 1,
+  "questions": [
+    {
+      "level": 1,
+      "order": 1,
+      "title": "National Bird of India",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "india-basics",
+        "national-symbols",
+        "psc-kerala"
+      ],
+      "questionText": "What is the National Bird of India?",
+      "options": {
+        "a": "Eagle",
+        "b": "Peacock",
+        "c": "Parrot",
+        "d": "Flamingo"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The Peacock is the National Bird of India.",
+      "wrongFeedback": "India's national bird is famous for its beautiful, colourful feathers.",
+      "hint": "It is famous for its beautiful multi-coloured feathers and its dance in the rain.",
+      "explanation": "The Indian Peacock (Pavo cristatus) was declared the National Bird of India in 1963. It is protected under the Wildlife Protection Act of 1972. The peacock is associated with beauty and grace in Indian culture.",
+      "questionText_ml": "ഇന്ത്യയുടെ ദേശീയ പക്ഷി ഏത്?",
+      "options_ml": {
+        "a": "കഴുകൻ",
+        "b": "മയിൽ",
+        "c": "തത്ത",
+        "d": "ഫ്ലമിംഗോ"
+      },
+      "correctFeedback_ml": "ശരി! മയിലാണ് ഇന്ത്യയുടെ ദേശീയ പക്ഷി.",
+      "wrongFeedback_ml": "മനോഹരമായ നിറമുള്ള തൂവലുകൾക്ക് പ്രശസ്തമായ പക്ഷിയാണ് ഇന്ത്യയുടെ ദേശീയ പക്ഷി.",
+      "hint_ml": "മഴയിൽ നൃത്തം ചെയ്യുന്നതിനാൽ പ്രശസ്തമായ, വർണ്ണശബളമായ തൂവലുകളുള്ള പക്ഷിയാണിത്.",
+      "explanation_ml": "1963-ലാണ് ഇന്ത്യൻ മയിൽ (Pavo cristatus) ഇന്ത്യയുടെ ദേശീയ പക്ഷിയായി പ്രഖ്യാപിച്ചത്. 1972-ലെ വന്യജീവി സംരക്ഷണ നിയമം പ്രകാരം ഇത് സംരക്ഷിക്കപ്പെടുന്നു."
+    },
+    {
+      "level": 1,
+      "order": 2,
+      "title": "National Animal of India",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "india-basics",
+        "national-symbols",
+        "psc-kerala"
+      ],
+      "questionText": "What is the National Animal of India?",
+      "options": {
+        "a": "Lion",
+        "b": "Elephant",
+        "c": "Tiger",
+        "d": "Leopard"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! The Tiger is the National Animal of India.",
+      "wrongFeedback": "India launched 'Project Tiger' in 1973 to protect this majestic animal.",
+      "hint": "India launched a famous conservation project named after this animal in 1973.",
+      "explanation": "The Bengal Tiger (Panthera tigris tigris) was declared the National Animal of India in 1973, replacing the Lion. The declaration was made in conjunction with the launch of Project Tiger, which was started to protect this endangered big cat. India has the largest population of wild tigers in the world.",
+      "questionText_ml": "ഇന്ത്യയുടെ ദേശീയ മൃഗം ഏത്?",
+      "options_ml": {
+        "a": "സിംഹം",
+        "b": "ആന",
+        "c": "കടുവ",
+        "d": "പുള്ളിപ്പുലി"
+      },
+      "correctFeedback_ml": "ശരി! കടുവയാണ് ഇന്ത്യയുടെ ദേശീയ മൃഗം.",
+      "wrongFeedback_ml": "ഈ മൃഗത്തെ സംരക്ഷിക്കാൻ 1973-ൽ ഇന്ത്യ 'പ്രോജക്ട് ടൈഗർ' ആരംഭിച്ചു.",
+      "hint_ml": "1973-ൽ ആരംഭിച്ച 'പ്രോജക്ട് ടൈഗർ' ഈ മൃഗത്തിന്റെ സംരക്ഷണത്തിനായുള്ളതാണ്.",
+      "explanation_ml": "1973-ൽ ബംഗാൾ കടുവ (Panthera tigris tigris) ഇന്ത്യയുടെ ദേശീയ മൃഗമായി (സിംഹത്തിന് പകരം) പ്രഖ്യാപിക്കപ്പെട്ടു. ഈ ഇനം കടുവകളെ സംരക്ഷിക്കുന്നതിനായി 'പ്രോജക്ട് ടൈഗർ' ഒരേ സമയം ആരംഭിച്ചു. ലോകത്ത് ഏറ്റവും കൂടുതൽ കാട്ടുകടുവകൾ ഇന്ത്യയിലാണ്."
+    },
+    {
+      "level": 1,
+      "order": 3,
+      "title": "National Flower of India",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "india-basics",
+        "national-symbols",
+        "psc-kerala"
+      ],
+      "questionText": "What is the National Flower of India?",
+      "options": {
+        "a": "Rose",
+        "b": "Jasmine",
+        "c": "Marigold",
+        "d": "Lotus"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! Lotus is the National Flower of India.",
+      "wrongFeedback": "This flower is associated with purity and is significant in both Hindu and Buddhist traditions.",
+      "hint": "It blooms in muddy water and is associated with purity and divinity.",
+      "explanation": "The Lotus (Nelumbo nucifera) is the National Flower of India. It holds great significance in Indian culture, religion, and mythology. It is the symbol of purity, beauty, and nonattachment since it blooms beautifully even from muddy water.",
+      "questionText_ml": "ഇന്ത്യയുടെ ദേശീയ പുഷ്പം ഏത്?",
+      "options_ml": {
+        "a": "റോസ്",
+        "b": "മുല്ല",
+        "c": "ചെണ്ടുമല്ലി",
+        "d": "താമര"
+      },
+      "correctFeedback_ml": "ശരി! താമരയാണ് ഇന്ത്യയുടെ ദേശീയ പുഷ്പം.",
+      "wrongFeedback_ml": "ചെളി വെള്ളത്തിൽ നിന്ന് വളർന്ന് വിരിയുന്ന ഈ പൂവ് ശുദ്ധതയുടെ പ്രതീകമാണ്.",
+      "hint_ml": "ചെളിയിൽ വളർന്ന് ശുദ്ധമായി വിരിയുന്ന, ഹിന്ദു-ബുദ്ധ മതങ്ങളുടെ ഇഷ്ടപ്പൂവാണിത്.",
+      "explanation_ml": "ഇന്ത്യയുടെ ദേശീയ പുഷ്പം താമര (Nelumbo nucifera) ആണ്. ഇന്ത്യൻ സംസ്കാരത്തിലും മതത്തിലും പുരാണങ്ങളിലും ഇതിന് വലിയ പ്രാധാന്യമുണ്ട്. ചെളിവെള്ളത്തിൽ നിന്ന് വളർന്ന് ശുദ്ധമായ പൂവ് ഉണ്ടാക്കുന്നതിനാൽ ഇത് ശുദ്ധതയുടെ, സൗന്ദര്യത്തിന്റെ, ആത്മനിഷ്ഠതയുടെ പ്രതീകമായി കണക്കാക്കുന്നു."
+    },
+    {
+      "level": 1,
+      "order": 4,
+      "title": "Author of National Anthem",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "india-basics",
+        "national-symbols",
+        "psc-kerala"
+      ],
+      "questionText": "Who wrote India's National Anthem 'Jana Gana Mana'?",
+      "options": {
+        "a": "Mahatma Gandhi",
+        "b": "Bankim Chandra Chattopadhyay",
+        "c": "Rabindranath Tagore",
+        "d": "Subramania Bharati"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Rabindranath Tagore wrote the National Anthem.",
+      "wrongFeedback": "Bankim Chandra wrote 'Vande Mataram'. The National Anthem was written by the Nobel Laureate.",
+      "hint": "He is the first Asian to win the Nobel Prize in Literature (1913).",
+      "explanation": "Jana Gana Mana was composed and written by Rabindranath Tagore. It was first sung on 27 December 1911 at the Calcutta session of the Indian National Congress. The Constituent Assembly adopted it as India's National Anthem on 24 January 1950.",
+      "questionText_ml": "ഇന്ത്യയുടെ ദേശീയഗാനം 'ജനഗണമന' ആര് എഴുതി?",
+      "options_ml": {
+        "a": "മഹാത്മാ ഗാന്ധി",
+        "b": "ബങ്കിം ചന്ദ്ര ചട്ടോപ്പാധ്യായ",
+        "c": "രവീന്ദ്രനാഥ ടാഗോർ",
+        "d": "സുബ്രഹ്മണ്യ ഭാരതി"
+      },
+      "correctFeedback_ml": "ശരി! ദേശീയഗാനം എഴുതിയത് രവീന്ദ്രനാഥ ടാഗോറാണ്.",
+      "wrongFeedback_ml": "'വന്ദേ മാതരം' എഴുതിയത് ബങ്കിം ചന്ദ്ര ചട്ടോപ്പാധ്യായ ആണ്. ദേശീയഗാനം നോബൽ സമ്മാനജേതാവ് എഴുതി.",
+      "hint_ml": "1913-ൽ സാഹിത്യ നോബൽ സമ്മാനം ലഭിച്ച ആദ്യ ഏഷ്യക്കാരൻ.",
+      "explanation_ml": "ജനഗണമന രചിച്ചത് രവീന്ദ്രനാഥ ടാഗോർ ആണ്. 1911 ഡിസംബർ 27-ന് കൊൽക്കത്തയിൽ നടന്ന ഇന്ത്യൻ നാഷണൽ കോൺഗ്രസ് സമ്മേളനത്തിലാണ് ഇത് ആദ്യമായി ആലപിക്കപ്പെട്ടത്. 1950 ജനുവരി 24-ന് ഭരണഘടനാ നിർമ്മാണ സഭ ഇതിനെ ദേശീയഗാനമായി അംഗീകരിച്ചു."
+    },
+    {
+      "level": 1,
+      "order": 5,
+      "title": "India's First Prime Minister",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "india-basics",
+        "firsts",
+        "psc-kerala"
+      ],
+      "questionText": "Who was the first Prime Minister of India?",
+      "options": {
+        "a": "Sardar Vallabhbhai Patel",
+        "b": "Dr. Rajendra Prasad",
+        "c": "Jawaharlal Nehru",
+        "d": "Mahatma Gandhi"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Jawaharlal Nehru was India's first Prime Minister.",
+      "wrongFeedback": "He is also known as 'Chacha Nehru' and served as PM from 1947 to 1964.",
+      "hint": "He is also known as 'Chacha Nehru' and Children's Day is celebrated on his birthday.",
+      "explanation": "Jawaharlal Nehru was India's first Prime Minister, serving from August 15, 1947 until his death on May 27, 1964. He was a key leader of the Indian independence movement and led the country through its formative years. His birthday, November 14, is celebrated as Children's Day (Bal Diwas) in India.",
+      "questionText_ml": "ഇന്ത്യയുടെ ആദ്യ പ്രധാനമന്ത്രി ആര്?",
+      "options_ml": {
+        "a": "സർദാർ വല്ലഭ്ഭായ് പട്ടേൽ",
+        "b": "ഡോ. രാജേന്ദ്ര പ്രസാദ്",
+        "c": "ജവഹർലാൽ നെഹ്‌റു",
+        "d": "മഹാത്മാ ഗാന്ധി"
+      },
+      "correctFeedback_ml": "ശരി! ജവഹർലാൽ നെഹ്‌റുവാണ് ഇന്ത്യയുടെ ആദ്യ പ്രധാനമന്ത്രി.",
+      "wrongFeedback_ml": "'ചാചാ നെഹ്‌റു' എന്നറിയപ്പെടുന്ന, 1947 മുതൽ 1964 വരെ പ്രധാനമന്ത്രിയായിരുന്ന വ്യക്തിയാണ് ഉത്തരം.",
+      "hint_ml": "'ചാചാ നെഹ്‌റു' എന്നറിയപ്പെടുന്ന, ജന്മദിനം ബാലദിനം (നവംബർ 14) ആചരിക്കുന്ന നേതാവാണ് ഇത്.",
+      "explanation_ml": "ജവഹർലാൽ നെഹ്‌റുവാണ് ഇന്ത്യയുടെ ആദ്യ പ്രധാനമന്ത്രി. 1947 ഓഗസ്റ്റ് 15 മുതൽ 1964 മെയ് 27-ൽ അദ്ദേഹം അന്തരിക്കുന്നതുവരെ ആ പദവിയിൽ ഇരുന്നു. ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരത്തിലെ പ്രധാന നേതാക്കളിൽ ഒരാളായ അദ്ദേഹത്തിന്റെ ജന്മദിനമായ നവംബർ 14 ബാലദിനമായി ആചരിക്കുന്നു."
+    },
+    {
+      "level": 2,
+      "order": 1,
+      "title": "Kerala State Animal",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "kerala-basics",
+        "state-symbols",
+        "psc-kerala"
+      ],
+      "questionText": "What is the State Animal of Kerala?",
+      "options": {
+        "a": "Tiger",
+        "b": "Lion",
+        "c": "Elephant",
+        "d": "Deer"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! The Elephant is the State Animal of Kerala.",
+      "wrongFeedback": "Kerala is famous for its elephant processions at temple festivals.",
+      "hint": "This animal is central to Kerala's temple festivals and culture.",
+      "explanation": "The Indian Elephant (Elephas maximus) is the State Animal of Kerala. Elephants hold a special cultural and religious significance in Kerala, especially during temple festivals. Kerala has one of the largest populations of captive elephants in India.",
+      "questionText_ml": "കേരളത്തിന്റെ സംസ്ഥാന മൃഗം ഏതാണ്?",
+      "options_ml": {
+        "a": "കടുവ",
+        "b": "സിംഹം",
+        "c": "ആന",
+        "d": "മാൻ"
+      },
+      "correctFeedback_ml": "ശരി! ആനയാണ് കേരളത്തിന്റെ സംസ്ഥാന മൃഗം.",
+      "wrongFeedback_ml": "ക്ഷേത്ര ഉത്സവങ്ങളിൽ ആനകൾ പ്രധാന ഭൂമിക വഹിക്കുന്ന കേരളത്തിന്റെ പ്രിയ ജീവിയാണ് ഇത്.",
+      "hint_ml": "കേരളത്തിലെ ക്ഷേത്ര ഉത്സവങ്ങളുടെ കേന്ദ്ര ആകർഷണമായ ജീവിയാണ് ഇത്.",
+      "explanation_ml": "ഇന്ത്യൻ ആന (Elephas maximus) ആണ് കേരളത്തിന്റെ സംസ്ഥാന മൃഗം. കേരളത്തിലെ ക്ഷേത്ര ഉത്സവങ്ങളിൽ ആനകൾക്ക് വലിയ സാംസ്കാരികവും മതപരവുമായ പ്രാധാന്യമുണ്ട്. ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ ഇണക്ക ആനകളുള്ള സംസ്ഥാനങ്ങളിൽ ഒന്നാണ് കേരളം."
+    },
+    {
+      "level": 2,
+      "order": 2,
+      "title": "Kerala State Flower",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "kerala-basics",
+        "state-symbols",
+        "psc-kerala"
+      ],
+      "questionText": "What is the State Flower of Kerala?",
+      "options": {
+        "a": "Rose",
+        "b": "Lotus",
+        "c": "Kanikonna (Golden Shower)",
+        "d": "Jasmine"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Kanikonna (Golden Shower / Cassia fistula) is the State Flower of Kerala.",
+      "wrongFeedback": "This yellow flowering tree is associated with the Vishu festival in Kerala.",
+      "hint": "Its yellow flowers are the first thing traditionally seen on Vishu morning.",
+      "explanation": "Kanikonna (Cassia fistula), also known as Golden Shower or Indian Laburnum, is the State Flower of Kerala. Its bright yellow flowers bloom in summer and are traditionally used in the Vishukkani arrangement for the Vishu festival.",
+      "questionText_ml": "കേരളത്തിന്റെ സംസ്ഥാന പുഷ്പം ഏതാണ്?",
+      "options_ml": {
+        "a": "റോസ്",
+        "b": "താമര",
+        "c": "കണിക്കൊന്ന",
+        "d": "മുല്ല"
+      },
+      "correctFeedback_ml": "ശരി! കണിക്കൊന്ന (Cassia fistula) ആണ് കേരളത്തിന്റെ സംസ്ഥാന പുഷ്പം.",
+      "wrongFeedback_ml": "വിഷുക്കണിയിൽ ആദ്യം കാണുന്ന ഈ മഞ്ഞ പൂക്കളുള്ള മരം കേരളത്തിന്റെ പ്രിയ പൂവ് ആണ്.",
+      "hint_ml": "വിഷു ദിവസം രാവിലെ കണിക്ക് ഉപയോഗിക്കുന്ന മഞ്ഞ പൂക്കളുള്ള ഈ മരം കേരളത്തിന്റെ സ്വന്തമാണ്.",
+      "explanation_ml": "കണിക്കൊന്ന (Cassia fistula) കേരളത്തിന്റെ സംസ്ഥാന പുഷ്പമാണ്. ഗോൾഡൻ ഷവർ ട്രീ, ഇന്ത്യൻ ലബർനം എന്നും ഇത് അറിയപ്പെടുന്നു. വേനൽക്കാലത്ത് ഇളകിയാടുന്ന ഇതിന്റെ മഞ്ഞ പൂക്കൾ വിഷുക്കണി ഒരുക്കുന്നതിൽ ഒഴിച്ചുകൂടാനാകാത്ത ഭാഗമാണ്."
+    },
+    {
+      "level": 2,
+      "order": 3,
+      "title": "Highest Peak of Kerala",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "kerala-geography",
+        "psc-kerala"
+      ],
+      "questionText": "What is the highest peak in Kerala?",
+      "options": {
+        "a": "Chembra Peak",
+        "b": "Banasura Peak",
+        "c": "Anamudi",
+        "d": "Agastyarkoodam"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Anamudi is the highest peak in Kerala and South India.",
+      "wrongFeedback": "This peak at 2,695 metres is also the highest point in South India.",
+      "hint": "At 2,695 metres, it is the highest peak in the entire South India.",
+      "explanation": "Anamudi (also spelled Anamala or Anai Mudi) in the Idukki district of Kerala is the highest peak in Kerala at an elevation of 2,695 metres above sea level. It is also the highest peak in the entire South India and lies within the Eravikulam National Park.",
+      "questionText_ml": "കേരളത്തിന്റെ ഏറ്റവും ഉയർന്ന ശിഖരം ഏതാണ്?",
+      "options_ml": {
+        "a": "ചേമ്പ്ര കൊടുമുടി",
+        "b": "ബാണാസുര ശൃംഗം",
+        "c": "ആനമുടി",
+        "d": "അഗസ്ത്യാർകൂടം"
+      },
+      "correctFeedback_ml": "ശരി! ആനമുടിയാണ് കേരളത്തിലെയും ദക്ഷിണേന്ത്യയിലെയും ഏറ്റവും ഉയർന്ന കൊടുമുടി.",
+      "wrongFeedback_ml": "2695 മീറ്റർ ഉയരമുള്ള, ദക്ഷിണേന്ത്യ മുഴുവൻ ഏറ്റവും ഉയർന്ന ശിഖരമാണ് ഇത്.",
+      "hint_ml": "ഇടുക്കി ജില്ലയിലെ ഈ കൊടുമുടി ദക്ഷിണേന്ത്യ മുഴുവൻ ഏറ്റവും ഉയർന്ന പർവ്വതശൃംഗമാണ്.",
+      "explanation_ml": "ഇടുക്കി ജില്ലയിലുള്ള ആനമുടി കേരളത്തിലെ ഏറ്റവും ഉയർന്ന ശിഖരമാണ്. സമുദ്രനിരപ്പിൽ നിന്ന് 2,695 മീറ്റർ ഉയരമുള്ള ഇത് ദക്ഷിണേന്ത്യ മുഴുവൻ ഏറ്റവും ഉയർന്ന കൊടുമുടി കൂടിയാണ്. ഇരവിക്കുളം ദേശീയ ഉദ്യാനത്തിനുള്ളിലാണ് ഇത് സ്ഥിതിചെയ്യുന്നത്."
+    },
+    {
+      "level": 2,
+      "order": 4,
+      "title": "Formation of Kerala",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "kerala-basics",
+        "psc-kerala"
+      ],
+      "questionText": "In which year was the State of Kerala formed?",
+      "options": {
+        "a": "1947",
+        "b": "1950",
+        "c": "1956",
+        "d": "1960"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Kerala was formed on 1 November 1956.",
+      "wrongFeedback": "Kerala was formed as part of the States Reorganisation Act on the basis of language.",
+      "hint": "It was formed under the States Reorganisation Act based on Malayalam language.",
+      "explanation": "Kerala was formed on 1 November 1956 under the States Reorganisation Act, which reorganized Indian states on a linguistic basis. It was created by merging the former princely states of Travancore and Cochin with the Malabar district of Madras State. November 1 is celebrated as Kerala Piravi (Kerala Day).",
+      "questionText_ml": "കേരള സംസ്ഥാനം രൂപീകൃതമായ വർഷം ഏതാണ്?",
+      "options_ml": {
+        "a": "1947",
+        "b": "1950",
+        "c": "1956",
+        "d": "1960"
+      },
+      "correctFeedback_ml": "ശരി! 1956 നവംബർ 1-നാണ് കേരളം രൂപീകൃതമായത്.",
+      "wrongFeedback_ml": "ഭാഷാടിസ്ഥാനത്തിൽ സംസ്ഥാനങ്ങൾ പുനഃസംഘടിപ്പിക്കപ്പെട്ടപ്പോഴാണ് കേരളം ഉണ്ടായത്.",
+      "hint_ml": "സ്റ്റേറ്റ്സ് റീഓർഗനൈസേഷൻ ആക്ടിന്റെ ഭാഗമായി മലയാള ഭാഷ അടിസ്ഥാനത്തിൽ രൂപീകൃതമായ സംസ്ഥാനമാണ്.",
+      "explanation_ml": "1956 നവംബർ 1-ന് സ്റ്റേറ്റ്സ് റീഓർഗനൈസേഷൻ ആക്ട് പ്രകാരം ഭാഷാടിസ്ഥാനത്തിൽ കേരളം രൂപീകൃതമായി. തിരുവിതാംകൂർ, കൊച്ചി നാട്ടുരാജ്യങ്ങളും മദ്രാസ് സ്റ്റേറ്റിന്റെ ഭാഗമായിരുന്ന മലബാർ ജില്ലയും ചേർന്നതാണ് കേരളം. നവംബർ 1 കേരള പിറവി ദിനമായി ആഘോഷിക്കുന്നു."
+    },
+    {
+      "level": 2,
+      "order": 5,
+      "title": "Longest River in Kerala",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "kerala-geography",
+        "rivers",
+        "psc-kerala"
+      ],
+      "questionText": "Which is the longest river in Kerala?",
+      "options": {
+        "a": "Bharathapuzha",
+        "b": "Pamba",
+        "c": "Periyar",
+        "d": "Chaliyar"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Periyar is the longest river in Kerala.",
+      "wrongFeedback": "Bharathapuzha is the second longest. The longest flows through Idukki and Ernakulam.",
+      "hint": "The name literally means 'Big River' in Malayalam.",
+      "explanation": "The Periyar River is the longest river in Kerala with a total length of approximately 244 km. It originates in the Sivagiri hills of the Western Ghats and flows through the Idukki and Ernakulam districts before draining into the Arabian Sea. The Idukki Dam is built across this river.",
+      "questionText_ml": "കേരളത്തിലെ ഏറ്റവും നീളം കൂടിയ നദി ഏതാണ്?",
+      "options_ml": {
+        "a": "ഭാരതപ്പുഴ",
+        "b": "പമ്പ",
+        "c": "പെരിയാർ",
+        "d": "ചാലിയാർ"
+      },
+      "correctFeedback_ml": "ശരി! പെരിയാറാണ് കേരളത്തിലെ ഏറ്റവും നീളം കൂടിയ നദി.",
+      "wrongFeedback_ml": "ഭാരതപ്പുഴ രണ്ടാമത്തെ ദൈർഘ്യമേറിയ നദിയാണ്. ഏറ്റവും ദൈർഘ്യമേറിയ നദി ഇടുക്കി, എറണാകുളം ജില്ലകളിലൂടെ ഒഴുകുന്നു.",
+      "hint_ml": "പേരിന്റെ അർത്ഥം തന്നെ 'വലിയ ആറ്' (നദി) എന്നാണ്.",
+      "explanation_ml": "ഏകദേശം 244 കി.മീ. നീളമുള്ള പെരിയാറാണ് കേരളത്തിലെ ഏറ്റവും ദൈർഘ്യമേറിയ നദി. പശ്ചിമഘട്ടത്തിലെ ശിവഗിരി കുന്നുകളിൽ ഉദ്ഭവിക്കുന്ന ഈ നദി ഇടുക്കി, എറണാകുളം ജില്ലകളിലൂടെ ഒഴുകി അറബിക്കടലിൽ പതിക്കുന്നു. ഇടുക്കി ഡാം ഈ നദിയിൽ നിർമ്മിച്ചതാണ്."
+    },
+    {
+      "level": 3,
+      "order": 1,
+      "title": "Largest Country by Area",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "world-gk",
+        "geography",
+        "psc-kerala"
+      ],
+      "questionText": "Which is the largest country in the world by area?",
+      "options": {
+        "a": "China",
+        "b": "USA",
+        "c": "Canada",
+        "d": "Russia"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! Russia is the largest country in the world by area.",
+      "wrongFeedback": "This country spans across both Europe and Asia.",
+      "hint": "It spans 11 time zones and covers both Europe and Asia.",
+      "explanation": "Russia is the largest country in the world with an area of approximately 17.1 million square kilometres, covering more than one-eighth of Earth's inhabited land area. It spans 11 time zones and extends across Eastern Europe and Northern Asia.",
+      "questionText_ml": "വിസ്തൃതിയിൽ ലോകത്തിലെ ഏറ്റവും വലിയ രാജ്യം ഏതാണ്?",
+      "options_ml": {
+        "a": "ചൈന",
+        "b": "യുഎസ്എ",
+        "c": "കാനഡ",
+        "d": "റഷ്യ"
+      },
+      "correctFeedback_ml": "ശരി! വിസ്തൃതിയിൽ ലോകത്തിലെ ഏറ്റവും വലിയ രാജ്യം റഷ്യയാണ്.",
+      "wrongFeedback_ml": "യൂറോപ്പിലും ഏഷ്യയിലും വ്യാപിച്ചുകിടക്കുന്ന ഈ രാജ്യം 11 സമയ മേഖലകൾ ഉൾക്കൊള്ളുന്നു.",
+      "hint_ml": "11 ടൈം സോണുകൾ ഉൾക്കൊള്ളുന്ന, യൂറോപ്പ്-ഏഷ്യ ഭൂഖണ്ഡങ്ങളിൽ വ്യാപിക്കുന്ന രാജ്യമാണ്.",
+      "explanation_ml": "ഏകദേശം 17.1 ദശലക്ഷം ചതുരശ്ര കിലോമീറ്റർ വിസ്തൃതിയോടെ ലോകത്തിലെ ഏറ്റവും വലിയ രാജ്യം റഷ്യയാണ്. ഭൂമിയിലെ ജനവാസ ഭൂഖണ്ഡ വിസ്തൃതിയുടെ എട്ടിലൊന്നിലധികം ഇതിൽ ഉൾപ്പെടുന്നു. 11 ടൈം സോണുകൾ ഉൾക്കൊള്ളുന്ന ഈ രാജ്യം കിഴക്കൻ യൂറോപ്പ് മുതൽ വടക്കൻ ഏഷ്യ വരെ വ്യാപിക്കുന്നു."
+    },
+    {
+      "level": 3,
+      "order": 2,
+      "title": "Highest Mountain in the World",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "world-gk",
+        "geography",
+        "psc-kerala"
+      ],
+      "questionText": "Which is the highest mountain in the world?",
+      "options": {
+        "a": "K2",
+        "b": "Kangchenjunga",
+        "c": "Mount Everest",
+        "d": "Lhotse"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Mount Everest is the highest mountain in the world.",
+      "wrongFeedback": "K2 is the second highest. Mount Everest is on the Nepal-China border.",
+      "hint": "It is located on the border between Nepal and China (Tibet).",
+      "explanation": "Mount Everest, known as Sagarmatha in Nepali and Chomolungma in Tibetan, is the highest mountain in the world at 8,848.86 metres above sea level. It is located in the Mahalangur Himal sub-range of the Himalayas on the border between Nepal and Tibet (China).",
+      "questionText_ml": "ലോകത്തിലെ ഏറ്റവും ഉയർന്ന പർവ്വതം ഏതാണ്?",
+      "options_ml": {
+        "a": "K2",
+        "b": "കാഞ്ചൻജംഗ",
+        "c": "എവറസ്റ്റ്",
+        "d": "ലോഡ്‌സ്"
+      },
+      "correctFeedback_ml": "ശരി! എവറസ്റ്റ് ആണ് ലോകത്തിലെ ഏറ്റവും ഉയർന്ന പർവ്വതം.",
+      "wrongFeedback_ml": "K2 രണ്ടാം സ്ഥാനത്താണ്. നേപ്പാൾ-ചൈന അതിർത്തിയിലാണ് ഏറ്റവും ഉയർന്ന പർവ്വതം.",
+      "hint_ml": "നേപ്പാൾ-ടിബറ്റ് (ചൈന) അതിർത്തിയിലാണ് ഈ കൊടുമുടി സ്ഥിതിചെയ്യുന്നത്.",
+      "explanation_ml": "എവറസ്റ്റ് കൊടുമുടി (നേപ്പാളിൽ സഗർമാഥ, ടിബറ്റിൽ ചോമോലൂങ്‌മ) ആണ് ലോകത്തിലെ ഏറ്റവും ഉയർന്ന പർവ്വതം. സമുദ്രനിരപ്പിൽ നിന്ന് 8,848.86 മീറ്റർ ഉയരമുണ്ട്. ഹിമാലയ പർവ്വതനിരയുടെ ഭാഗമായ ഈ കൊടുമുടി നേപ്പാൾ-ടിബറ്റ് (ചൈന) അതിർത്തിയിലാണ്."
+    },
+    {
+      "level": 3,
+      "order": 3,
+      "title": "Longest River in the World",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "world-gk",
+        "rivers",
+        "psc-kerala"
+      ],
+      "questionText": "Which is the longest river in the world?",
+      "options": {
+        "a": "Amazon",
+        "b": "Nile",
+        "c": "Yangtze",
+        "d": "Mississippi"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The Nile is the longest river in the world.",
+      "wrongFeedback": "It flows through northeastern Africa and empties into the Mediterranean Sea.",
+      "hint": "This river flows northward through eastern Africa into the Mediterranean Sea.",
+      "explanation": "The Nile River in Africa is widely regarded as the longest river in the world at approximately 6,650 km. It flows northward through northeastern Africa and drains into the Mediterranean Sea. The Nile passes through 11 countries including Uganda, Sudan, and Egypt. The Amazon in South America is the largest river by water volume.",
+      "questionText_ml": "ലോകത്തിലെ ഏറ്റവും നീളം കൂടിയ നദി ഏതാണ്?",
+      "options_ml": {
+        "a": "ആമസോൺ",
+        "b": "നൈൽ",
+        "c": "യാങ്‌സി",
+        "d": "മിസ്സിസ്സിപ്പി"
+      },
+      "correctFeedback_ml": "ശരി! നൈൽ ആണ് ലോകത്തിലെ ഏറ്റവും നീളം കൂടിയ നദി.",
+      "wrongFeedback_ml": "ഇത് വടക്കുകിഴക്കൻ ആഫ്രിക്കയിലൂടെ ഒഴുകി മെഡിറ്ററേനിയൻ കടലിൽ പതിക്കുന്നു.",
+      "hint_ml": "കിഴക്കൻ ആഫ്രിക്കയിലൂടെ വടക്കോട്ട് ഒഴുകി മെഡിറ്ററേനിയൻ കടലിൽ ചേരുന്ന നദിയാണ്.",
+      "explanation_ml": "ഏകദേശം 6,650 കി.മീ. നീളമുള്ള ആഫ്രിക്കയിലെ നൈൽ നദി ലോകത്തിലെ ഏറ്റവും ദൈർഘ്യമേറിയ നദിയായി കണക്കാക്കുന്നു. വടക്കുകിഴക്കൻ ആഫ്രിക്കയിലൂടെ വടക്കോട്ട് ഒഴുകി മെഡിറ്ററേനിയൻ കടലിൽ പതിക്കുന്നു. ഉഗാണ്ട, സൂഡാൻ, ഈജിപ്ത് ഉൾപ്പെടെ 11 രാജ്യങ്ങളിലൂടെ ഒഴുകുന്നു."
+    },
+    {
+      "level": 3,
+      "order": 4,
+      "title": "Smallest Country in the World",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "world-gk",
+        "geography",
+        "psc-kerala"
+      ],
+      "questionText": "Which is the smallest country in the world by area?",
+      "options": {
+        "a": "San Marino",
+        "b": "Monaco",
+        "c": "Vatican City",
+        "d": "Nauru"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Vatican City is the smallest country in the world.",
+      "wrongFeedback": "It is the headquarters of the Roman Catholic Church, located inside Rome, Italy.",
+      "hint": "It is the headquarters of the Roman Catholic Church.",
+      "explanation": "Vatican City (Holy See) is the smallest country in the world, both by area (approximately 0.44 sq km) and population (around 800). It is an independent city-state located within Rome, Italy, and serves as the headquarters of the Roman Catholic Church.",
+      "questionText_ml": "ലോകത്തിലെ ഏറ്റവും ചെറിയ രാജ്യം (വിസ്തൃതി) ഏതാണ്?",
+      "options_ml": {
+        "a": "സാൻ മറിനോ",
+        "b": "മൊണ്ടെ കാർലോ",
+        "c": "വത്തിക്കാൻ",
+        "d": "നൗറൂ"
+      },
+      "correctFeedback_ml": "ശരി! വത്തിക്കാൻ ആണ് ലോകത്തിലെ ഏറ്റവും ചെറിയ രാജ്യം.",
+      "wrongFeedback_ml": "ഇറ്റലിയിലെ റോമിനുള്ളിൽ സ്ഥിതിചെയ്യുന്ന, റോമൻ കത്തോലിക്ക സഭയുടെ ആസ്ഥാനമായ രാജ്യമാണ്.",
+      "hint_ml": "റോമൻ കത്തോലിക്ക സഭയുടെ ആസ്ഥാനമായ ഈ ചെറു രാജ്യം ഇറ്റലിയിലെ റോം നഗരത്തിനുള്ളിൽ സ്ഥിതിചെയ്യുന്നു.",
+      "explanation_ml": "ഏകദേശം 0.44 ചതുരശ്ര കിലോമീറ്ററും ഏകദേശം 800 ജനസംഖ്യയും ഉള്ള വത്തിക്കാൻ (Holy See) ആണ് ലോകത്തിലെ ഏറ്റവും ചെറിയ രാജ്യം. ഇറ്റലിയിലെ റോം നഗരത്തിനകത്ത് സ്ഥിതിചെയ്യുന്ന ഈ ചെറു രാഷ്ട്രം റോമൻ കത്തോലിക്ക സഭയുടെ ആസ്ഥാനമാണ്."
+    },
+    {
+      "level": 3,
+      "order": 5,
+      "title": "Largest Ocean in the World",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "world-gk",
+        "geography",
+        "psc-kerala"
+      ],
+      "questionText": "Which is the largest ocean in the world?",
+      "options": {
+        "a": "Atlantic Ocean",
+        "b": "Indian Ocean",
+        "c": "Arctic Ocean",
+        "d": "Pacific Ocean"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! The Pacific Ocean is the largest ocean in the world.",
+      "wrongFeedback": "This ocean covers more than 30% of Earth's surface.",
+      "hint": "It covers more than 30% of Earth's surface and contains the deepest trench.",
+      "explanation": "The Pacific Ocean is the largest and deepest ocean in the world, covering about 165 million square kilometres, which is more than 30% of Earth's total surface area. It contains the Mariana Trench, the deepest point on Earth at about 11,000 metres.",
+      "questionText_ml": "ലോകത്തിലെ ഏറ്റവും വലിയ സമുദ്രം ഏതാണ്?",
+      "options_ml": {
+        "a": "അറ്റ്‌ലാന്റിക് സമുദ്രം",
+        "b": "ഇന്ത്യൻ മഹാസമുദ്രം",
+        "c": "ആർട്ടിക് സമുദ്രം",
+        "d": "പസഫിക് സമുദ്രം"
+      },
+      "correctFeedback_ml": "ശരി! പസഫിക് സമുദ്രമാണ് ലോകത്തിലെ ഏറ്റവും വലിയ സമുദ്രം.",
+      "wrongFeedback_ml": "ഭൂമിയുടെ ഉപരിതലത്തിന്റെ 30 ശതമാനത്തിലധികം ഈ സമുദ്രം ഉൾക്കൊള്ളുന്നു.",
+      "hint_ml": "ഭൂമിയിലെ ആഴം കൂടിയ ഗർത്തമായ മരിയാനാ ട്രഞ്ചും ഉൾക്കൊള്ളുന്ന, ഭൂമിയുടെ 30% ഉൾക്കൊള്ളുന്ന സമുദ്രം.",
+      "explanation_ml": "ഏകദേശം 165 ദശലക്ഷം ചതുരശ്ര കിലോമീറ്ററോളം വിസ്തൃതിയുള്ള പസഫിക് ആണ് ലോകത്തിലെ ഏറ്റവും വലിയ സമുദ്രം. ഭൂമിയുടെ ആകെ ഉപരിതല വിസ്തൃതിയുടെ 30 ശതമാനത്തിലധികം ഇതിൽ ഉൾപ്പെടുന്നു. ഭൂമിയിലെ ഏറ്റവും ആഴം കൂടിയ ഗർത്തമായ മരിയാനാ ട്രഞ്ച് (ഏകദേശം 11,000 മീ.) ഈ സമുദ്രത്തിലാണ്."
+    },
+        {
+      "level": 4,
+      "order": 1,
+      "title": "Father of Atomic Energy in India",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "science",
+        "india",
+        "atomic-energy",
+        "psc-kerala"
+      ],
+      "questionText": "Who was the first Chairman of the Indian Atomic Energy Commission?",
+      "options": {
+        "a": "Vikram Sarabhai",
+        "b": "A. P. J. Abdul Kalam",
+        "c": "Homi J. Bhabha",
+        "d": "Shanti Swarup Bhatnagar"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Homi J. Bhabha was the first Chairman of the Atomic Energy Commission of India.",
+      "wrongFeedback": "He is widely regarded as the father of the Indian nuclear programme.",
+      "hint": "This scientist is known as the father of the Indian atomic programme.",
+      "explanation": "The Atomic Energy Commission of India was established in 1948. Dr. Homi Jehangir Bhabha became its first Chairman and played a foundational role in developing India's nuclear science and atomic energy programme. He is often called the father of the Indian atomic programme.",
+      "questionText_ml": "ഇന്ത്യൻ അറ്റോമിക് എനർജി കമ്മീഷന്റെ ആദ്യ ചെയർമാൻ ആരായിരുന്നു?",
+      "options_ml": {
+        "a": "വിക്രം സാരാഭായി",
+        "b": "എ. പി. ജെ. അബ്ദുൽ കലാം",
+        "c": "ഹോമി ജെ. ഭാഭാ",
+        "d": "ശാന്തി സ്വരൂപ് ഭട്നാഗർ"
+      },
+      "correctFeedback_ml": "ശരി! ഇന്ത്യൻ അറ്റോമിക് എനർജി കമ്മീഷന്റെ ആദ്യ ചെയർമാൻ ഹോമി ജെ. ഭാഭാ ആയിരുന്നു.",
+      "wrongFeedback_ml": "ഇന്ത്യൻ ആണവ പരിപാടിയുടെ പിതാവായി അറിയപ്പെടുന്ന ശാസ്ത്രജ്ഞനാണ് ഉത്തരം.",
+      "hint_ml": "ഇന്ത്യൻ ആണവശാസ്ത്രത്തിന്റെ പിതാവ് എന്നറിയപ്പെടുന്ന വ്യക്തിയെ ഓർക്കുക.",
+      "explanation_ml": "1948-ലാണ് ഇന്ത്യൻ അറ്റോമിക് എനർജി കമ്മീഷൻ സ്ഥാപിക്കപ്പെട്ടത്. അതിന്റെ ആദ്യ ചെയർമാനായി ഡോ. ഹോമി ജെഹാംഗീർ ഭാഭയെ നിയമിച്ചു. ഇന്ത്യയുടെ ആണവ ശാസ്ത്ര വികസനത്തിന് അടിത്തറ പാകിയ വ്യക്തിയാണ് അദ്ദേഹം."
+    },
+    {
+      "level": 4,
+      "order": 2,
+      "title": "Father of Microbiology",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "science",
+        "biology",
+        "microbiology",
+        "psc-kerala"
+      ],
+      "questionText": "Who is widely known as the \"Father of Microbiology\" in modern science?",
+      "options": {
+        "a": "Gregor Mendel",
+        "b": "Louis Pasteur",
+        "c": "Robert Koch",
+        "d": "Alexander Fleming"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! Louis Pasteur is widely known as the father of microbiology.",
+      "wrongFeedback": "He developed pasteurization and also created vaccines for rabies and anthrax.",
+      "hint": "His name is remembered in the term \"pasteurization\".",
+      "explanation": "Louis Pasteur made major contributions to microbiology, immunology, and chemistry. He disproved spontaneous generation, developed pasteurization, and created vaccines for rabies and anthrax. Because of these landmark contributions, he is widely known as the father of microbiology.",
+      "questionText_ml": "ആധുനിക ശാസ്ത്രത്തിൽ മൈക്രോബയോളജിയുടെ പിതാവ് എന്നറിയപ്പെടുന്നത് ആര്?",
+      "options_ml": {
+        "a": "ഗ്രിഗർ മെൻഡൽ",
+        "b": "ലൂയി പാസ്ചർ",
+        "c": "റോബർട്ട് കോച്ച്",
+        "d": "അലക്സാണ്ടർ ഫ്ലെമിംഗ്"
+      },
+      "correctFeedback_ml": "ശരി! ലൂയി പാസ്ചറാണ് മൈക്രോബയോളജിയുടെ പിതാവ് എന്നറിയപ്പെടുന്നത്.",
+      "wrongFeedback_ml": "പാസ്ചറൈസേഷൻ, പേപ്പട്ടി വിഷബാധയ്ക്കുള്ള വാക്സിൻ എന്നിവയിലൂടെ പ്രശസ്തനായ ശാസ്ത്രജ്ഞനാണ് ഉത്തരം.",
+      "hint_ml": "\"പാസ്ചറൈസേഷൻ\" എന്ന പദം ഓർക്കുക.",
+      "explanation_ml": "ലൂയി പാസ്ചർ മൈക്രോബയോളജി, ഇമ്മ്യൂണോളജി, രസതന്ത്രം തുടങ്ങിയ മേഖലകളിൽ വലിയ സംഭാവനകൾ നൽകി. സ്വയംജനന സിദ്ധാന്തം തെറ്റാണെന്ന് തെളിയിക്കുകയും പാസ്ചറൈസേഷൻ രീതി വികസിപ്പിക്കുകയും പേപ്പട്ടി വിഷബാധ, ആന്ത്രാക്സ് എന്നിവയ്ക്കുള്ള വാക്സിനുകൾ വികസിപ്പിക്കുകയും ചെയ്തു."
+    },
+    {
+      "level": 4,
+      "order": 3,
+      "title": "Turing Award",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "computer-science",
+        "awards",
+        "technology",
+        "psc-kerala"
+      ],
+      "questionText": "Which award is popularly known as the \"Nobel Prize of Computing\"?",
+      "options": {
+        "a": "Fields Medal",
+        "b": "Turing Award",
+        "c": "Pulitzer Prize",
+        "d": "Abel Prize"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The Turing Award is often called the Nobel Prize of Computing.",
+      "wrongFeedback": "It is named after a British mathematician considered one of the founders of computer science.",
+      "hint": "It is named after Alan Turing.",
+      "explanation": "The A.M. Turing Award is regarded as the highest distinction in computer science and is often called the Nobel Prize of Computing. It is named after Alan Turing, who made foundational contributions to theoretical computer science and artificial intelligence.",
+      "questionText_ml": "കമ്പ്യൂട്ടർ മേഖലയിലെ നോബേൽ എന്നറിയപ്പെടുന്ന പുരസ്കാരം ഏതാണ്?",
+      "options_ml": {
+        "a": "ഫീൽഡ്സ് മെഡൽ",
+        "b": "ട്യൂറിങ് പുരസ്കാരം",
+        "c": "പുലിറ്റ്സർ പുരസ്കാരം",
+        "d": "അബേൽ പ്രൈസ്"
+      },
+      "correctFeedback_ml": "ശരി! ട്യൂറിങ് പുരസ്കാരമാണ് കമ്പ്യൂട്ടർ മേഖലയിലെ നോബേൽ എന്നറിയപ്പെടുന്നത്.",
+      "wrongFeedback_ml": "കമ്പ്യൂട്ടർ ശാസ്ത്രത്തിന്റെ പിതാക്കന്മാരിൽ ഒരാളായി കരുതപ്പെടുന്ന ഒരു ബ്രിട്ടീഷ് ഗണിതശാസ്ത്രജ്ഞന്റെ പേരിലാണ് ഈ പുരസ്കാരം.",
+      "hint_ml": "അലൻ ട്യൂറിങ്ങിന്റെ പേരിലാണ് ഈ പുരസ്കാരം.",
+      "explanation_ml": "കമ്പ്യൂട്ടർ ശാസ്ത്ര മേഖലയിലെ ഏറ്റവും ഉയർന്ന ബഹുമതികളിലൊന്നാണ് എ.എം. ട്യൂറിങ് അവാർഡ്. അതുകൊണ്ടാണ് ഇതിനെ കമ്പ്യൂട്ടർ മേഖലയിലെ നോബേൽ എന്നുപോലും വിളിക്കുന്നത്. ആധുനിക കമ്പ്യൂട്ടർ ശാസ്ത്രത്തിനും കൃത്രിമ ബുദ്ധിക്കുമുള്ള അടിത്തറ പാകിയ അലൻ ട്യൂറിങ്ങിന്റെ പേരിലാണ് ഈ പുരസ്കാരം."
+    },
+    {
+      "level": 4,
+      "order": 4,
+      "title": "Brain of the Computer",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "computer-basics",
+        "technology",
+        "psc-kerala"
+      ],
+      "questionText": "Which part is commonly called the \"brain of the computer\"?",
+      "options": {
+        "a": "Monitor",
+        "b": "CPU",
+        "c": "Keyboard",
+        "d": "Hard Disk"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! CPU is called the brain of the computer.",
+      "wrongFeedback": "This unit processes instructions and controls all major operations of the computer.",
+      "hint": "It stands for Central Processing Unit.",
+      "explanation": "The CPU, or Central Processing Unit, is called the brain of the computer because it performs calculations, processes instructions, and manages the operation of all other components. It is the main processing chip of the system.",
+      "questionText_ml": "കമ്പ്യൂട്ടറിന്റെ തലച്ചോർ എന്നറിയപ്പെടുന്നത് ഏത് ഭാഗമാണ്?",
+      "options_ml": {
+        "a": "മോണിറ്റർ",
+        "b": "CPU",
+        "c": "കീബോർഡ്",
+        "d": "ഹാർഡ് ഡിസ്ക്"
+      },
+      "correctFeedback_ml": "ശരി! CPU ആണ് കമ്പ്യൂട്ടറിന്റെ തലച്ചോർ എന്നറിയപ്പെടുന്നത്.",
+      "wrongFeedback_ml": "കമ്പ്യൂട്ടറിലെ നിർദ്ദേശങ്ങൾ പ്രോസസ് ചെയ്യുകയും മറ്റ് ഭാഗങ്ങളെ നിയന്ത്രിക്കുകയും ചെയ്യുന്ന യൂണിറ്റാണ് ഇത്.",
+      "hint_ml": "Central Processing Unit എന്നതിന്റെ ചുരുക്കെഴുത്താണ് ഇത്.",
+      "explanation_ml": "CPU (Central Processing Unit) ആണ് കമ്പ്യൂട്ടറിന്റെ മുഖ്യ പ്രോസസിംഗ് ഘടകം. നിർദ്ദേശങ്ങൾ നിർവഹിക്കൽ, കണക്കുകൂട്ടൽ, നിയന്ത്രണം എന്നിവ ചെയ്യുന്നതിനാലാണ് ഇതിനെ കമ്പ്യൂട്ടറിന്റെ തലച്ചോർ എന്ന് വിളിക്കുന്നത്."
+    },
+    {
+      "level": 4,
+      "order": 5,
+      "title": "India's First Satellite",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "space",
+        "india",
+        "technology",
+        "psc-kerala"
+      ],
+      "questionText": "What was the name of India's first satellite?",
+      "options": {
+        "a": "Bhaskara",
+        "b": "INSAT",
+        "c": "Aryabhata",
+        "d": "Rohini"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Aryabhata was India's first satellite.",
+      "wrongFeedback": "It was named after an ancient Indian mathematician and astronomer.",
+      "hint": "It was launched in 1975 and named after a famous Indian astronomer.",
+      "explanation": "Aryabhata was India's first satellite, launched on 19 April 1975 from the Soviet Union. It was named after the ancient Indian mathematician and astronomer Aryabhata. The satellite marked a major milestone in India's space programme.",
+      "questionText_ml": "ഇന്ത്യയിലെ ആദ്യ ഉപഗ്രഹത്തിന്റെ പേര് ഏത്?",
+      "options_ml": {
+        "a": "ഭാസ്‌കര",
+        "b": "ഇൻസാറ്റ്",
+        "c": "ആര്യഭട്ട",
+        "d": "റോഹിണി"
+      },
+      "correctFeedback_ml": "ശരി! ആര്യഭട്ടയാണ് ഇന്ത്യയിലെ ആദ്യ ഉപഗ്രഹം.",
+      "wrongFeedback_ml": "ഒരു പ്രശസ്ത ഇന്ത്യൻ ഗണിതശാസ്ത്രജ്ഞന്റെയും ജ്യോതിശാസ്ത്രജ്ഞന്റെയും പേരാണ് ഇതിന് നൽകിയിരിക്കുന്നത്.",
+      "hint_ml": "1975-ൽ വിക്ഷേപിച്ച ഈ ഉപഗ്രഹത്തിന് ഒരു പ്രാചീന ഇന്ത്യൻ ശാസ്ത്രജ്ഞന്റെ പേരാണ് നൽകിയിരിക്കുന്നത്.",
+      "explanation_ml": "ഇന്ത്യയുടെ ആദ്യ ഉപഗ്രഹമാണ് ആര്യഭട്ട. 1975 ഏപ്രിൽ 19-ന് സോവിയറ്റ് യൂണിയനിൽ നിന്നാണ് ഇത് വിക്ഷേപിച്ചത്. പ്രശസ്ത പ്രാചീന ഇന്ത്യൻ ഗണിതശാസ്ത്രജ്ഞനും ജ്യോതിശാസ്ത്രജ്ഞനുമായ ആര്യഭട്ടന്റെ പേരിലാണ് ഇതിന് പേര് നൽകിയിരിക്കുന്നത്."
+    },
+    {
+      "level": 5,
+      "order": 1,
+      "title": "World Environment Day",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "important-days",
+        "environment",
+        "psc-kerala"
+      ],
+      "questionText": "When is World Environment Day observed every year?",
+      "options": {
+        "a": "March 22",
+        "b": "June 5",
+        "c": "April 7",
+        "d": "October 16"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! World Environment Day is observed on June 5.",
+      "wrongFeedback": "It is observed in the first week of June every year under the leadership of UNEP.",
+      "hint": "It is celebrated on the 5th day of the 6th month.",
+      "explanation": "World Environment Day is observed every year on June 5. It was established by the United Nations in 1972 during the Stockholm Conference on the Human Environment and is led globally by UNEP.",
+      "questionText_ml": "ലോക പരിസ്ഥിതി ദിനം എന്നാണ് ആചരിക്കുന്നത്?",
+      "options_ml": {
+        "a": "മാർച്ച് 22",
+        "b": "ജൂൺ 5",
+        "c": "ഏപ്രിൽ 7",
+        "d": "ഒക്ടോബർ 16"
+      },
+      "correctFeedback_ml": "ശരി! ലോക പരിസ്ഥിതി ദിനം ജൂൺ 5-നാണ് ആചരിക്കുന്നത്.",
+      "wrongFeedback_ml": "ഐക്യരാഷ്ട്രസഭയുടെ നേതൃത്വത്തിൽ ജൂൺ മാസത്തിന്റെ ആദ്യ വാരത്തിലാണ് ഈ ദിനം വരുന്നത്.",
+      "hint_ml": "ആറാം മാസത്തിലെ അഞ്ചാം തീയതിയാണ് ഉത്തരം.",
+      "explanation_ml": "എല്ലാ വർഷവും ജൂൺ 5-നാണ് ലോക പരിസ്ഥിതി ദിനം ആചരിക്കുന്നത്. 1972-ലെ സ്റ്റോക്ക്ഹോം കോൺഫറൻസിന്റെ ഭാഗമായി ഐക്യരാഷ്ട്രസഭ ഈ ദിനം പ്രഖ്യാപിച്ചു. UNEP ആണ് ഇതിന്റെ ആഗോള നേതൃത്വം വഹിക്കുന്നത്."
+    },
+    {
+      "level": 5,
+      "order": 2,
+      "title": "World Women's Day",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "important-days",
+        "women",
+        "psc-kerala"
+      ],
+      "questionText": "When is International Women's Day celebrated?",
+      "options": {
+        "a": "March 8",
+        "b": "April 18",
+        "c": "January 24",
+        "d": "November 11"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! International Women's Day is celebrated on March 8.",
+      "wrongFeedback": "It is celebrated in the second week of the third month.",
+      "hint": "It falls on the 8th day of March.",
+      "explanation": "International Women's Day is celebrated every year on March 8 to recognize the social, economic, cultural, and political achievements of women and to raise awareness about gender equality.",
+      "questionText_ml": "അന്താരാഷ്ട്ര വനിതാ ദിനം എന്നാണ് ആഘോഷിക്കുന്നത്?",
+      "options_ml": {
+        "a": "മാർച്ച് 8",
+        "b": "ഏപ്രിൽ 18",
+        "c": "ജനുവരി 24",
+        "d": "നവംബർ 11"
+      },
+      "correctFeedback_ml": "ശരി! അന്താരാഷ്ട്ര വനിതാ ദിനം മാർച്ച് 8-നാണ് ആഘോഷിക്കുന്നത്.",
+      "wrongFeedback_ml": "മൂന്നാം മാസത്തിലെ എട്ടാം തീയതിയാണ് ഈ ദിനം.",
+      "hint_ml": "മാർച്ച് മാസത്തിന്റെ എട്ടാം ദിവസമാണ് ഉത്തരം.",
+      "explanation_ml": "സ്ത്രീകളുടെ സാമൂഹിക, സാമ്പത്തിക, സാംസ്കാരിക, രാഷ്ട്രീയ നേട്ടങ്ങളെ ആദരിക്കുന്നതിനും ലിംഗസമത്വത്തെക്കുറിച്ച് ബോധവൽക്കരണം നടത്തുന്നതിനുമായി എല്ലാ വർഷവും മാർച്ച് 8-നാണ് അന്താരാഷ്ട്ര വനിതാ ദിനം ആഘോഷിക്കുന്നത്."
+    },
+    {
+      "level": 5,
+      "order": 3,
+      "title": "World Book Day",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "important-days",
+        "books",
+        "psc-kerala"
+      ],
+      "questionText": "When is World Book Day observed?",
+      "options": {
+        "a": "April 23",
+        "b": "March 8",
+        "c": "September 8",
+        "d": "October 10"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! World Book Day is observed on April 23.",
+      "wrongFeedback": "It is observed in memory of literary giants including Shakespeare and Cervantes.",
+      "hint": "It is celebrated in the fourth month on the 23rd day.",
+      "explanation": "World Book and Copyright Day is celebrated on April 23 every year under UNESCO. The date was chosen to honor the deaths of literary legends such as William Shakespeare and Miguel de Cervantes.",
+      "questionText_ml": "ലോക പുസ്തക ദിനം എന്നാണ് ആചരിക്കുന്നത്?",
+      "options_ml": {
+        "a": "ഏപ്രിൽ 23",
+        "b": "മാർച്ച് 8",
+        "c": "സെപ്റ്റംബർ 8",
+        "d": "ഒക്ടോബർ 10"
+      },
+      "correctFeedback_ml": "ശരി! ലോക പുസ്തക ദിനം ഏപ്രിൽ 23-നാണ് ആചരിക്കുന്നത്.",
+      "wrongFeedback_ml": "ഷേക്സ്പിയർ, സെർവാന്റസ് തുടങ്ങിയ സാഹിത്യകാരന്മാരുടെ സ്മരണയോടനുബന്ധിച്ചാണ് ഈ ദിനം ആചരിക്കുന്നത്.",
+      "hint_ml": "നാലാം മാസത്തിലെ 23-ാം തീയതി ഓർക്കുക.",
+      "explanation_ml": "യുനെസ്കോയുടെ നേതൃത്വത്തിൽ എല്ലാ വർഷവും ഏപ്രിൽ 23-നാണ് ലോക പുസ്തക-പകർപ്പവകാശ ദിനം ആചരിക്കുന്നത്. വില്യം ഷേക്സ്പിയർ, മിഗ്വൽ ഡി സെർവാന്റസ് എന്നീ സാഹിത്യപ്രതിഭകളുടെ സ്മരണാർത്ഥമാണ് ഈ തീയതി തിരഞ്ഞെടുക്കപ്പെട്ടത്."
+    },
+    {
+      "level": 5,
+      "order": 4,
+      "title": "World Health Day",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "important-days",
+        "health",
+        "psc-kerala"
+      ],
+      "questionText": "World Health Day is observed on which date?",
+      "options": {
+        "a": "June 5",
+        "b": "April 7",
+        "c": "October 16",
+        "d": "July 11"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! World Health Day is observed on April 7.",
+      "wrongFeedback": "It marks the anniversary of the founding of the World Health Organization.",
+      "hint": "It is observed on the 7th day of April.",
+      "explanation": "World Health Day is observed every year on April 7 to mark the anniversary of the founding of the World Health Organization (WHO) in 1948. Each year it highlights a priority global health issue.",
+      "questionText_ml": "ലോക ആരോഗ്യ ദിനം ഏത് തീയതിയിലാണ് ആചരിക്കുന്നത്?",
+      "options_ml": {
+        "a": "ജൂൺ 5",
+        "b": "ഏപ്രിൽ 7",
+        "c": "ഒക്ടോബർ 16",
+        "d": "ജൂലൈ 11"
+      },
+      "correctFeedback_ml": "ശരി! ലോക ആരോഗ്യ ദിനം ഏപ്രിൽ 7-നാണ് ആചരിക്കുന്നത്.",
+      "wrongFeedback_ml": "ലോകാരോഗ്യ സംഘടന സ്ഥാപിതമായ ദിനത്തിന്റെ വാർഷികമാണ് ഇത്.",
+      "hint_ml": "ഏപ്രിൽ മാസത്തിലെ ഏഴാം തീയതി ഓർക്കുക.",
+      "explanation_ml": "1948-ൽ ലോകാരോഗ്യ സംഘടന (WHO) സ്ഥാപിതമായതിന്റെ വാർഷികമായി എല്ലാ വർഷവും ഏപ്രിൽ 7-നാണ് ലോക ആരോഗ്യ ദിനം ആചരിക്കുന്നത്. ഓരോ വർഷവും ഒരു പ്രധാന ആരോഗ്യ വിഷയത്തിന് പ്രാധാന്യം നൽകിയാണ് ഈ ദിനാചരണം."
+    },
+    {
+      "level": 5,
+      "order": 5,
+      "title": "World Water Day",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "important-days",
+        "environment",
+        "water",
+        "psc-kerala"
+      ],
+      "questionText": "When is World Water Day observed?",
+      "options": {
+        "a": "March 22",
+        "b": "June 5",
+        "c": "April 23",
+        "d": "July 11"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! World Water Day is observed on March 22.",
+      "wrongFeedback": "It is observed in the third month and focuses on freshwater issues.",
+      "hint": "It is celebrated on the 22nd day of March.",
+      "explanation": "World Water Day is observed every year on March 22 to raise awareness about the importance of freshwater and advocate for sustainable management of water resources. It was first observed in 1993 following a United Nations recommendation.",
+      "questionText_ml": "ലോക ജല ദിനം എന്നാണ് ആചരിക്കുന്നത്?",
+      "options_ml": {
+        "a": "മാർച്ച് 22",
+        "b": "ജൂൺ 5",
+        "c": "ഏപ്രിൽ 23",
+        "d": "ജൂലൈ 11"
+      },
+      "correctFeedback_ml": "ശരി! ലോക ജല ദിനം മാർച്ച് 22-നാണ് ആചരിക്കുന്നത്.",
+      "wrongFeedback_ml": "മൂന്നാം മാസത്തിൽ വരുന്ന, ശുദ്ധജല സംരക്ഷണവുമായി ബന്ധപ്പെട്ട ദിനമാണ് ഇത്.",
+      "hint_ml": "മാർച്ച് മാസത്തിലെ 22-ാം തീയതി ഓർക്കുക.",
+      "explanation_ml": "ശുദ്ധജലത്തിന്റെ പ്രാധാന്യത്തെക്കുറിച്ച് ബോധവൽക്കരണം നടത്തുന്നതിനും ജലവിഭവങ്ങളുടെ സുസ്ഥിര വിനിയോഗം പ്രോത്സാഹിപ്പിക്കുന്നതിനുമായി എല്ലാ വർഷവും മാർച്ച് 22-നാണ് ലോക ജല ദിനം ആചരിക്കുന്നത്. ഐക്യരാഷ്ട്രസഭയുടെ ശുപാർശപ്രകാരം 1993 മുതലാണ് ഇത് ആചരിക്കാൻ തുടങ്ങിയത്."
+    }
+  ]
+}

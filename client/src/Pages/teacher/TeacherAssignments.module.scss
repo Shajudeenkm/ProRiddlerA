@@ -1,0 +1,383 @@
+// \client\src\Pages\teacher\TeacherAssignments.module.scss
+
+@use '@/styles/variables' as v;
+
+.page {
+  min-height: calc(100vh - 80px);
+  background: var(--color-bg-alt);
+  padding: 40px 20px 64px;
+}
+
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+/* ─── Back ───────────────────────────────────────────── */
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  margin-bottom: 24px;
+  transition: v.$transition;
+  &:hover { color: var(--color-text); }
+}
+
+/* ─── Header ─────────────────────────────────────────── */
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0 0 4px;
+  span { color: v.$color-primary; }
+  @media (max-width: v.$bp-sm) { font-size: 1.4rem; }
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.createBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 20px;
+  background: v.$color-primary;
+  color: #fff;
+  border: none;
+  border-radius: v.$radius-sm;
+  font-family: v.$font-primary;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: v.$transition;
+  white-space: nowrap;
+  min-height: 42px;
+
+  &:hover { background: v.$color-primary-dark; }
+}
+
+/* ─── Tabs ───────────────────────────────────────────── */
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 20px;
+  background: var(--color-card);
+  border-radius: v.$radius-md;
+  padding: 5px;
+  box-shadow: var(--shadow-sm);
+}
+
+.tab {
+  flex: 1;
+  padding: 8px 14px;
+  background: transparent;
+  border: none;
+  border-radius: v.$radius-sm;
+  font-family: v.$font-primary;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: v.$transition;
+
+  &:hover { color: var(--color-text); }
+}
+
+.tabActive {
+  background: v.$color-secondary;
+  color: #fff !important;
+}
+
+/* ─── Assignment card ────────────────────────────────── */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card {
+  background: var(--color-card);
+  border-radius: v.$radius-lg;
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: v.$transition;
+
+  &:hover { box-shadow: var(--shadow-md); }
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg-alt);
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.cardMeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* ─── Status chips ───────────────────────────────────── */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.chipDraft  { background: rgba(115,135,156,0.12); color: var(--color-text-muted); }
+.chipActive { background: rgba(40,167,69,0.12);   color: #1e7e34; }
+.chipClosed { background: rgba(220,53,69,0.1);    color: #c82333; }
+
+.quizTag {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+/* ─── Card actions ───────────────────────────────────── */
+.cardActions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.iconBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: v.$radius-sm;
+  background: var(--color-input-bg);
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: v.$transition;
+  font-size: 0.9rem;
+
+  &:hover { background: v.$color-secondary; color: #fff; }
+}
+
+.iconBtnActive {
+  background: rgba(40,167,69,0.1);
+  color: v.$color-success;
+  &:hover { background: v.$color-success; color: #fff; }
+}
+
+.activateBtn {
+  background: rgba(40,167,69,0.1);
+  color: v.$color-success;
+  &:hover { background: v.$color-success; color: #fff; }
+}
+
+.closeBtn {
+  background: rgba(242,177,21,0.1);
+  color: #b58500;
+  &:hover { background: v.$color-accent; color: v.$color-dark; }
+}
+
+.deleteBtn {
+  background: rgba(220,53,69,0.08);
+  color: v.$color-primary;
+  &:hover { background: v.$color-primary; color: #fff; }
+}
+
+/* ─── Card body ──────────────────────────────────────── */
+.cardBody {
+  padding: 14px 16px;
+}
+
+.cardTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0 0 4px;
+  line-height: 1.3;
+
+  &:hover { color: v.$color-primary; }
+}
+
+.cardDesc {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  margin: 0;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ─── Card footer ────────────────────────────────────── */
+.cardFooter {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 16px;
+  border-top: 1px solid var(--color-border);
+  flex-wrap: wrap;
+}
+
+.footerStat {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+.footerQ {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+.progressWrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 140px;
+}
+
+.progressBar {
+  flex: 1;
+  height: 5px;
+  background: var(--color-border);
+  border-radius: 999px;
+  overflow: hidden;
+  min-width: 60px;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, v.$color-primary, v.$color-accent);
+  border-radius: 999px;
+  transition: width 0.6s ease;
+}
+
+.progressLabel {
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.sharedBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: v.$color-success;
+  background: rgba(40,167,69,0.1);
+  padding: 2px 8px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ─── States ─────────────────────────────────────────── */
+.stateBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 64px 24px;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid var(--color-border);
+  border-top-color: v.$color-primary;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.emptyBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 56px 24px;
+  background: var(--color-card);
+  border-radius: v.$radius-lg;
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+  color: var(--color-text-muted);
+
+  strong { color: var(--color-text); font-size: 1rem; }
+  p      { margin: 0; font-size: 0.875rem; }
+}
+
+.emptyIcon { font-size: 2.5rem; }
+
+/* ─── Pagination ─────────────────────────────────────── */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pageInfo {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.pageButtons { display: flex; gap: 6px; }
+
+.pageBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid var(--color-border);
+  border-radius: v.$radius-sm;
+  background: var(--color-card);
+  color: var(--color-text);
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: v.$transition;
+
+  &:hover:not(:disabled) {
+    background: v.$color-secondary;
+    color: #fff;
+    border-color: v.$color-secondary;
+  }
+
+  &:disabled { opacity: 0.35; cursor: not-allowed; }
+}

@@ -1,0 +1,20 @@
+{
+  "topic": "HR & Behavioral",
+  "subject": {
+    "name": "HR & Behavioral"
+  },
+  "quiz": {
+    "displayName": "HR & Behavioral",
+    "description": "Master HR and behavioral interviews with confidence. From self-introduction and communication to STAR method scenarios, leadership, conflict resolution, and career goal articulation.",
+    "iconUrl": "/images/languages/hr.png",
+    "totalLevels": 5,
+    "questionsPerLevel": 50,
+    "totalDurationSec": 3600,
+    "passingScorePct": 50,
+    "maxHintsPerSession": 10
+  },
+  "defaultLevel": 1,
+  "questions": [
+    
+  ]
+}

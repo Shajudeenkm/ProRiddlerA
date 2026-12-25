@@ -1,0 +1,88 @@
+// client/src/styles/_variables.scss
+
+// Design tokens — extracted from original static site.
+// Use these in all .module.scss via @use '@/styles/variables' as v;
+//
+// HOW IT WORKS:
+//   These SCSS vars now point to CSS custom properties that change per theme.
+//   Light theme = :root values in global.scss
+//   Dark theme  = [data-theme="dark"] values in global.scss
+
+// ─── Theme-aware Colors (resolve to CSS vars at runtime) ─────────────────────
+$color-bg:           var(--color-bg);
+$color-bg-alt:       var(--color-bg-alt);
+$color-card:         var(--color-card);
+$color-text:         var(--color-text);
+$color-text-muted:   var(--color-text-muted);
+$color-text-light:   var(--color-text-light);
+$color-border:       var(--color-border);
+$color-input-bg:     var(--color-input-bg);
+
+// Theme-aware shadow tokens (added in v6)
+$shadow-sm:          var(--shadow-sm);
+$shadow-md:          var(--shadow-md);
+$shadow-lg:          var(--shadow-lg);
+
+// ─── Brand Colors (same in both themes) ──────────────────────────────────────
+$color-primary:      #e41a2b;   // Brand red — CTAs, hover, active
+$color-primary-dark: #b61522;
+$color-secondary:    #08135c;   // Deep navy — hero overlay, info bg
+$color-accent:       #f2b115;   // Quiz heading yellow
+$color-dark:         #000000;   // Category card bg
+$color-dark-alt:     #030d47;   // Footer bg
+
+// ─── Semantic Colors (same in both themes) ───────────────────────────────────
+$color-success:      #28a745;
+$color-success-dark: #1e7e34;
+$color-warning:      #f59e0b;
+$color-error:        #dc3545;
+$color-error-dark:   #b91c2c;
+$color-info:         #3b82f6;
+$color-card-bg:      #444444;
+$color-checkbox-bg:  #f35429;
+
+// ─── Status colors (tints) ───────────────────────────────────────────────────
+$color-perfect:      #28a745;
+$color-pass:         #f2b115;
+$color-fail:         #dc3545;
+$color-pending:      #f59e0b;
+$color-rejected:     #dc3545;
+$color-active:       #28a745;
+$color-draft:        #6b7280;
+$color-closed:       #08135c;
+
+// ─── Typography ──────────────────────────────────────────────────────────────
+$font-primary:    'Poppins', sans-serif;
+$font-mono:       'JetBrains Mono', 'Fira Code', Consolas, monospace;
+$font-base:       14px;
+$line-height:     1.471;
+
+// ─── Spacing ─────────────────────────────────────────────────────────────────
+$section-padding:    90px 0;
+$section-padding-sm: 75px 0;
+
+// ─── Borders ─────────────────────────────────────────────────────────────────
+$radius-sm: 5px;
+$radius-md: 10px;
+$radius-lg: 15px;
+$radius-xl: 20px;
+
+// ─── Transitions ─────────────────────────────────────────────────────────────
+$transition:        all 0.3s ease;
+$transition-fast:   all 0.15s ease;
+$transition-slow:   all 0.5s ease;
+$transition-smooth: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+
+// ─── Breakpoints ─────────────────────────────────────────────────────────────
+$bp-sm: 576px;
+$bp-md: 768px;
+$bp-lg: 992px;
+$bp-xl: 1200px;
+
+// ─── Z-index scale ───────────────────────────────────────────────────────────
+$z-header:    900;
+$z-overlay:   950;
+$z-dropdown:  1000;
+$z-modal:     1100;
+$z-toast:     1200;
+$z-tooltip:   1300;

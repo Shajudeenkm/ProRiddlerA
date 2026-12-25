@@ -1,0 +1,200 @@
+@use '@/styles/variables' as v;
+
+/* ─── Section ─────────────────────────────────────────────── */
+.section {
+  padding: 90px 0;
+  background: var(--color-bg);
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      v.$color-primary 30%,
+      v.$color-accent 70%,
+      transparent
+    );
+  }
+
+  @media (max-width: v.$bp-md) { padding: 64px 0; }
+  @media (max-width: v.$bp-sm) { padding: 48px 0; }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+  @media (max-width: v.$bp-sm) { padding: 0 16px; }
+}
+
+/* ─── Section head ────────────────────────────────────────── */
+.eyebrow {
+  display: block;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: v.$color-primary;
+  margin-bottom: 10px;
+}
+
+.title {
+  text-align: center;
+  color: v.$color-text;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  color: v.$color-text-muted;
+  font-size: 0.95rem;
+  margin-bottom: 56px;
+  line-height: 1.65;
+
+  @media (max-width: v.$bp-sm) {
+    margin-bottom: 36px;
+    font-size: 0.875rem;
+  }
+}
+
+/* ─── Grid ────────────────────────────────────────────────── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+
+  @media (max-width: v.$bp-lg) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  @media (max-width: v.$bp-sm) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+}
+
+/* ─── Card ────────────────────────────────────────────────── */
+.card {
+  background: var(--color-bg-alt);
+  padding: 36px 24px 28px;
+  border-radius: v.$radius-lg;
+  text-align: center;
+  transition: v.$transition;
+  position: relative;
+  overflow: hidden;
+  border: 1.5px solid transparent;
+
+  .num {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-size: 3rem;
+    font-weight: 700;
+    color: rgba(8, 19, 92, 0.04);
+    line-height: 1;
+    pointer-events: none;
+    user-select: none;
+
+    [data-theme="dark"] & {
+      color: rgba(255, 255, 255, 0.04);
+    }
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, v.$color-primary, v.$color-accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.35s ease;
+  }
+
+  &:hover {
+    background: var(--color-card);
+    border-color: rgba(228, 26, 43, 0.2);
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+
+    &::after { transform: scaleX(1); }
+
+    .icon {
+      background: v.$color-secondary;
+      transform: scale(1.1) rotate(-6deg);
+      box-shadow: 0 8px 24px rgba(8, 19, 92, 0.25);
+    }
+  }
+
+  h3 {
+    color: v.$color-text;
+    margin-bottom: 10px;
+    font-size: 1rem;
+    font-weight: 700;
+  }
+
+  p {
+    color: v.$color-text-muted;
+    font-size: 0.855rem;
+    line-height: 1.65;
+    margin: 0;
+  }
+
+  @media (max-width: v.$bp-md) { padding: 28px 18px 24px; }
+
+  @media (max-width: v.$bp-sm) {
+    padding: 24px 14px 20px;
+    border-radius: v.$radius-md;
+
+    h3 { font-size: 0.9rem; }
+    p  { font-size: 0.78rem; }
+  }
+}
+
+/* ─── Icon circle ─────────────────────────────────────────── */
+.icon {
+  width: 60px;
+  height: 60px;
+  background: v.$color-primary;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 1.4rem;
+  transition: background 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  z-index: 1;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    border-radius: 50%;
+    background: rgba(228, 26, 43, 0.12);
+    z-index: -1;
+    transition: background 0.3s ease;
+  }
+
+  @media (max-width: v.$bp-sm) {
+    width: 48px;
+    height: 48px;
+    font-size: 1.2rem;
+    margin-bottom: 14px;
+  }
+}

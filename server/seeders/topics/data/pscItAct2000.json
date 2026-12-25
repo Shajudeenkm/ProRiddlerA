@@ -1,0 +1,900 @@
+{
+  "topic": "IT Act 2000",
+  "subject": {
+    "name": "PSC Kerala"
+  },
+  "quiz": {
+    "displayName": "PSC Kerala",
+    "description": "Kerala PSC exam preparation — IT Act 2000. Bilingual (English + Malayalam).",
+    "iconUrl": "/images/categories/psc.png",
+    "totalLevels": 5,
+    "questionsPerLevel": 5,
+    "totalDurationSec": 600,
+    "passingScorePct": 50,
+    "maxHintsPerSession": 3
+  },
+  "defaultLevel": 1,
+  "questions": [
+    {
+      "level": 1,
+      "order": 1,
+      "title": "IT Act — Year Enacted",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "it-act",
+        "basics"
+      ],
+      "questionText": "In which year was the Information Technology Act enacted in India?",
+      "options": {
+        "a": "1998",
+        "b": "2000",
+        "c": "2005",
+        "d": "2008"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The IT Act was enacted in 2000.",
+      "wrongFeedback": "The IT Act came into force in October 2000.",
+      "hint": "It was enacted at the start of the new millennium.",
+      "explanation": "The Information Technology Act, 2000 (also known as ITA-2000, or the IT Act) is an Act of the Indian Parliament notified on 17 October 2000. It is the primary law in India dealing with cybercrime and electronic commerce.",
+      "questionText_ml": "ഇന്ത്യയിൽ ഇൻഫർമേഷൻ ടെക്നോളജി ആക്ട് ഏത് വർഷം പാസാക്കി?",
+      "options_ml": {
+        "a": "1998",
+        "b": "2000",
+        "c": "2005",
+        "d": "2008"
+      },
+      "correctFeedback_ml": "ശരി! ഇൻഫർമേഷൻ ടെക്നോളജി ആക്ട് 2000-ൽ പാസാക്കിയതാണ്.",
+      "wrongFeedback_ml": "ഇൻഫർമേഷൻ ടെക്നോളജി ആക്ട് 2000 ഒക്ടോബറിൽ പ്രാബല്യത്തിൽ വന്നു.",
+      "hint_ml": "പുതിയ സഹസ്രാബ്ദത്തിന്റെ തുടക്കത്തിലാണ് ഇത് പാസാക്കിയത്.",
+      "explanation_ml": "2000-ലെ ഇൻഫർമേഷൻ ടെക്നോളജി ആക്ട് ഇലക്ട്രോണിക് ഇടപാടുകൾക്ക് നിയമപരമായ അംഗീകാരം നൽകുന്നതിനും സൈബർ കുറ്റകൃത്യങ്ങൾ തടയുന്നതിനുമായി ഇന്ത്യൻ പാർലമെൻ്റ് പാസാക്കിയതാണ്."
+    },
+    {
+      "level": 1,
+      "order": 2,
+      "title": "IT Act — Age Limit for Minors",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "civil-excise-officer-2024",
+        "it-act",
+        "section-67b"
+      ],
+      "questionText": "Under the Information Technology Act 2000, what is the age limit for a person to be considered a 'child' in cases related to child pornography?",
+      "options": {
+        "a": "Below 18 years",
+        "b": "Below 16 years",
+        "c": "Below 12 years",
+        "d": "Below 14 years"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Anyone below 18 years is considered a child under this act.",
+      "wrongFeedback": "The legal age aligns with the general age of majority in India.",
+      "hint": "Think about the standard age required to vote in India.",
+      "explanation": "Section 67B of the IT Act 2000 deals with the punishment for publishing or transmitting material depicting children in sexually explicit acts. Under this section, an individual below the age of 18 years is legally considered a child.",
+      "questionText_ml": "വിവര സാങ്കേതിക നിയമം 2000 പ്രകാരം കുട്ടികളുടെ അശ്ലീല സാഹിത്യം കുറ്റമായി കണക്കാക്കുന്നതിന് കുട്ടിയുടെ പ്രായം എത്രയാണ്?",
+      "options_ml": {
+        "a": "18 വയസ്സിൽ താഴെ",
+        "b": "16 വയസ്സിൽ താഴെ",
+        "c": "12 വയസ്സിൽ താഴെ",
+        "d": "14 വയസ്സിൽ താഴെ"
+      },
+      "correctFeedback_ml": "ശരി! 18 വയസ്സിൽ താഴെയുള്ളവരെയാണ് ഈ നിയമപ്രകാരം കുട്ടിയായി കണക്കാക്കുന്നത്.",
+      "wrongFeedback_ml": "ഇന്ത്യയിലെ വോട്ടവകാശത്തിനുള്ള അതേ പ്രായപരിധിയാണ് ഇതിനും ബാധകം.",
+      "hint_ml": "ഇന്ത്യയിൽ മേജർ ആകുന്നതിനുള്ള പ്രായം ഓർക്കുക.",
+      "explanation_ml": "ഐ.ടി ആക്ട് സെക്ഷൻ 67 ബി പ്രകാരം, കുട്ടികളെ ഉൾപ്പെടുത്തിയുള്ള അശ്ലീല ദൃശ്യങ്ങൾ പ്രസിദ്ധീകരിക്കുകയോ പ്രചരിപ്പിക്കുകയോ ചെയ്യുന്നത് കുറ്റകരമാണ്. ഈ നിയമപ്രകാരം 18 വയസ്സിൽ താഴെയുള്ള വ്യക്തികളെയാണ് കുട്ടിയായി കണക്കാക്കുന്നത്."
+    },
+    {
+      "level": 1,
+      "order": 3,
+      "title": "IT Act — Cyber Pornography",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "fireman-2022",
+        "firewomen-2022",
+        "it-act"
+      ],
+      "questionText": "Publishing or transmitting obscene material in electronic form is generally known as what?",
+      "options": {
+        "a": "Cyber Personation",
+        "b": "Cyber Terrorism",
+        "c": "Cyber Pornography",
+        "d": "Cyber Identity Theft"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! It is known as Cyber Pornography.",
+      "wrongFeedback": "The term directly relates to obscene and explicit content.",
+      "hint": "Look for the option that describes explicit or obscene materials.",
+      "explanation": "Section 67 and 67A of the IT Act 2000 deal with the punishment for publishing or transmitting obscene or sexually explicit material in electronic form, which is widely recognized as cyber pornography.",
+      "questionText_ml": "ഇലക്ട്രോണിക് മാധ്യമങ്ങളിലൂടെ അശ്ലീലചിത്രങ്ങൾ പ്രചരിപ്പിക്കുകയോ അശ്ലീലവസ്തുക്കൾ ദർശിപ്പിക്കുകയോ ചെയ്യുന്നത് ഏത് പേരിലാണ് അറിയപ്പെടുന്നത്?",
+      "options_ml": {
+        "a": "സൈബർ ആൾമാറാട്ടം",
+        "b": "സൈബർ ഭീകരവാദം",
+        "c": "സൈബർ പോർണോഗ്രാഫി",
+        "d": "സൈബർ വ്യക്തിവിവര മോഷണം"
+      },
+      "correctFeedback_ml": "ശരി! ഇതിനെ സൈബർ പോർണോഗ്രാഫി എന്നാണ് വിളിക്കുന്നത്.",
+      "wrongFeedback_ml": "അശ്ലീല ഉള്ളടക്കങ്ങളുമായി നേരിട്ട് ബന്ധമുള്ള വാക്കാണ് ഉത്തരം.",
+      "hint_ml": "അശ്ലീല ചിത്രങ്ങളുമായി ബന്ധപ്പെട്ട വാക്ക് തിരഞ്ഞെടുക്കുക.",
+      "explanation_ml": "വിവര സാങ്കേതിക നിയമം 2000 ലെ സെക്ഷൻ 67 ഉം 67A ഉം ഇലക്ട്രോണിക് രൂപത്തിലുള്ള അശ്ലീല ഉള്ളടക്കങ്ങൾ പ്രസിദ്ധീകരിക്കുന്നതും പ്രചരിപ്പിക്കുന്നതും സംബന്ധിച്ചുള്ള കുറ്റകൃത്യങ്ങളെ (സൈബർ പോർണോഗ്രാഫി) കൈകാര്യം ചെയ്യുന്നു."
+    },
+    {
+      "level": 1,
+      "order": 4,
+      "title": "IT Act — Cyber Terrorism Section",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "fire-and-rescue-officer-2023",
+        "it-act",
+        "section-66f"
+      ],
+      "questionText": "Which section of the Information Technology Act deals with cyber terrorism?",
+      "options": {
+        "a": "Section 66B",
+        "b": "Section 66C",
+        "c": "Section 66F",
+        "d": "Section 66A"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Section 66F covers cyber terrorism.",
+      "wrongFeedback": "Look for the section designated with the letter 'F'.",
+      "hint": "Think of the 6th letter in the alphabet.",
+      "explanation": "Section 66F of the IT Act deals with Cyber Terrorism. Whoever commits or conspires to commit cyber terrorism shall be punishable with imprisonment which may extend to life. It is a cognizable and non-bailable offense.",
+      "questionText_ml": "ഐ.ടി. നിയമത്തിലെ ഏത് വകുപ്പാണ് സൈബർ ഭീകരതയെ കുറിച്ച് പ്രതിപാദിക്കുന്നത്?",
+      "options_ml": {
+        "a": "വകുപ്പ് 66B",
+        "b": "വകുപ്പ് 66C",
+        "c": "വകുപ്പ് 66F",
+        "d": "വകുപ്പ് 66A"
+      },
+      "correctFeedback_ml": "ശരി! വകുപ്പ് 66F ആണ് സൈബർ ഭീകരതയുമായി ബന്ധപ്പെട്ടിരിക്കുന്നത്.",
+      "wrongFeedback_ml": "സൈബർ ഭീകരതയെക്കുറിച്ച് പ്രതിപാദിക്കുന്നത് 'F' എന്ന അക്ഷരം വരുന്ന വകുപ്പിലാണ്.",
+      "hint_ml": "ഇംഗ്ലീഷ് അക്ഷരമാലയിലെ ആറാമത്തെ അക്ഷരം ഉൾപ്പെടുന്ന വകുപ്പ് ഓർക്കുക.",
+      "explanation_ml": "വിവരസാങ്കേതിക നിയമം സെക്ഷൻ 66F സൈബർ ഭീകരവാദത്തെ (Cyber Terrorism) കുറിച്ചാണ് പ്രതിപാദിക്കുന്നത്. ജീവപര്യന്തം തടവ് വരെ ശിക്ഷ ലഭിക്കാവുന്ന, ജാമ്യമില്ലാത്ത കുറ്റമാണിത്."
+    },
+    {
+      "level": 1,
+      "order": 5,
+      "title": "IT Act — ATM Card Theft",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "wpc-2023",
+        "it-act",
+        "section-66"
+      ],
+      "questionText": "Committing theft using another person's ATM card is a punishable offense under which law?",
+      "options": {
+        "a": "Section 70 IT Act",
+        "b": "Section 70 Indian Penal Code",
+        "c": "Section 66 IT Act",
+        "d": "Section 66 Indian Penal Code"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! It falls under Section 66 of the IT Act.",
+      "wrongFeedback": "Since it involves a digital transaction and computer resources, it primarily falls under the Information Technology Act.",
+      "hint": "An ATM is a computer resource, so an offense involving it is governed by the primary digital act.",
+      "explanation": "Misusing an ATM card falls under computer-related offenses. Section 66 of the Information Technology Act 2000 deals with computer-related offenses, including unauthorized access, data theft, and hacking.",
+      "questionText_ml": "മറ്റൊരു വ്യക്തിയുടെ എ.ടി.എം. കാർഡ് ഉപയോഗിച്ച് മോഷണം നടത്തുന്നത് ശിക്ഷാർഹമാക്കുന്നത് ഏത് നിയമം ആണ്?",
+      "options_ml": {
+        "a": "വകുപ്പ് 70 ഇൻഫർമേഷൻ ടെക്നോളജി നിയമം",
+        "b": "വകുപ്പ് 70 ഇന്ത്യൻ ശിക്ഷാ നിയമം",
+        "c": "വകുപ്പ് 66 ഇൻഫർമേഷൻ ടെക്നോളജി നിയമം",
+        "d": "വകുപ്പ് 66 ഇന്ത്യൻ ശിക്ഷാ നിയമം"
+      },
+      "correctFeedback_ml": "ശരി! ഇൻഫർമേഷൻ ടെക്നോളജി നിയമത്തിലെ വകുപ്പ് 66 പ്രകാരമാണിത്.",
+      "wrongFeedback_ml": "എടിഎം ഒരു കമ്പ്യൂട്ടർ സിസ്റ്റം ആയതിനാൽ ഇത് ഐ.ടി ആക്ടിന്റെ പരിധിയിലാണ് വരുന്നത്.",
+      "hint_ml": "കമ്പ്യൂട്ടർ സംബന്ധമായ കുറ്റകൃത്യങ്ങൾ കൈകാര്യം ചെയ്യുന്ന ഐ.ടി ആക്ട് വകുപ്പാണ് ഉത്തരം.",
+      "explanation_ml": "എ.ടി.എം കാർഡുകൾ പോലെയുള്ള ഇലക്ട്രോണിക് ഉപകരണങ്ങൾ വഴിയുള്ള മോഷണം കമ്പ്യൂട്ടർ സംബന്ധമായ കുറ്റകൃത്യങ്ങളുടെ (Computer related offences) പരിധിയിൽ വരുന്നു. ഐ.ടി നിയമത്തിലെ സെക്ഷൻ 66 ആണ് ഇതിനെതിരെ ശിക്ഷ ഉറപ്പാക്കുന്നത്."
+    },
+    {
+      "level": 2,
+      "order": 1,
+      "title": "Section 43 — Virus Damage to Computer",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "it-act",
+        "section-43",
+        "wpc-2024"
+      ],
+      "questionText": "Which provision of the Information Technology Act, 2000 deals with intentionally introducing a virus into a computer system and causing damage?",
+      "options": {
+        "a": "Section 43",
+        "b": "Section 65",
+        "c": "Section 72",
+        "d": "Section 77B"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Damage caused by introducing a virus without permission is covered under Section 43.",
+      "wrongFeedback": "Review the provision that deals with unauthorized damage, data loss, and virus attacks on computer systems.",
+      "hint": "This section mainly deals with penalty and compensation for damage to computer systems.",
+      "explanation": "Section 43 of the IT Act deals with penalty and compensation for damage to computer, computer system, or computer network. Clause (c) specifically covers introducing any computer contaminant or computer virus into a computer resource without permission. If done dishonestly or fraudulently, it can also attract Section 66.",
+      "questionText_ml": "മനഃപൂർവ്വം ഒരു കമ്പ്യൂട്ടർ സിസ്റ്റത്തിലേക്ക് വൈറസ് പ്രവേശിപ്പിച്ച് നശിപ്പിക്കുന്നതിനെക്കുറിച്ച് ഇൻഫർമേഷൻ ടെക്നോളജി ആക്ട് 2000ലെ ഏത് വകുപ്പ് പ്രതിപാദിക്കുന്നു?",
+      "options_ml": {
+        "a": "സെക്ഷൻ 43",
+        "b": "സെക്ഷൻ 65",
+        "c": "സെക്ഷൻ 72",
+        "d": "സെക്ഷൻ 77B"
+      },
+      "correctFeedback_ml": "ശരി! അനുമതിയില്ലാതെ വൈറസ് പ്രവേശിപ്പിച്ച് നാശനഷ്ടം വരുത്തുന്നത് സെക്ഷൻ 43 പ്രകാരമാണ് പരിഗണിക്കുന്നത്.",
+      "wrongFeedback_ml": "കമ്പ്യൂട്ടർ സംവിധാനങ്ങൾക്ക് നാശനഷ്ടം വരുത്തൽ, ഡാറ്റാ നാശം, വൈറസ് ആക്രമണം എന്നിവ കൈകാര്യം ചെയ്യുന്ന വകുപ്പ് വീണ്ടും നോക്കൂ.",
+      "hint_ml": "കമ്പ്യൂട്ടർ, കമ്പ്യൂട്ടർ സിസ്റ്റം എന്നിവയ്ക്ക് നാശം സംഭവിച്ചാൽ പിഴയും നഷ്ടപരിഹാരവും പറയുന്ന വകുപ്പാണിത്.",
+      "explanation_ml": "ഐ.ടി ആക്ടിലെ സെക്ഷൻ 43 കമ്പ്യൂട്ടർ, കമ്പ്യൂട്ടർ സിസ്റ്റം, കമ്പ്യൂട്ടർ നെറ്റ്‌വർക്ക് എന്നിവയ്ക്ക് നാശനഷ്ടം വരുത്തുന്നതുമായി ബന്ധപ്പെട്ട പിഴയും നഷ്ടപരിഹാരവും കുറിച്ചാണ്. അതിലെ 43(c) പ്രകാരം അനുമതിയില്ലാതെ വൈറസ് അല്ലെങ്കിൽ കമ്പ്യൂട്ടർ കണ്ടാമിനന്റ് പ്രവേശിപ്പിക്കുന്നത് കുറ്റകരമാണ്. ഇത് മനഃപൂർവ്വമോ വഞ്ചനാപരമായോ ചെയ്താൽ സെക്ഷൻ 66യും ബാധകമാകും."
+    },
+    {
+      "level": 2,
+      "order": 2,
+      "title": "Section 43 — When It Becomes a Computer Related Offence",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "it-act",
+        "section-43",
+        "section-66",
+        "si-mains-2024"
+      ],
+      "questionText": "According to the IT Act 2000, when do the acts mentioned under Section 43 become a computer-related offence punishable under Section 66?",
+      "options": {
+        "a": "When done dishonestly or fraudulently",
+        "b": "When done honestly but negligently",
+        "c": "When done accidentally without knowledge",
+        "d": "When done only by a public servant"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! The acts under Section 43 become punishable as a computer-related offence when done dishonestly or fraudulently.",
+      "wrongFeedback": "The legal test is based on the mental element behind the act, not the status of the offender.",
+      "hint": "Think of the words used in criminal law to indicate wrongful intention.",
+      "explanation": "Section 43 mainly provides civil liability such as compensation for unauthorized access, downloading, virus introduction, disruption, etc. However, when these acts are committed dishonestly or fraudulently, Section 66 applies and the conduct becomes a computer-related offence attracting criminal punishment.",
+      "questionText_ml": "ഐ.ടി ആക്ട് 2000 പ്രകാരം, സെക്ഷൻ 43-ൽ പറഞ്ഞിരിക്കുന്ന പ്രവൃത്തികൾ എപ്പോഴാണ് സെക്ഷൻ 66 പ്രകാരമുള്ള കമ്പ്യൂട്ടർ സംബന്ധമായ കുറ്റമായി മാറുന്നത്?",
+      "options_ml": {
+        "a": "സത്യസന്ധതയില്ലാതെ അല്ലെങ്കിൽ വഞ്ചനയോടെ ചെയ്താൽ",
+        "b": "സത്യസന്ധമായി പക്ഷേ അശ്രദ്ധയോടെ ചെയ്താൽ",
+        "c": "അറിയാതെയോ ആകസ്മികമായോ ചെയ്താൽ",
+        "d": "പൊതു ഉദ്യോഗസ്ഥൻ ചെയ്താൽ മാത്രം"
+      },
+      "correctFeedback_ml": "ശരി! സെക്ഷൻ 43-ലെ പ്രവൃത്തികൾ സത്യസന്ധതയില്ലാതെ അല്ലെങ്കിൽ വഞ്ചനയോടെ ചെയ്താൽ അത് സെക്ഷൻ 66 പ്രകാരമുള്ള കുറ്റമാകുന്നു.",
+      "wrongFeedback_ml": "കുറ്റമായി മാറുന്നതിന് പ്രവൃത്തി ചെയ്ത വ്യക്തിയുടെ പദവി അല്ല, പ്രവൃത്തിയുടെ മനോഭാവമാണ് പ്രധാനപ്പെട്ടത്.",
+      "hint_ml": "ക്രിമിനൽ നിയമത്തിൽ 'wrongful intention' സൂചിപ്പിക്കുന്ന രണ്ട് വാക്കുകൾ ഓർക്കൂ.",
+      "explanation_ml": "സെക്ഷൻ 43 പ്രകാരം അനധികൃത പ്രവേശനം, ഡൗൺലോഡ്, വൈറസ് പ്രവേശനം, ഡാറ്റ നശിപ്പിക്കൽ, തടസ്സം സൃഷ്ടിക്കൽ തുടങ്ങിയ പ്രവൃത്തികൾക്ക് നഷ്ടപരിഹാരം ബാധകമാണ്. എന്നാൽ ഇവ സത്യസന്ധതയില്ലാതെയോ വഞ്ചനാപരമായോ ചെയ്താൽ സെക്ഷൻ 66 ബാധകമാകുകയും അത് ക്രിമിനൽ കുറ്റമായി മാറുകയും ചെയ്യും."
+    },
+    {
+      "level": 2,
+      "order": 3,
+      "title": "Section 65 — Computer Source Documents",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "it-act",
+        "section-65",
+        "bfo-2024"
+      ],
+      "questionText": "Which provision of the IT Act protects computer source documents such as source code, beyond what is available under copyright law?",
+      "options": {
+        "a": "Section 43",
+        "b": "Section 65",
+        "c": "Section 66",
+        "d": "Section 70"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! Section 65 deals with tampering with computer source documents.",
+      "wrongFeedback": "Look for the section specifically aimed at source code and legally required computer records.",
+      "hint": "This section is about tampering with source documents, not general hacking.",
+      "explanation": "Section 65 of the IT Act deals with tampering with computer source documents. It punishes anyone who knowingly or intentionally conceals, destroys, or alters computer source code required to be kept or maintained by law. The punishment may extend to 3 years imprisonment, or fine up to Rs. 2 lakh, or both.",
+      "questionText_ml": "ഐ.ടി നിയമത്തിലെ ഈ വ്യവസ്ഥ, പകർപ്പവകാശ നിയമത്തിന് കീഴിൽ ലഭ്യമായതിലും അപ്പുറം കമ്പ്യൂട്ടർ സോഴ്‌സ് ഡോക്യുമെന്റുകൾ (കോഡുകൾ) സംരക്ഷിക്കുന്നതാണ്. അത് ഏത് വകുപ്പാണ്?",
+      "options_ml": {
+        "a": "സെക്ഷൻ 43",
+        "b": "സെക്ഷൻ 65",
+        "c": "സെക്ഷൻ 66",
+        "d": "സെക്ഷൻ 70"
+      },
+      "correctFeedback_ml": "ശരി! കമ്പ്യൂട്ടർ സോഴ്‌സ് ഡോക്യുമെന്റുകളുമായി ഇടപെടൽ സെക്ഷൻ 65 പ്രകാരമാണ് കൈകാര്യം ചെയ്യുന്നത്.",
+      "wrongFeedback_ml": "സാധാരണ ഹാക്കിങ്ങിനെയല്ല, സോഴ്‌സ് കോഡിനെയും നിയമപരമായി സൂക്ഷിക്കേണ്ട രേഖകളെയും സംബന്ധിച്ച വകുപ്പാണ് വേണ്ടത്.",
+      "hint_ml": "സോഴ്‌സ് ഡോക്യുമെന്റുകളുമായി കൈകടത്തൽ സംബന്ധിച്ച വകുപ്പാണ് ഇത്.",
+      "explanation_ml": "ഐ.ടി ആക്ടിലെ സെക്ഷൻ 65 'Tampering with computer source documents' എന്ന വിഷയത്തെക്കുറിച്ചാണ്. നിയമപ്രകാരം സൂക്ഷിക്കേണ്ട കമ്പ്യൂട്ടർ സോഴ്‌സ് കോഡ് മനഃപൂർവ്വം മറയ്ക്കുക, നശിപ്പിക്കുക, മാറ്റം വരുത്തുക എന്നിവ ഇതിൽ ഉൾപ്പെടുന്നു. പരമാവധി 3 വർഷം തടവോ 2 ലക്ഷം രൂപ പിഴയോ രണ്ടും കൂടിയോ ശിക്ഷ ലഭിക്കാം."
+    },
+    {
+      "level": 2,
+      "order": 4,
+      "title": "Section 66 — Unauthorized Access and Hacking",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "it-act",
+        "section-66",
+        "bfo-2024"
+      ],
+      "questionText": "Unauthorized access was gained into a joint academic network, files were deleted and added, and passwords were changed to deny access to approved users. Under which section of the IT Act does this offense fall?",
+      "options": {
+        "a": "Section 63",
+        "b": "Section 72",
+        "c": "Section 66",
+        "d": "Section 14"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Such hacking and unauthorized interference falls under Section 66.",
+      "wrongFeedback": "The offense described is a computer-related offence involving unauthorized access and alteration of digital resources.",
+      "hint": "Think of the provision commonly associated with hacking.",
+      "explanation": "Section 66 covers computer-related offences, often broadly understood as hacking-related acts. When a person dishonestly or fraudulently does any act referred to in Section 43, such as unauthorized access, alteration, deletion, or disruption of data and services, Section 66 is attracted.",
+      "questionText_ml": "ജോയിന്റ് അക്കാദമിക് നെറ്റ്‌വർക്കിലേക്ക് അനധികൃതമായി പ്രവേശനം നേടിയ ശേഷം, അംഗീകൃത ഉപയോക്താക്കൾക്ക് പ്രവേശനം നിഷേധിക്കാൻ ഫയലുകൾ ഇല്ലാതാക്കുകയും ചേർക്കുകയും പാസ്‌വേഡുകൾ മാറ്റുകയും ചെയ്തു. ഐ.ടി ആക്ട് പ്രകാരം ഇത് ഏത് വകുപ്പിൽപ്പെടുന്നു?",
+      "options_ml": {
+        "a": "സെക്ഷൻ 63",
+        "b": "സെക്ഷൻ 72",
+        "c": "സെക്ഷൻ 66",
+        "d": "സെക്ഷൻ 14"
+      },
+      "correctFeedback_ml": "ശരി! ഇത്തരത്തിലുള്ള ഹാക്കിംഗും അനധികൃത ഇടപെടലുകളും സെക്ഷൻ 66 പ്രകാരമാണ് വരുന്നത്.",
+      "wrongFeedback_ml": "ഇവിടെ പറയുന്ന കുറ്റം അനധികൃത പ്രവേശനം, ഡിജിറ്റൽ വിവരങ്ങളിൽ മാറ്റം വരുത്തൽ, സേവനം തടസ്സപ്പെടുത്തൽ എന്നിവയുമായി ബന്ധപ്പെട്ടതാണ്.",
+      "hint_ml": "ഹാക്കിങ്ങുമായി സാധാരണയായി ബന്ധിപ്പിക്കപ്പെടുന്ന വകുപ്പിനെ ഓർക്കൂ.",
+      "explanation_ml": "ഐ.ടി ആക്ടിലെ സെക്ഷൻ 66 കമ്പ്യൂട്ടർ സംബന്ധമായ കുറ്റകൃത്യങ്ങളെയാണ് പ്രതിപാദിക്കുന്നത്. സെക്ഷൻ 43-ൽ പറഞ്ഞിരിക്കുന്ന പ്രവൃത്തികൾ — അനധികൃത പ്രവേശനം, ഡാറ്റ ഇല്ലാതാക്കൽ, മാറ്റം വരുത്തൽ, സേവനം തടസ്സപ്പെടുത്തൽ എന്നിവ — സത്യസന്ധതയില്ലാതെ അല്ലെങ്കിൽ വഞ്ചനയോടെ ചെയ്താൽ സെക്ഷൻ 66 ബാധകമാകും."
+    },
+    {
+      "level": 2,
+      "order": 5,
+      "title": "Section 66C — Identity Theft",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "it-act",
+        "section-66c",
+        "sub-inspector-of-police-2023"
+      ],
+      "questionText": "Identity theft is punishable under which provision?",
+      "options": {
+        "a": "Section 356 of the Indian Penal Code, 1860",
+        "b": "Section 353 of the Indian Penal Code, 1860",
+        "c": "Section 66C of the Information Technology Act, 2000",
+        "d": "Section 65 of the Information Technology Act, 2008"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Identity theft is specifically punishable under Section 66C of the IT Act.",
+      "wrongFeedback": "The correct answer is found in the IT Act provision dealing with misuse of passwords, digital signatures, and unique identification features.",
+      "hint": "Look for the section that directly addresses identity theft in digital form.",
+      "explanation": "Section 66C of the IT Act prescribes punishment for identity theft. It applies when a person fraudulently or dishonestly makes use of another person's electronic signature, password, or any other unique identification feature. The punishment may extend to 3 years imprisonment and fine up to Rs. 1 lakh.",
+      "questionText_ml": "ഐഡന്റിറ്റി മോഷണത്തിന് ശിക്ഷ നൽകുന്നത് ഏത് നിയമവ്യവസ്ഥ പ്രകാരമാണ്?",
+      "options_ml": {
+        "a": "ഇന്ത്യൻ ശിക്ഷാ നിയമം 1860 ലെ സെക്ഷൻ 356",
+        "b": "ഇന്ത്യൻ ശിക്ഷാ നിയമം 1860 ലെ സെക്ഷൻ 353",
+        "c": "ഇൻഫർമേഷൻ ടെക്നോളജി ആക്ട് 2000 ലെ സെക്ഷൻ 66C",
+        "d": "ഇൻഫർമേഷൻ ടെക്നോളജി ആക്ട് 2008 ലെ സെക്ഷൻ 65"
+      },
+      "correctFeedback_ml": "ശരി! ഐഡന്റിറ്റി മോഷണം സെക്ഷൻ 66C പ്രകാരമാണ് ശിക്ഷാർഹമാകുന്നത്.",
+      "wrongFeedback_ml": "പാസ്‌വേഡ്, ഇലക്ട്രോണിക് സിഗ്നേച്ചർ, യുണീക് ഐഡന്റിഫിക്കേഷൻ ഫീച്ചറുകൾ ദുരുപയോഗം ചെയ്യുന്നതുമായി ബന്ധപ്പെട്ട ഐ.ടി ആക്ട് വകുപ്പ് വീണ്ടും നോക്കൂ.",
+      "hint_ml": "ഡിജിറ്റൽ രൂപത്തിലുള്ള ഐഡന്റിറ്റി മോഷണം നേരിട്ട് കൈകാര്യം ചെയ്യുന്ന വകുപ്പാണ് ഉത്തരം.",
+      "explanation_ml": "ഐ.ടി ആക്ടിലെ സെക്ഷൻ 66C ഐഡന്റിറ്റി മോഷണത്തെ കുറിച്ചാണ്. മറ്റൊരാളുടെ ഇലക്ട്രോണിക് സിഗ്നേച്ചർ, പാസ്‌വേഡ്, അല്ലെങ്കിൽ മറ്റ് യുണീക് തിരിച്ചറിയൽ സവിശേഷതകൾ ദുരുപയോഗം ചെയ്താൽ ഈ വകുപ്പ് ബാധകമാകും. പരമാവധി 3 വർഷം തടവും 1 ലക്ഷം രൂപ വരെ പിഴയും ലഭിക്കാം."
+    },
+    {
+      "level": 3,
+      "order": 1,
+      "title": "Section 66 — Maximum Punishment for Section 43 Acts",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "it-act",
+        "section-66",
+        "women-civil-excise-officer-2023"
+      ],
+      "questionText": "If a person commits any act mentioned in Section 43 dishonestly or fraudulently, what is the maximum punishment under the IT Act 2000?",
+      "options": {
+        "a": "Imprisonment up to 3 years and fine up to Rs. 1 lakh",
+        "b": "Imprisonment up to 2 years and fine up to Rs. 5 lakh",
+        "c": "Imprisonment up to 5 years and fine up to Rs. 2 lakh",
+        "d": "Imprisonment up to 3 years or fine up to Rs. 5 lakh or both"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! Section 66 provides imprisonment up to 3 years, or fine up to Rs. 5 lakh, or both.",
+      "wrongFeedback": "This punishment is higher than the civil consequences under Section 43 because dishonest or fraudulent intention makes it a criminal offense.",
+      "hint": "The punishment is tied to Section 66, not merely compensation under Section 43.",
+      "explanation": "Section 43 by itself mainly provides civil liability such as penalty and compensation. But if the same acts are committed dishonestly or fraudulently, Section 66 applies. The punishment under Section 66 may extend to imprisonment for 3 years, or fine which may extend to Rs. 5 lakh, or both.",
+      "questionText_ml": "ഐ.ടി ആക്ട് 2000 ലെ സെക്ഷൻ 43-ൽ പറയുന്ന പ്രവൃത്തികൾ ഒരു വ്യക്തി സത്യസന്ധതയില്ലാതെയോ വഞ്ചനാപരമായോ ചെയ്താൽ ലഭിക്കാവുന്ന പരമാവധി ശിക്ഷ ഏതാണ്?",
+      "options_ml": {
+        "a": "3 വർഷം വരെ തടവും 1 ലക്ഷം രൂപ വരെ പിഴയും",
+        "b": "2 വർഷം വരെ തടവും 5 ലക്ഷം രൂപ വരെ പിഴയും",
+        "c": "5 വർഷം വരെ തടവും 2 ലക്ഷം രൂപ വരെ പിഴയും",
+        "d": "3 വർഷം വരെ തടവോ 5 ലക്ഷം രൂപ വരെ പിഴയോ രണ്ടും കൂടിയോ"
+      },
+      "correctFeedback_ml": "ശരി! സെക്ഷൻ 66 പ്രകാരം 3 വർഷം വരെ തടവോ 5 ലക്ഷം രൂപ വരെ പിഴയോ രണ്ടും കൂടിയോ ലഭിക്കാം.",
+      "wrongFeedback_ml": "സെക്ഷൻ 43യിലെ സിവിൽ ബാധ്യതയെക്കാൾ കൂടുതലാണ് ഇവിടെ ശിക്ഷ, കാരണം ഇത് ക്രിമിനൽ കുറ്റമായി മാറുന്നു.",
+      "hint_ml": "നഷ്ടപരിഹാരമല്ല, സെക്ഷൻ 66 പ്രകാരമുള്ള ക്രിമിനൽ ശിക്ഷയാണ് ഇവിടെ ചോദിക്കുന്നത്.",
+      "explanation_ml": "സെക്ഷൻ 43 പ്രകാരം സാധാരണയായി പിഴയും നഷ്ടപരിഹാരവുമാണ് ബാധകമാകുന്നത്. എന്നാൽ അവിടെ പറയുന്ന പ്രവൃത്തികൾ സത്യസന്ധതയില്ലാതെയോ വഞ്ചനാപരമായോ ചെയ്താൽ സെക്ഷൻ 66 ബാധകമാകുന്നു. അപ്പോൾ പരമാവധി 3 വർഷം തടവോ 5 ലക്ഷം രൂപ വരെ പിഴയോ രണ്ടും കൂടിയോ ശിക്ഷ ലഭിക്കും."
+    },
+    {
+      "level": 3,
+      "order": 2,
+      "title": "Section 66 — Punishment for Hacking",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "it-act",
+        "section-66",
+        "police-constable-driver-2024"
+      ],
+      "questionText": "What is the punishment for hacking computers under the Information Technology Act, 2000?",
+      "options": {
+        "a": "5 years imprisonment or fine up to Rs. 10 lakh or both",
+        "b": "Life imprisonment",
+        "c": "3 years imprisonment or fine up to Rs. 5 lakh or both",
+        "d": "3 years imprisonment or fine up to Rs. 2 lakh or both"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Hacking/computer-related offences under Section 66 carry up to 3 years imprisonment or fine up to Rs. 5 lakh or both.",
+      "wrongFeedback": "The IT Act prescribes a specific term and fine for computer-related offences such as hacking.",
+      "hint": "The fine amount is higher than Rs. 2 lakh, but the jail term is not life imprisonment.",
+      "explanation": "Under Section 66 of the IT Act, computer-related offences, commonly referred to as hacking, are punishable with imprisonment for a term which may extend to 3 years, or with fine which may extend to Rs. 5 lakh, or with both. It is cognizable and bailable.",
+      "questionText_ml": "കമ്പ്യൂട്ടറുകൾ ഹാക്ക് ചെയ്തതിന് ലഭിക്കാവുന്ന ശിക്ഷ എന്താണ്?",
+      "options_ml": {
+        "a": "5 വർഷം തടവോ 10 ലക്ഷം രൂപ വരെ പിഴയോ രണ്ടും കൂടിയോ",
+        "b": "ജീവപര്യന്തം",
+        "c": "3 വർഷം തടവോ 5 ലക്ഷം രൂപ വരെ പിഴയോ രണ്ടും കൂടിയോ",
+        "d": "3 വർഷം തടവോ 2 ലക്ഷം രൂപ വരെ പിഴയോ രണ്ടും കൂടിയോ"
+      },
+      "correctFeedback_ml": "ശരി! സെക്ഷൻ 66 പ്രകാരം 3 വർഷം വരെ തടവോ 5 ലക്ഷം രൂപ വരെ പിഴയോ രണ്ടും കൂടിയോ ലഭിക്കാം.",
+      "wrongFeedback_ml": "കമ്പ്യൂട്ടർ സംബന്ധമായ കുറ്റങ്ങൾക്ക് ഐ.ടി ആക്ട് ഒരു നിശ്ചിത തടവും പിഴയും നിർദ്ദേശിക്കുന്നു.",
+      "hint_ml": "തടവുകാലം 3 വർഷമാണ്; പിഴ 2 ലക്ഷത്തിൽക്കാൾ കൂടുതലാണ്.",
+      "explanation_ml": "ഐ.ടി ആക്ടിലെ സെക്ഷൻ 66 പ്രകാരം ഹാക്കിംഗ് ഉൾപ്പെടുന്ന കമ്പ്യൂട്ടർ സംബന്ധമായ കുറ്റങ്ങൾക്ക് 3 വർഷം വരെ തടവോ 5 ലക്ഷം രൂപ വരെ പിഴയോ രണ്ടും കൂടിയോ ശിക്ഷ ലഭിക്കും. ഇത് cognizable and bailable കുറ്റമാണ്."
+    },
+    {
+      "level": 3,
+      "order": 3,
+      "title": "Section 66C — Punishment for Identity Theft",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "it-act",
+        "section-66c",
+        "source-unattributed"
+      ],
+      "questionText": "Under the Information Technology Act, 2000, what is the punishment for identity theft?",
+      "options": {
+        "a": "Up to 2 years imprisonment and fine up to Rs. 1 lakh",
+        "b": "Up to 2 years imprisonment and fine up to Rs. 2 lakh",
+        "c": "Up to 3 years imprisonment and fine up to Rs. 1 lakh",
+        "d": "Up to 3 years imprisonment and fine up to Rs. 2 lakh"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Identity theft under Section 66C is punishable with imprisonment up to 3 years and fine up to Rs. 1 lakh.",
+      "wrongFeedback": "The punishment is moderate in term, and the fine is lower than Rs. 2 lakh.",
+      "hint": "Recall the standard punishment often associated with Sections 66B, 66C, and 66D.",
+      "explanation": "Section 66C punishes identity theft, including dishonest or fraudulent use of another person's electronic signature, password, or any other unique identification feature. The punishment may extend to imprisonment for 3 years and fine up to Rs. 1 lakh.",
+      "questionText_ml": "2000-ലെ ഇൻഫർമേഷൻ ടെക്നോളജി ആക്ട് പ്രകാരം ഐഡന്റിറ്റി മോഷണത്തിന് ലഭിക്കാവുന്ന ശിക്ഷ എന്താണ്?",
+      "options_ml": {
+        "a": "2 വർഷം വരെ തടവും 1 ലക്ഷം രൂപ വരെ പിഴയും",
+        "b": "2 വർഷം വരെ തടവും 2 ലക്ഷം രൂപ വരെ പിഴയും",
+        "c": "3 വർഷം വരെ തടവും 1 ലക്ഷം രൂപ വരെ പിഴയും",
+        "d": "3 വർഷം വരെ തടവും 2 ലക്ഷം രൂപ വരെ പിഴയും"
+      },
+      "correctFeedback_ml": "ശരി! ഐഡന്റിറ്റി മോഷണത്തിന് 3 വർഷം വരെ തടവും 1 ലക്ഷം രൂപ വരെ പിഴയും ലഭിക്കാം.",
+      "wrongFeedback_ml": "ഇവിടെ തടവുകാലം 2 വർഷത്തിൽ കൂടുതലാണ്, പക്ഷേ പിഴ 2 ലക്ഷമല്ല.",
+      "hint_ml": "സെക്ഷൻ 66B, 66C, 66D എന്നിവയിൽ സാധാരണയായി കാണുന്ന ശിക്ഷാപരിധി ഓർക്കൂ.",
+      "explanation_ml": "സെക്ഷൻ 66C പ്രകാരം മറ്റൊരാളുടെ ഇലക്ട്രോണിക് സിഗ്നേച്ചർ, പാസ്‌വേഡ്, അല്ലെങ്കിൽ മറ്റേതെങ്കിലും യുണീക് തിരിച്ചറിയൽ സവിശേഷത സത്യസന്ധതയില്ലാതെ അല്ലെങ്കിൽ വഞ്ചനാപരമായി ഉപയോഗിക്കുന്നത് ഐഡന്റിറ്റി മോഷണമാണ്. ഇതിന് 3 വർഷം വരെ തടവും 1 ലക്ഷം രൂപ വരെ പിഴയും ലഭിക്കാം."
+    },
+    {
+      "level": 3,
+      "order": 4,
+      "title": "Section 66F — Maximum Punishment",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "it-act",
+        "section-66f",
+        "fireman-2022",
+        "firewomen-2022"
+      ],
+      "questionText": "What is the maximum punishment prescribed under the Information Technology Act for cyber terrorism?",
+      "options": {
+        "a": "Death penalty",
+        "b": "Life imprisonment",
+        "c": "14 years imprisonment",
+        "d": "12 years imprisonment"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! Cyber terrorism under Section 66F can be punished with imprisonment for life.",
+      "wrongFeedback": "This is one of the gravest offences under the IT Act and carries a very severe punishment.",
+      "hint": "The punishment is more severe than a fixed term of years.",
+      "explanation": "Section 66F deals with cyber terrorism. Whoever commits or conspires to commit cyber terrorism shall be punishable with imprisonment which may extend to imprisonment for life. It is a cognizable and non-bailable offence due to its seriousness.",
+      "questionText_ml": "സൈബർ ഭീകരവാദത്തിന് വിവരസാങ്കേതിക നിയമം പ്രതിപാദിക്കുന്ന പരമാവധി ശിക്ഷ ഏതാണ്?",
+      "options_ml": {
+        "a": "വധശിക്ഷ",
+        "b": "ജീവപര്യന്തം തടവ്",
+        "c": "14 വർഷം തടവ്",
+        "d": "12 വർഷം തടവ്"
+      },
+      "correctFeedback_ml": "ശരി! സെക്ഷൻ 66F പ്രകാരം ജീവപര്യന്തം തടവ് വരെ ലഭിക്കാം.",
+      "wrongFeedback_ml": "ഐ.ടി ആക്ടിലെ ഏറ്റവും ഗുരുതരമായ കുറ്റങ്ങളിൽ ഒന്നായതിനാൽ ശിക്ഷ വളരെ കർശനമാണ്.",
+      "hint_ml": "നിശ്ചിത വർഷങ്ങൾക്കുള്ള തടവിനെക്കാൾ കൂടുതൽ ഗുരുതരമായ ശിക്ഷയാണ് ഇവിടെ.",
+      "explanation_ml": "ഐ.ടി ആക്ടിലെ സെക്ഷൻ 66F സൈബർ ഭീകരവാദത്തെ കുറിച്ചാണ്. സൈബർ ഭീകരവാദം ചെയ്യുന്നവർക്കോ അത്തരമൊരു കുറ്റത്തിന് ഗൂഢാലോചന ചെയ്യുന്നവർക്കോ ജീവപര്യന്തം തടവ് വരെ ശിക്ഷ ലഭിക്കാം. ഇത് cognizable and non-bailable കുറ്റമാണ്."
+    },
+    {
+      "level": 3,
+      "order": 5,
+      "title": "Section 67A — Punishment for Repeat Offence",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "it-act",
+        "section-67a",
+        "source-unattributed"
+      ],
+      "questionText": "Under Section 67A, what is the maximum punishment for a second or subsequent conviction for publishing or transmitting material containing sexually explicit acts in electronic form?",
+      "options": {
+        "a": "Up to 5 years imprisonment and fine up to Rs. 10 lakh",
+        "b": "Up to 7 years imprisonment and fine up to Rs. 10 lakh",
+        "c": "Up to 7 years imprisonment and fine up to Rs. 15 lakh",
+        "d": "Up to 10 years imprisonment and fine up to Rs. 15 lakh"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! A repeat offence under Section 67A can attract up to 7 years imprisonment and fine up to Rs. 10 lakh.",
+      "wrongFeedback": "For a repeat offence, the jail term increases, but the fine remains within the same upper limit mentioned in the Act.",
+      "hint": "The punishment is higher than the first conviction, but the fine cap does not increase beyond Rs. 10 lakh.",
+      "explanation": "Section 67A deals with publishing or transmitting material containing sexually explicit acts in electronic form. For the first conviction, punishment may extend to 5 years and fine up to Rs. 10 lakh. For second or subsequent conviction, punishment may extend to 7 years and fine up to Rs. 10 lakh.",
+      "questionText_ml": "ഇലക്ട്രോണിക് രൂപത്തിൽ ലൈംഗികത വ്യക്തമാക്കുന്ന ഉള്ളടക്കം പ്രസിദ്ധീകരിക്കുകയോ പ്രചരിപ്പിക്കുകയോ ചെയ്തതിന് സെക്ഷൻ 67A പ്രകാരമുള്ള രണ്ടാമത്തെയോ തുടർ ശിക്ഷയോ ആയി ലഭിക്കാവുന്ന പരമാവധി ശിക്ഷ എന്താണ്?",
+      "options_ml": {
+        "a": "5 വർഷം വരെ തടവും 10 ലക്ഷം രൂപ വരെ പിഴയും",
+        "b": "7 വർഷം വരെ തടവും 10 ലക്ഷം രൂപ വരെ പിഴയും",
+        "c": "7 വർഷം വരെ തടവും 15 ലക്ഷം രൂപ വരെ പിഴയും",
+        "d": "10 വർഷം വരെ തടവും 15 ലക്ഷം രൂപ വരെ പിഴയും"
+      },
+      "correctFeedback_ml": "ശരി! സെക്ഷൻ 67A പ്രകാരമുള്ള ആവർത്തിച്ച കുറ്റത്തിന് 7 വർഷം വരെ തടവും 10 ലക്ഷം രൂപ വരെ പിഴയും ലഭിക്കാം.",
+      "wrongFeedback_ml": "ആദ്യ കുറ്റത്തേക്കാൾ തടവുകാലം കൂടും, എന്നാൽ പിഴയുടെ പരമാവധി പരിധി അതേപടി തന്നെയിരിക്കും.",
+      "hint_ml": "ആദ്യ ശിക്ഷയെക്കാൾ തടവ് കൂടും, പക്ഷേ പിഴ 10 ലക്ഷത്തിൽ കൂടുതൽ ആകില്ല.",
+      "explanation_ml": "സെക്ഷൻ 67A ഇലക്ട്രോണിക് രൂപത്തിൽ ലൈംഗികത വ്യക്തമായി അടങ്ങിയ ഉള്ളടക്കം പ്രസിദ്ധീകരിക്കുന്നതോ പ്രചരിപ്പിക്കുന്നതോ സംബന്ധിച്ച വകുപ്പാണ്. ആദ്യ കുറ്റത്തിന് 5 വർഷം വരെ തടവും 10 ലക്ഷം രൂപ വരെ പിഴയും ലഭിക്കും. രണ്ടാമത്തെയോ ആവർത്തിച്ചോ ചെയ്യുന്ന കുറ്റത്തിന് 7 വർഷം വരെ തടവും 10 ലക്ഷം രൂപ വരെ പിഴയും ലഭിക്കും."
+    },
+        {
+      "level": 4,
+      "order": 1,
+      "title": "Scenario — Virus Used to Destroy Official Report",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "it-act",
+        "section-43",
+        "woman-fire-and-rescue-officer-2024"
+      ],
+      "questionText": "An employee wanted to find and destroy an important official report stored in another person's computer. A co-worker provided the necessary facilities, and the employee inserted a virus into that computer and destroyed the report. Which offense under the IT Act is involved here?",
+      "options": {
+        "a": "Tampering with computer source code",
+        "b": "Damage to computer, computer system, etc.",
+        "c": "Breach of privacy",
+        "d": "Cyber terrorism"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! Introducing a virus and destroying data amounts to causing damage to a computer system under Section 43.",
+      "wrongFeedback": "The facts focus on unauthorized damage and virus-based destruction, not source code tampering or cyber terrorism.",
+      "hint": "Focus on the act of causing damage to the computer system and stored data.",
+      "explanation": "This fact situation matches Section 43 of the IT Act, especially the clauses dealing with introduction of a virus, destruction of data, and damage to a computer or computer system. Section 43 primarily deals with civil liability such as penalty and compensation. If the act is done dishonestly or fraudulently, Section 66 may also apply as a criminal computer-related offence.",
+      "questionText_ml": "ഒരു വ്യക്തിയുടെ കമ്പ്യൂട്ടറിൽ സൂക്ഷിച്ചിരുന്ന നിർണായക ഔദ്യോഗിക റിപ്പോർട്ട് കണ്ടെത്തി നശിപ്പിക്കാൻ മറ്റൊരാൾ സഹപ്രവർത്തകന്റെ സഹായത്തോടെ ആ കമ്പ്യൂട്ടറിൽ വൈറസ് പ്രവേശിപ്പിച്ചു റിപ്പോർട്ട് നശിപ്പിച്ചു. ഇവിടെ ഏത് കുറ്റമാണ് ബാധകമാകുന്നത്?",
+      "options_ml": {
+        "a": "കമ്പ്യൂട്ടർ സോഴ്‌സ് കോഡുമായി കൈകടത്തൽ",
+        "b": "കമ്പ്യൂട്ടർ, കമ്പ്യൂട്ടർ സിസ്റ്റം മുതലായവയ്ക്ക് നാശനഷ്ടം വരുത്തൽ",
+        "c": "സ്വകാര്യത ലംഘനം",
+        "d": "സൈബർ ഭീകരവാദം"
+      },
+      "correctFeedback_ml": "ശരി! വൈറസ് പ്രവേശിപ്പിച്ച് ഡാറ്റ നശിപ്പിക്കുന്നത് സെക്ഷൻ 43 പ്രകാരമുള്ള കമ്പ്യൂട്ടർ നാശനഷ്ടമാണ്.",
+      "wrongFeedback_ml": "ഇവിടെ പ്രധാനമായുള്ളത് സോഴ്‌സ് കോഡിനോടുള്ള ഇടപെടൽ അല്ല, വൈറസ് മുഖേന കമ്പ്യൂട്ടറിനും ഡാറ്റയ്ക്കും നാശം വരുത്തലാണ്.",
+      "hint_ml": "കമ്പ്യൂട്ടർ സിസ്റ്റത്തിനും അതിലെ ഡാറ്റയ്ക്കും നാശം വരുത്തിയ പ്രവൃത്തിയിലാണ് ശ്രദ്ധിക്കേണ്ടത്.",
+      "explanation_ml": "ഇവിടെ പറയുന്ന സംഭവവിവരണം ഐ.ടി ആക്ടിലെ സെക്ഷൻ 43-നോടാണ് ചേർന്നുനിൽക്കുന്നത്. പ്രത്യേകിച്ച് വൈറസ് പ്രവേശിപ്പിക്കൽ, ഡാറ്റ നശിപ്പിക്കൽ, കമ്പ്യൂട്ടർ സിസ്റ്റത്തിന് നാശം വരുത്തൽ എന്നിവ ഈ വകുപ്പിന്റെ പരിധിയിൽ വരുന്നു. ഇത് സത്യസന്ധതയില്ലാതെയോ വഞ്ചനാപരമായോ ചെയ്താൽ സെക്ഷൻ 66യും ബാധകമാകാം."
+    },
+    {
+      "level": 4,
+      "order": 2,
+      "title": "Scenario — Failure to Protect Sensitive Personal Data",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "it-act",
+        "section-43a",
+        "civil-police-officer-2024"
+      ],
+      "questionText": "Under the Information Technology Act, 2000, who is liable to pay compensation for failure to protect sensitive personal data or information?",
+      "options": {
+        "a": "Government agencies only",
+        "b": "Only persons directly handling the data",
+        "c": "Any body corporate possessing, dealing with, or handling sensitive personal data or information",
+        "d": "Non-profit institutions only"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Section 43A applies to body corporates handling sensitive personal data or information.",
+      "wrongFeedback": "The liability is not restricted only to government agencies or only to non-profit institutions.",
+      "hint": "Think of the entities that collect, store, or process customer data in the ordinary course of business.",
+      "explanation": "Section 43A provides compensation for failure to protect data. When a body corporate possessing, dealing with, or handling sensitive personal data or information is negligent in implementing and maintaining reasonable security practices and procedures, and this causes wrongful loss or wrongful gain, it is liable to pay damages by way of compensation to the affected person.",
+      "questionText_ml": "2000-ലെ വിവരസാങ്കേതിക നിയമപ്രകാരം, സെൻസിറ്റീവ് സ്വഭാവമുള്ള വ്യക്തിഗത ഡാറ്റയോ വിവരങ്ങളോ സംരക്ഷിക്കുന്നതിൽ പരാജയപ്പെട്ടാൽ നഷ്ടപരിഹാരം നൽകാൻ ആരാണ് ബാധ്യസ്ഥർ?",
+      "options_ml": {
+        "a": "സർക്കാർ ഏജൻസികൾ മാത്രം",
+        "b": "ഡാറ്റ നേരിട്ട് കൈകാര്യം ചെയ്യുന്ന വ്യക്തികൾ മാത്രം",
+        "c": "സെൻസിറ്റീവ് വ്യക്തിഗത ഡാറ്റയോ വിവരങ്ങളോ കൈവശം വയ്ക്കുന്നതോ കൈകാര്യം ചെയ്യുന്നതോ ചെയ്യുന്ന ഏതൊരു ബോഡി കോർപ്പറേറ്റും",
+        "d": "ലാഭേച്ഛയില്ലാത്ത സ്ഥാപനങ്ങൾ മാത്രം"
+      },
+      "correctFeedback_ml": "ശരി! സെക്ഷൻ 43A പ്രകാരം സെൻസിറ്റീവ് ഡാറ്റ കൈകാര്യം ചെയ്യുന്ന ബോഡി കോർപ്പറേറ്റുകൾക്ക് ബാധ്യതയുണ്ട്.",
+      "wrongFeedback_ml": "ഈ ബാധ്യത സർക്കാർ സ്ഥാപനങ്ങളിൽ മാത്രം ഒതുങ്ങുന്നതല്ല; നോൺ-പ്രോഫിറ്റ് സ്ഥാപനങ്ങളിൽ മാത്രം ചുരുങ്ങുന്നതുമല്ല.",
+      "hint_ml": "വ്യവസായപരമായി ഉപഭോക്തൃ ഡാറ്റ ശേഖരിക്കുന്നതോ സൂക്ഷിക്കുന്നതോ പ്രോസസ് ചെയ്യുന്നതോ ചെയ്യുന്ന സ്ഥാപനങ്ങളെ ചിന്തിക്കൂ.",
+      "explanation_ml": "സെക്ഷൻ 43A ഡാറ്റ സംരക്ഷണത്തിൽ പരാജയപ്പെടുന്നതുമായി ബന്ധപ്പെട്ട നഷ്ടപരിഹാരത്തെ കുറിച്ചാണ്. ഒരു ബോഡി കോർപ്പറേറ്റ് സെൻസിറ്റീവ് വ്യക്തിഗത ഡാറ്റ കൈകാര്യം ചെയ്യുമ്പോൾ ആവശ്യമായ സുരക്ഷാ മാനദണ്ഡങ്ങൾ പാലിക്കാൻ അശ്രദ്ധ കാണിച്ച് അതിലൂടെ തെറ്റായ നഷ്ടമോ ലാഭമോ ഉണ്ടായാൽ, ബാധിത വ്യക്തിക്ക് നഷ്ടപരിഹാരം നൽകേണ്ട ബാധ്യത ആ സ്ഥാപനത്തിനുണ്ടാകും."
+    },
+    {
+      "level": 4,
+      "order": 3,
+      "title": "Scenario — Unauthorized Entry into Another's Computer",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "it-act",
+        "section-66",
+        "fire-rescue-officer-2023"
+      ],
+      "questionText": "If a person, without the owner's permission, dishonestly or fraudulently gains unauthorized access to another person's computer, what action is attracted under the Information Technology Act, 2000?",
+      "options": {
+        "a": "Hacking only",
+        "b": "Section 66 — Computer related offence",
+        "c": "Section 66C — Identity theft",
+        "d": "Section 43 only, with civil penalty alone"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! Dishonest or fraudulent unauthorized access attracts Section 66 as a computer-related offence.",
+      "wrongFeedback": "Unauthorized access with dishonest or fraudulent intention crosses beyond mere civil liability.",
+      "hint": "When Section 43 acts are done with criminal intent, another section becomes applicable.",
+      "explanation": "Unauthorized access without permission may fall under Section 43 in terms of compensation. However, when it is committed dishonestly or fraudulently, Section 66 is attracted and the conduct becomes a computer-related offence. This is the correct legal treatment under the IT Act.",
+      "questionText_ml": "കമ്പ്യൂട്ടറിന്റെ ഉടമയുടെ അനുമതിയില്ലാതെ ആരെങ്കിലും അനധികൃതമായി സത്യസന്ധതയില്ലാതെയോ വഞ്ചനാപരമായോ ഒരു കമ്പ്യൂട്ടറിൽ പ്രവേശിച്ചാൽ വിവരസാങ്കേതിക നിയമം 2000 പ്രകാരം എന്ത് നടപടി ആണ് ബാധകമാകുന്നത്?",
+      "options_ml": {
+        "a": "ഹാക്കിംഗ് മാത്രം",
+        "b": "വകുപ്പ് 66 — കമ്പ്യൂട്ടർ സംബന്ധമായ കുറ്റം",
+        "c": "വകുപ്പ് 66C — ഐഡന്റിറ്റി മോഷണം",
+        "d": "വകുപ്പ് 43 മാത്രം; സിവിൽ പിഴ മാത്രം"
+      },
+      "correctFeedback_ml": "ശരി! സത്യസന്ധതയില്ലാത്തതോ വഞ്ചനാപരമായതോ ആയ അനധികൃത പ്രവേശനം സെക്ഷൻ 66 പ്രകാരമുള്ള കമ്പ്യൂട്ടർ സംബന്ധമായ കുറ്റമാണ്.",
+      "wrongFeedback_ml": "ഇവിടെ വെറും സിവിൽ നഷ്ടപരിഹാരം മാത്രം മതിയാകില്ല; ക്രിമിനൽ മനോഭാവം ഉള്ളതിനാൽ കൂടുതൽ ഗുരുതരമായ വകുപ്പ് ബാധകമാകും.",
+      "hint_ml": "സെക്ഷൻ 43-ലെ പ്രവൃത്തികൾ ക്രിമിനൽ ഉദ്ദേശത്തോടെ ചെയ്താൽ ബാധകമാകുന്ന വകുപ്പിനെ ഓർക്കൂ.",
+      "explanation_ml": "അനുമതിയില്ലാതെ കമ്പ്യൂട്ടറിൽ പ്രവേശിക്കുന്നത് ആദ്യം സെക്ഷൻ 43 പ്രകാരമുള്ള നഷ്ടപരിഹാരത്തിന്റെ വിഷയമായിരിക്കും. എന്നാൽ ഇത് സത്യസന്ധതയില്ലാതെയോ വഞ്ചനാപരമായോ ചെയ്താൽ സെക്ഷൻ 66 ബാധകമാകുകയും അത് കമ്പ്യൂട്ടർ സംബന്ധമായ ക്രിമിനൽ കുറ്റമായി മാറുകയും ചെയ്യും."
+    },
+    {
+      "level": 4,
+      "order": 4,
+      "title": "Scenario — Obscene Images Sent by Email",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "it-act",
+        "section-67a",
+        "wpc-2024"
+      ],
+      "questionText": "Mr. A sent obscene images through email to some co-workers in his office. According to the PSC source, violation of which section of the IT Act, 2000 is involved?",
+      "options": {
+        "a": "Section 66F",
+        "b": "Section 67A",
+        "c": "Section 68A",
+        "d": "Section 77B"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! As per the PSC source, this is treated as a violation of Section 67A.",
+      "wrongFeedback": "The relevant provision is the one dealing with electronically transmitted obscene or sexually explicit material.",
+      "hint": "Look at the section that is closely associated with sexually explicit content in electronic form.",
+      "explanation": "In the PSC source provided, sending obscene images through email is keyed to Section 67A. Section 67A deals with publishing or transmitting material containing sexually explicit acts in electronic form. It is a serious offence and is cognizable and non-bailable.",
+      "questionText_ml": "Mr. A തന്റെ ഓഫീസിലെ ചില സഹപ്രവർത്തകർക്ക് ഇ-മെയിൽ വഴി അശ്ലീല ചിത്രങ്ങൾ അയച്ചു. PSC ഉറവിടപ്രകാരം, ഇത് ഐ.ടി ആക്ട് 2000 ലെ ഏത് വകുപ്പിന്റെ ലംഘനമാണ്?",
+      "options_ml": {
+        "a": "സെക്ഷൻ 66F",
+        "b": "സെക്ഷൻ 67A",
+        "c": "സെക്ഷൻ 68A",
+        "d": "സെക്ഷൻ 77B"
+      },
+      "correctFeedback_ml": "ശരി! നൽകിയ PSC ഉറവിടപ്രകാരം ഇത് സെക്ഷൻ 67A ലംഘനമായാണ് കണക്കാക്കുന്നത്.",
+      "wrongFeedback_ml": "ഇലക്ട്രോണിക് രൂപത്തിൽ അശ്ലീലമോ ലൈംഗികത വ്യക്തമാക്കുന്ന ഉള്ളടക്കമോ പ്രചരിപ്പിക്കുന്നതുമായി ബന്ധപ്പെട്ട വകുപ്പാണ് വേണ്ടത്.",
+      "hint_ml": "ഇലക്ട്രോണിക് രൂപത്തിലുള്ള ലൈംഗികമായി വ്യക്തമായ ഉള്ളടക്കവുമായി ബന്ധപ്പെട്ട വകുപ്പിനെ ഓർക്കൂ.",
+      "explanation_ml": "നൽകിയ PSC ഉറവിടത്തിൽ, ഇ-മെയിൽ വഴി അശ്ലീല ചിത്രങ്ങൾ അയക്കുന്നത് സെക്ഷൻ 67A പ്രകാരമാണ് ഉത്തരമായി നൽകിയിരിക്കുന്നത്. സെക്ഷൻ 67A ഇലക്ട്രോണിക് രൂപത്തിൽ ലൈംഗികത വ്യക്തമായ ഉള്ളടക്കം പ്രസിദ്ധീകരിക്കുന്നതും പ്രചരിപ്പിക്കുന്നതുമായി ബന്ധപ്പെട്ടതാണ്. ഇത് ഗൗരവമേറിയ കുറ്റമാണ്."
+    },
+    {
+      "level": 4,
+      "order": 5,
+      "title": "Scenario — Child Obscene Files Found on Phone",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "it-act",
+        "section-67b",
+        "fire-rescue-officer-2023"
+      ],
+      "questionText": "Police seized a mobile phone and found that the owner had knowingly received and downloaded files containing obscene images of children. However, the owner had not sent those files to anyone else. Under which section is the person liable?",
+      "options": {
+        "a": "Section 20 of the Right to Information Act, 2005",
+        "b": "Section 67A of the Information Technology Act, 2000",
+        "c": "Section 67B of the Information Technology Act, 2000",
+        "d": "Section 21 of the Right to Information Act, 2005"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Material involving children in sexually explicit or obscene context is covered under Section 67B.",
+      "wrongFeedback": "This is not about general obscene content alone; the special protection relating to children is the key.",
+      "hint": "The correct provision specifically protects minors.",
+      "explanation": "Section 67B deals with publishing, transmitting, browsing, downloading, collecting, or possessing material depicting children in sexually explicit acts in electronic form. Even if such material was not forwarded to others, the possession or downloading itself may attract liability under Section 67B. It is a cognizable and non-bailable offence.",
+      "questionText_ml": "പോലീസ് കസ്റ്റഡിയിലെടുത്ത ഒരു മൊബൈൽ ഫോണിൽ, ഫോൺ ഉടമ കുട്ടികളുടെ അശ്ലീല ചിത്രങ്ങൾ അടങ്ങിയ ഫയലുകൾ മനഃപൂർവ്വം സ്വീകരിക്കുകയും ഡൗൺലോഡ് ചെയ്യുകയും ചെയ്തതായി കണ്ടെത്തി. എന്നാൽ അവ മറ്റാർക്കും അയച്ചിട്ടില്ല. അത്തരത്തിൽ ഏത് വകുപ്പ് ബാധകമാകും?",
+      "options_ml": {
+        "a": "വകുപ്പ് 20, വിവരാവകാശ നിയമം 2005",
+        "b": "വകുപ്പ് 67A, വിവരസാങ്കേതിക നിയമം 2000",
+        "c": "വകുപ്പ് 67B, വിവരസാങ്കേതിക നിയമം 2000",
+        "d": "വകുപ്പ് 21, വിവരാവകാശ നിയമം 2005"
+      },
+      "correctFeedback_ml": "ശരി! കുട്ടികളെ സംബന്ധിക്കുന്ന അശ്ലീല അല്ലെങ്കിൽ ലൈംഗികമായി വ്യക്തമായ ഉള്ളടക്കം സെക്ഷൻ 67B പ്രകാരമാണ് പരിഗണിക്കുന്നത്.",
+      "wrongFeedback_ml": "ഇത് സാധാരണ അശ്ലീല ഉള്ളടക്കത്തെക്കുറിച്ചല്ല; കുട്ടികൾക്ക് പ്രത്യേക സംരക്ഷണം നൽകുന്ന വകുപ്പാണ് പ്രധാനപ്പെട്ടത്.",
+      "hint_ml": "പ്രായപൂർത്തിയാകാത്തവരെ പ്രത്യേകമായി സംരക്ഷിക്കുന്ന വകുപ്പാണ് ഉത്തരം.",
+      "explanation_ml": "സെക്ഷൻ 67B കുട്ടികളെ ലൈംഗികമായി വ്യക്തമായ പ്രവർത്തികളിൽ ചിത്രീകരിക്കുന്ന ഉള്ളടക്കം പ്രസിദ്ധീകരിക്കൽ, പ്രചരിപ്പിക്കൽ, ബ്രൗസ് ചെയ്യൽ, ഡൗൺലോഡ് ചെയ്യൽ, ശേഖരിക്കൽ, കൈവശം വയ്ക്കൽ എന്നിവയെക്കുറിച്ചാണ്. മറ്റൊരാൾക്ക് അയച്ചിട്ടില്ലെങ്കിലും അത്തരം ഉള്ളടക്കം കൈവശം വച്ചതും ഡൗൺലോഡ് ചെയ്തതും ഈ വകുപ്പ് പ്രകാരം കുറ്റകരമാകാം."
+    },
+    {
+      "level": 5,
+      "order": 1,
+      "title": "Match the Pairs — Sections 66B, 66C, 66D, 66E",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "it-act",
+        "matching",
+        "section-66b",
+        "section-66c",
+        "section-66d",
+        "section-66e",
+        "sub-inspector-of-police-2023"
+      ],
+      "questionText": "Choose the correctly matched pairs:\n1) Section 66B\n2) Section 66C\n3) Section 66D\n4) Section 66E\n\na) Receiving stolen computer resource\nb) Privacy\nc) Identity theft\nd) Cheating by personation",
+      "options": {
+        "a": "1-a, 2-b, 3-c, 4-d",
+        "b": "1-a, 2-c, 3-b, 4-d",
+        "c": "1-c, 2-d, 3-b, 4-a",
+        "d": "1-a, 2-c, 3-d, 4-b"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! 66B relates to stolen computer resource, 66C to identity theft, 66D to cheating by personation, and 66E to privacy.",
+      "wrongFeedback": "Recheck the special offences under the 66 series and match each section with its specific subject.",
+      "hint": "66C is about identity theft, and 66E is about privacy.",
+      "explanation": "Section 66B punishes dishonestly receiving stolen computer resource or communication device. Section 66C deals with identity theft. Section 66D deals with cheating by personation using computer resource. Section 66E deals with violation of privacy. Therefore the correct matching is 1-a, 2-c, 3-d, 4-b.",
+      "questionText_ml": "ശരിയായ ജോഡി കണ്ടെത്തുക:\n1) ഐ.ടി ആക്ടിലെ സെക്ഷൻ 66B\n2) ഐ.ടി ആക്ടിലെ സെക്ഷൻ 66C\n3) ഐ.ടി ആക്ടിലെ സെക്ഷൻ 66D\n4) ഐ.ടി ആക്ടിലെ സെക്ഷൻ 66E\n\na) മോഷ്ടിച്ച കമ്പ്യൂട്ടർ ഉറവിടം സ്വീകരിക്കൽ\nb) സ്വകാര്യത\nc) ഐഡന്റിറ്റി മോഷണം\nd) ആൾമാറാട്ടം നടത്തി വഞ്ചിക്കൽ",
+      "options_ml": {
+        "a": "1-a, 2-b, 3-c, 4-d",
+        "b": "1-a, 2-c, 3-b, 4-d",
+        "c": "1-c, 2-d, 3-b, 4-a",
+        "d": "1-a, 2-c, 3-d, 4-b"
+      },
+      "correctFeedback_ml": "ശരി! 66B മോഷ്ടിച്ച കമ്പ്യൂട്ടർ ഉറവിടം സ്വീകരിക്കൽ, 66C ഐഡന്റിറ്റി മോഷണം, 66D ആൾമാറാട്ടം നടത്തി വഞ്ചിക്കൽ, 66E സ്വകാര്യത ലംഘനം എന്നിവയാണ്.",
+      "wrongFeedback_ml": "66 ശ്രേണിയിലെ പ്രത്യേക കുറ്റങ്ങളെയും അവയുടെ വിഷയങ്ങളെയും വീണ്ടും ഒത്തുനോക്കൂ.",
+      "hint_ml": "66C ഐഡന്റിറ്റി മോഷണവും 66E സ്വകാര്യത ലംഘനവുമാണ്.",
+      "explanation_ml": "സെക്ഷൻ 66B മോഷ്ടിച്ച കമ്പ്യൂട്ടർ റിസോഴ്‌സ് അല്ലെങ്കിൽ കമ്മ്യൂണിക്കേഷൻ ഉപകരണം സ്വീകരിക്കുന്നതിനെ കുറിച്ചാണ്. സെക്ഷൻ 66C ഐഡന്റിറ്റി മോഷണത്തെയും, സെക്ഷൻ 66D കമ്പ്യൂട്ടർ റിസോഴ്‌സ് ഉപയോഗിച്ച് ആൾമാറാട്ടം നടത്തി വഞ്ചിക്കുന്നതിനെയും, സെക്ഷൻ 66E സ്വകാര്യതാ ലംഘനത്തെയും കുറിച്ചാണ്. അതിനാൽ ശരിയായ പൊരുത്തം 1-a, 2-c, 3-d, 4-b ആണ്."
+    },
+    {
+      "level": 5,
+      "order": 2,
+      "title": "Section 43(a) — Correct Statements",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "it-act",
+        "section-43",
+        "sub-inspector-of-police-2023"
+      ],
+      "questionText": "Which of the following statements regarding Section 43(a) of the IT Act are correct?\n\ni) Section 43(a) creates liability to pay compensation in matters of unauthorized access to a computer.\nii) If unauthorized access is secured into a computer under Section 43(a), compensation liability arises.\niii) If damage is caused to a computer, compensation liability arises specifically under Section 43(a).\niv) If obstruction is caused to a computer, compensation liability arises specifically under Section 43(a).",
+      "options": {
+        "a": "i only",
+        "b": "i and ii only",
+        "c": "iii only",
+        "d": "iii and iv only"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! Statements i and ii only are correct for Section 43(a).",
+      "wrongFeedback": "Section 43 contains many clauses, but not all of them belong to clause (a).",
+      "hint": "Clause (a) is specifically about unauthorized access, not every kind of damage or disruption.",
+      "explanation": "Section 43(a) specifically deals with unauthorized access to a computer, computer system, or computer network. So statements i and ii are correct. Damage to a computer and causing disruption are covered elsewhere in Section 43, but not specifically under clause (a).",
+      "questionText_ml": "ഐ.ടി ആക്ടിലെ സെക്ഷൻ 43(a) സംബന്ധിച്ച് താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?\n\ni) സെക്ഷൻ 43(a) അനധികൃതമായി കമ്പ്യൂട്ടറിൽ പ്രവേശിക്കുന്ന സാഹചര്യത്തിൽ നഷ്ടപരിഹാര ബാധ്യത സൃഷ്ടിക്കുന്നു.\nii) അനുമതിയില്ലാതെ കമ്പ്യൂട്ടറിൽ പ്രവേശനം ഉറപ്പാക്കിയാൽ സെക്ഷൻ 43(a) പ്രകാരം നഷ്ടപരിഹാര ബാധ്യത ഉണ്ടാകും.\niii) കമ്പ്യൂട്ടറിന് നാശനഷ്ടം സംഭവിച്ചാൽ അത് പ്രത്യേകിച്ച് സെക്ഷൻ 43(a) പ്രകാരമാണ്.\niv) കമ്പ്യൂട്ടറിന് തടസ്സം നേരിട്ടാൽ അത് പ്രത്യേകിച്ച് സെക്ഷൻ 43(a) പ്രകാരമാണ്.",
+      "options_ml": {
+        "a": "i മാത്രം",
+        "b": "i, ii മാത്രം",
+        "c": "iii മാത്രം",
+        "d": "iii, iv മാത്രം"
+      },
+      "correctFeedback_ml": "ശരി! സെക്ഷൻ 43(a) ന് ബാധകമായ ശരിയായ പ്രസ്താവനകൾ i, ii മാത്രമാണ്.",
+      "wrongFeedback_ml": "സെക്ഷൻ 43-ൽ നിരവധി ഉപവകുപ്പുകൾ ഉണ്ട്; അവയിലൊന്നാകെ 43(a) അല്ല.",
+      "hint_ml": "43(a) അനധികൃത പ്രവേശനത്തെക്കുറിച്ചാണ്; എല്ലാത്തരം നാശനഷ്ടങ്ങളെയോ തടസ്സങ്ങളെയോ കുറിച്ചല്ല.",
+      "explanation_ml": "സെക്ഷൻ 43(a) അനുമതിയില്ലാതെ കമ്പ്യൂട്ടർ, കമ്പ്യൂട്ടർ സിസ്റ്റം, കമ്പ്യൂട്ടർ നെറ്റ്‌വർക്ക് എന്നിവയിൽ പ്രവേശിക്കുന്നതുമായി ബന്ധപ്പെട്ടതാണ്. അതിനാൽ i, ii പ്രസ്താവനകൾ ശരിയാണ്. എന്നാൽ കമ്പ്യൂട്ടറിന് നാശം വരുത്തലും തടസ്സം സൃഷ്ടിക്കലും സെക്ഷൻ 43യിലെ മറ്റ് ഉപവകുപ്പുകളിലാണ് വരുന്നത്."
+    },
+    {
+      "level": 5,
+      "order": 3,
+      "title": "Section 43A — Who Is Liable to Pay Compensation",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "it-act",
+        "section-43a",
+        "women-civil-excise-officer-2023"
+      ],
+      "questionText": "According to Section 43A of the IT Act 2000, who can be liable to pay compensation for failure to protect data?\n\ni) Company\nii) Partnership firm\niii) Individual",
+      "options": {
+        "a": "i and ii only",
+        "b": "i and iii only",
+        "c": "ii and iii only",
+        "d": "i, ii and iii"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! As framed in the PSC source, all the above are included.",
+      "wrongFeedback": "The section is interpreted broadly in the PSC source to include all listed categories.",
+      "hint": "Think of the wide coverage of business entities and persons handling data.",
+      "explanation": "In the PSC source, the correct answer is all of the above. Section 43A applies broadly to a body corporate handling sensitive personal data or information and failing to maintain reasonable security practices. In legal understanding, this wide coverage includes companies, firms, and sole proprietorship or similar business setups handling such data.",
+      "questionText_ml": "ഐ.ടി ആക്ട് 2000 ലെ സെക്ഷൻ 43A പ്രകാരം, ഡാറ്റ സംരക്ഷിക്കുന്നതിൽ പരാജയപ്പെട്ടാൽ നഷ്ടപരിഹാരം നൽകാൻ ആരൊക്കെയാണ് ബാധ്യസ്ഥർ?\n\ni) കമ്പനി\nii) പാർട്ണർഷിപ്പ് സ്ഥാപനം\niii) വ്യക്തി",
+      "options_ml": {
+        "a": "i, ii",
+        "b": "i, iii",
+        "c": "ii, iii",
+        "d": "i, ii, iii"
+      },
+      "correctFeedback_ml": "ശരി! PSC ഉറവിടപ്രകാരം മുകളിൽ പറയുന്ന എല്ലാവരും ഉൾപ്പെടുന്നു.",
+      "wrongFeedback_ml": "ഡാറ്റ കൈകാര്യം ചെയ്യുന്ന സ്ഥാപനങ്ങളെയും വ്യക്തികളെയും ഈ ചോദ്യത്തിൽ വിശാലമായ രീതിയിലാണ് ഉൾപ്പെടുത്തിയിരിക്കുന്നത്.",
+      "hint_ml": "ഡാറ്റ കൈകാര്യം ചെയ്യുന്ന വിവിധ ബിസിനസ് ഘടനകളെ ഒരുമിച്ച് ചിന്തിക്കൂ.",
+      "explanation_ml": "നൽകിയ PSC ഉറവിടത്തിൽ ശരിയായ ഉത്തരമായി 'എല്ലാവരും' എന്നാണ് നൽകിയിരിക്കുന്നത്. സെക്ഷൻ 43A സെൻസിറ്റീവ് വ്യക്തിഗത ഡാറ്റ കൈകാര്യം ചെയ്യുന്ന സ്ഥാപനങ്ങൾ ആവശ്യമായ സുരക്ഷാ സംവിധാനം പാലിക്കാതെ അശ്രദ്ധ കാണിച്ചാൽ നഷ്ടപരിഹാര ബാധ്യത വരുമെന്ന ആശയത്തെയാണ് പ്രതിപാദിക്കുന്നത്. PSC സാഹചര്യത്തിൽ ഇത് കമ്പനി, പാർട്ണർഷിപ്പ് സ്ഥാപനം, വ്യക്തി എന്നിവയെ ഉൾക്കൊള്ളുന്ന രീതിയിലാണ് ചോദ്യം നൽകിയിരിക്കുന്നത്."
+    },
+    {
+      "level": 5,
+      "order": 4,
+      "title": "Fake Social Media Account — Defamation by Personation",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "it-act",
+        "section-66d",
+        "beat-forest-officer-2023"
+      ],
+      "questionText": "Using fake accounts on social media to defame a person is punishable under which section of the Information Technology Act, 2000?",
+      "options": {
+        "a": "Section 66D",
+        "b": "Section 66E",
+        "c": "Section 66B",
+        "d": "Section 66C"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Using a fake account involves personation through a computer resource, attracting Section 66D.",
+      "wrongFeedback": "The key element here is pretending to be someone else or operating through false identity in order to deceive.",
+      "hint": "This is about cheating by personation using a computer resource.",
+      "explanation": "Section 66D deals with cheating by personation using computer resource or communication device. In the PSC source, use of fake social media accounts to target and defame a person is treated as personation through digital means, and therefore Section 66D is the correct answer.",
+      "questionText_ml": "വ്യാജ അക്കൗണ്ടുകൾ ഉപയോഗിച്ച് സമൂഹമാധ്യമങ്ങളിൽ ഒരു വ്യക്തിയെ അപകീർത്തിപ്പെടുത്തുന്നത് വിവരസാങ്കേതിക നിയമം 2000 ലെ ഏത് വകുപ്പ് പ്രകാരമാണ് ശിക്ഷാർഹമാകുന്നത്?",
+      "options_ml": {
+        "a": "വകുപ്പ് 66D",
+        "b": "വകുപ്പ് 66E",
+        "c": "വകുപ്പ് 66B",
+        "d": "വകുപ്പ് 66C"
+      },
+      "correctFeedback_ml": "ശരി! വ്യാജ അക്കൗണ്ട് ഉപയോഗിക്കുന്നത് കമ്പ്യൂട്ടർ റിസോഴ്‌സ് വഴി ആൾമാറാട്ടം നടത്തി വഞ്ചിക്കുന്നതിനോടു ബന്ധപ്പെടുന്നതിനാൽ സെക്ഷൻ 66D ബാധകമാണ്.",
+      "wrongFeedback_ml": "ഇവിടെ പ്രധാന ഘടകം വ്യാജ തിരിച്ചറിയൽ ഉപയോഗിച്ചുള്ള ആൾമാറാട്ടമാണ്.",
+      "hint_ml": "കമ്പ്യൂട്ടർ റിസോഴ്‌സ് വഴി ആൾമാറാട്ടം നടത്തി വഞ്ചിക്കുന്ന വകുപ്പ് ചിന്തിക്കൂ.",
+      "explanation_ml": "സെക്ഷൻ 66D കമ്പ്യൂട്ടർ റിസോഴ്‌സ് അല്ലെങ്കിൽ ആശയവിനിമയ ഉപകരണം ഉപയോഗിച്ച് ആൾമാറാട്ടം നടത്തി വഞ്ചിക്കുന്നതിനെക്കുറിച്ചാണ്. PSC ഉറവിടത്തിൽ, വ്യാജ സോഷ്യൽ മീഡിയ അക്കൗണ്ട് ഉപയോഗിച്ച് ഒരാളെ ലക്ഷ്യമിട്ട് അപകീർത്തിപ്പെടുത്തുന്നത് ഈ വകുപ്പ് പ്രകാരമാണ് പരിഗണിച്ചിരിക്കുന്നത്."
+    },
+    {
+      "level": 5,
+      "order": 5,
+      "title": "Computer Virus — Sections Involved",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "it-act",
+        "section-43",
+        "section-66",
+        "civil-excise-officer-2024"
+      ],
+      "questionText": "Computer virus-related acts under the Information Technology Act, 2000 are covered under which provisions?",
+      "options": {
+        "a": "Section 43",
+        "b": "Section 66",
+        "c": "Both (a) and (b)",
+        "d": "None of the above"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Virus-related conduct may attract Section 43, and if done dishonestly or fraudulently, Section 66 as well.",
+      "wrongFeedback": "One provision deals with damage and compensation, while the other can make it a criminal computer-related offence.",
+      "hint": "Think of the civil provision first, then the criminal one that applies when intention is dishonest or fraudulent.",
+      "explanation": "Section 43(c) covers introducing a computer contaminant or computer virus into any computer, computer system, or computer network without permission. When such conduct is done dishonestly or fraudulently, Section 66 applies and the act becomes a punishable computer-related offence. Therefore both provisions may be relevant.",
+      "questionText_ml": "കമ്പ്യൂട്ടർ വൈറസുമായി ബന്ധപ്പെട്ട 2000-ലെ വിവരസാങ്കേതിക നിയമത്തിലെ വ്യവസ്ഥകൾ ഏവയാണ്?",
+      "options_ml": {
+        "a": "വകുപ്പ് 43",
+        "b": "വകുപ്പ് 66",
+        "c": "രണ്ടും (a) & (b)",
+        "d": "മുകളിൽ പറഞ്ഞതൊന്നുമല്ല"
+      },
+      "correctFeedback_ml": "ശരി! വൈറസ് സംബന്ധമായ പ്രവൃത്തികൾക്ക് സെക്ഷൻ 43യും, അത് സത്യസന്ധതയില്ലാതെയോ വഞ്ചനാപരമായോ ചെയ്താൽ സെക്ഷൻ 66യും ബാധകമാകാം.",
+      "wrongFeedback_ml": "ഒരു വകുപ്പ് നാശനഷ്ടത്തിന്റെയും നഷ്ടപരിഹാരത്തിന്റെയും കാര്യമാണ് കൈകാര്യം ചെയ്യുന്നത്; മറ്റൊന്ന് അതിനെ ക്രിമിനൽ കുറ്റമാക്കുന്നു.",
+      "hint_ml": "ആദ്യം സിവിൽ സ്വഭാവമുള്ള വകുപ്പ് ഓർക്കൂ; പിന്നീട് ക്രിമിനൽ ഉദ്ദേശമുണ്ടെങ്കിൽ ബാധകമാകുന്ന വകുപ്പും ചിന്തിക്കൂ.",
+      "explanation_ml": "സെക്ഷൻ 43(c) അനുമതിയില്ലാതെ കമ്പ്യൂട്ടർ, കമ്പ്യൂട്ടർ സിസ്റ്റം, കമ്പ്യൂട്ടർ നെറ്റ്‌വർക്ക് എന്നിവയിൽ വൈറസ് അല്ലെങ്കിൽ കണ്ടാമിനന്റ് പ്രവേശിപ്പിക്കുന്നതിനെക്കുറിച്ചാണ്. ഇത് സത്യസന്ധതയില്ലാതെയോ വഞ്ചനാപരമായോ ചെയ്താൽ സെക്ഷൻ 66 പ്രകാരം കമ്പ്യൂട്ടർ സംബന്ധമായ കുറ്റമായി മാറും. അതിനാൽ രണ്ടു വകുപ്പുകളും പ്രസക്തമാണ്."
+    }
+  ]
+}

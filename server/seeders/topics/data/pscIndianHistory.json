@@ -1,0 +1,909 @@
+{
+  "topic": "Indian History",
+  "subject": {
+    "name": "PSC Kerala"
+  },
+  "quiz": {
+    "displayName": "PSC Kerala",
+    "description": "Kerala PSC exam preparation — Indian History. Bilingual (English + Malayalam).",
+    "iconUrl": "/images/categories/psc.png",
+    "totalLevels": 5,
+    "questionsPerLevel": 5,
+    "totalDurationSec": 600,
+    "passingScorePct": 50,
+    "maxHintsPerSession": 3
+  },
+  "defaultLevel": 1,
+  "questions": [
+    {
+      "level": 1,
+      "order": 1,
+      "title": "Drain of Wealth Theory",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "indian-history",
+        "drain-of-wealth",
+        "psc-kerala"
+      ],
+      "questionText": "The 'Drain of Wealth' theory was first articulated by:",
+      "options": {
+        "a": "R. C. Dutt",
+        "b": "Dadabhai Naoroji",
+        "c": "Gopal Krishna Gokhale",
+        "d": "Mahadev Govind Ranade"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! Dadabhai Naoroji first articulated the Drain of Wealth theory.",
+      "wrongFeedback": "The person known as the 'Grand Old Man of India' proposed this theory.",
+      "hint": "He was also known as the 'Grand Old Man of India'.",
+      "explanation": "Dadabhai Naoroji first presented the 'Drain of Wealth' theory in his book 'Poverty and Un-British Rule in India' (1901). He argued that Britain was draining India's wealth through trade policies, salaries to British officials, and other mechanisms without adequate return.",
+      "questionText_ml": "'ചോർച്ചാ സിദ്ധാന്തം' (Drain of Wealth) ആദ്യമായി അവതരിപ്പിച്ചത് ആരാണ്?",
+      "options_ml": {
+        "a": "ആർ. സി. ദത്ത്",
+        "b": "ദാദാഭായ് നവറോജി",
+        "c": "ഗോപാൽ കൃഷ്ണ ഗോഖലെ",
+        "d": "മഹാദേവ് ഗോവിന്ദ് റാനഡെ"
+      },
+      "correctFeedback_ml": "ശരി! ദാദാഭായ് നവറോജിയാണ് ചോർച്ചാ സിദ്ധാന്തം ആദ്യമായി അവതരിപ്പിച്ചത്.",
+      "wrongFeedback_ml": "'ഇന്ത്യയുടെ വയോധികൻ' എന്നറിയപ്പെടുന്ന വ്യക്തിയാണ് ഈ സിദ്ധാന്തം മുന്നോട്ടുവച്ചത്.",
+      "hint_ml": "'Grand Old Man of India' എന്ന് അറിയപ്പെടുന്ന വ്യക്തിയാണ് ഉത്തരം.",
+      "explanation_ml": "ദാദാഭായ് നവറോജി 'Poverty and Un-British Rule in India' (1901) എന്ന ഗ്രന്ഥത്തിലൂടെയാണ് ചോർച്ചാ സിദ്ധാന്തം ആദ്യമായി അവതരിപ്പിച്ചത്. വ്യാപാരനയങ്ങൾ, ബ്രിട്ടീഷ് ഉദ്യോഗസ്ഥരുടെ ശമ്പളം തുടങ്ങിയ മാർഗങ്ങളിലൂടെ ഇന്ത്യയുടെ സമ്പത്ത് ബ്രിട്ടനിലേക്ക് ഒഴുകുന്നു എന്ന് അദ്ദേഹം വാദിച്ചു."
+    },
+    {
+      "level": 1,
+      "order": 2,
+      "title": "Revolt of 1857 — Leader",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "indian-history",
+        "revolt-1857",
+        "psc-kerala"
+      ],
+      "questionText": "Who among the following led the Revolt of 1857 in Kanpur?",
+      "options": {
+        "a": "Rani Lakshmibai",
+        "b": "Tantia Tope",
+        "c": "Nana Sahib",
+        "d": "Bahadur Shah Zafar"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Nana Sahib led the revolt in Kanpur.",
+      "wrongFeedback": "The leader in Kanpur was the adopted son of the last Peshwa, Baji Rao II.",
+      "hint": "He was the adopted son of the last Peshwa.",
+      "explanation": "Nana Sahib (Dhondu Pant), the adopted son of Peshwa Baji Rao II, led the revolt in Kanpur. Rani Lakshmibai led in Jhansi, Tantia Tope was a military commander, and Bahadur Shah Zafar was declared the nominal emperor of the revolt in Delhi.",
+      "questionText_ml": "1857-ലെ ഒന്നാം സ്വാതന്ത്ര്യ സമരത്തിൽ കാൺപൂരിൽ നേതൃത്വം നൽകിയത് ആരാണ്?",
+      "options_ml": {
+        "a": "റാണി ലക്ഷ്മിഭായ്",
+        "b": "താന്തിയ തോപ്പെ",
+        "c": "നാനാ സാഹിബ്",
+        "d": "ബഹദൂർ ഷാ സഫർ"
+      },
+      "correctFeedback_ml": "ശരി! കാൺപൂരിൽ നാനാ സാഹിബ് ആണ് നേതൃത്വം നൽകിയത്.",
+      "wrongFeedback_ml": "അവസാന പേഷ്വയായ ബാജി റാവു രണ്ടാമന്റെ ദത്തുപുത്രനാണ് കാൺപൂരിലെ നേതാവ്.",
+      "hint_ml": "അവസാന പേഷ്വയുടെ ദത്തുപുത്രനാണ് ഉത്തരം.",
+      "explanation_ml": "നാനാ സാഹിബ് (ധോണ്ടു പന്ത്), പേഷ്വ ബാജി റാവു രണ്ടാമന്റെ ദത്തുപുത്രൻ, കാൺപൂരിൽ കലാപത്തിന് നേതൃത്വം നൽകി. റാണി ലക്ഷ്മിഭായ് ഝാൻസിയിലും, താന്തിയ തോപ്പെ സൈനിക കമാൻഡറായും, ബഹദൂർ ഷാ സഫർ ഡൽഹിയിൽ നാമമാത്ര ചക്രവർത്തിയായും പ്രവർത്തിച്ചു."
+    },
+    {
+      "level": 1,
+      "order": 3,
+      "title": "Quit India Movement — Year",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "indian-history",
+        "quit-india",
+        "psc-kerala"
+      ],
+      "questionText": "In which year was the Quit India Movement launched?",
+      "options": {
+        "a": "1940",
+        "b": "1942",
+        "c": "1944",
+        "d": "1946"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The Quit India Movement was launched in 1942.",
+      "wrongFeedback": "This movement was launched during World War II, in the early 1940s.",
+      "hint": "It happened during the middle years of World War II.",
+      "explanation": "The Quit India Movement (Bharat Chhodo Andolan) was launched on 8 August 1942 by Mahatma Gandhi at the Bombay session of the All India Congress Committee. Gandhi gave the famous 'Do or Die' call. Major leaders were arrested immediately, leading to spontaneous mass protests across India.",
+      "questionText_ml": "ക്വിറ്റ് ഇന്ത്യ പ്രസ്ഥാനം ആരംഭിച്ചത് ഏത് വർഷമാണ്?",
+      "options_ml": {
+        "a": "1940",
+        "b": "1942",
+        "c": "1944",
+        "d": "1946"
+      },
+      "correctFeedback_ml": "ശരി! ക്വിറ്റ് ഇന്ത്യ പ്രസ്ഥാനം 1942-ൽ ആരംഭിച്ചു.",
+      "wrongFeedback_ml": "രണ്ടാം ലോക മഹായുദ്ധ കാലത്ത്, 1940-കളുടെ ആദ്യ ഭാഗത്താണ് ഈ പ്രസ്ഥാനം ആരംഭിച്ചത്.",
+      "hint_ml": "രണ്ടാം ലോകമഹായുദ്ധത്തിന്റെ മധ്യ വർഷങ്ങളിലാണ് ഇത് നടന്നത്.",
+      "explanation_ml": "ക്വിറ്റ് ഇന്ത്യ പ്രസ്ഥാനം (ഭാരത് ഛോഡോ ആന്ദോളൻ) 1942 ഓഗസ്റ്റ് 8-ന് ബോംബെയിലെ ഓൾ ഇന്ത്യ കോൺഗ്രസ് കമ്മിറ്റി സമ്മേളനത്തിൽ മഹാത്മാ ഗാന്ധി ആരംഭിച്ചു. 'പ്രവർത്തിക്കുക അല്ലെങ്കിൽ മരിക്കുക' (Do or Die) എന്ന പ്രസിദ്ധ ആഹ്വാനം ഗാന്ധിജി ഈ സമ്മേളനത്തിലാണ് നടത്തിയത്."
+    },
+    {
+      "level": 1,
+      "order": 4,
+      "title": "Jallianwala Bagh Massacre — Year",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "indian-history",
+        "jallianwala-bagh",
+        "psc-kerala"
+      ],
+      "questionText": "In which year did the Jallianwala Bagh massacre take place?",
+      "options": {
+        "a": "1917",
+        "b": "1919",
+        "c": "1921",
+        "d": "1923"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The Jallianwala Bagh massacre happened on 13 April 1919.",
+      "wrongFeedback": "It occurred the same year as the Rowlatt Act was passed.",
+      "hint": "The Rowlatt Act was passed the same year.",
+      "explanation": "The Jallianwala Bagh massacre took place on 13 April 1919 in Amritsar, Punjab. General Reginald Dyer ordered troops to fire on a peaceful gathering, killing hundreds of civilians. This event was a turning point in the Indian freedom struggle and led to widespread outrage.",
+      "questionText_ml": "ജാലിയൻവാലാ ബാഗ് കൂട്ടക്കൊല നടന്ന വർഷം ഏതാണ്?",
+      "options_ml": {
+        "a": "1917",
+        "b": "1919",
+        "c": "1921",
+        "d": "1923"
+      },
+      "correctFeedback_ml": "ശരി! ജാലിയൻവാലാ ബാഗ് കൂട്ടക്കൊല 1919 ഏപ്രിൽ 13-ന് നടന്നു.",
+      "wrongFeedback_ml": "റൗലത്ത് നിയമം പാസാക്കിയ അതേ വർഷമാണ് ഈ സംഭവം നടന്നത്.",
+      "hint_ml": "റൗലത്ത് ആക്ട് പാസാക്കിയ അതേ വർഷമാണിത്.",
+      "explanation_ml": "ജാലിയൻവാലാ ബാഗ് കൂട്ടക്കൊല 1919 ഏപ്രിൽ 13-ന് പഞ്ചാബിലെ അമൃത്‌സറിലാണ് നടന്നത്. ജനറൽ റെജിനാൾഡ് ഡയർ സമാധാനപരമായ ഒരു സമ്മേളനത്തിന് നേരെ വെടിവയ്ക്കാൻ ഉത്തരവിട്ടു. നൂറുകണക്കിന് ആളുകൾ കൊല്ലപ്പെട്ടു. ഈ സംഭവം ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരത്തിലെ ഒരു വഴിത്തിരിവായിരുന്നു."
+    },
+    {
+      "level": 1,
+      "order": 5,
+      "title": "Dandi March — Leader",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "indian-history",
+        "dandi-march",
+        "salt-satyagraha",
+        "psc-kerala"
+      ],
+      "questionText": "Who led the famous Dandi March (Salt March) in 1930?",
+      "options": {
+        "a": "Jawaharlal Nehru",
+        "b": "Subhas Chandra Bose",
+        "c": "Mahatma Gandhi",
+        "d": "Sardar Vallabhbhai Patel"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Mahatma Gandhi led the Dandi March in 1930.",
+      "wrongFeedback": "The leader of the Salt Satyagraha walked 390 km from Sabarmati to Dandi.",
+      "hint": "He walked from Sabarmati Ashram to the coast of Gujarat.",
+      "explanation": "The Dandi March (Salt Satyagraha) began on 12 March 1930 when Mahatma Gandhi, along with 78 followers, marched 390 km from Sabarmati Ashram to Dandi in Gujarat. On 6 April 1930, Gandhi broke the salt law by picking up natural salt, launching the Civil Disobedience Movement.",
+      "questionText_ml": "1930-ലെ പ്രസിദ്ധമായ ദണ്ഡി മാർച്ചിന് (ഉപ്പ് സത്യാഗ്രഹം) നേതൃത്വം നൽകിയത് ആരാണ്?",
+      "options_ml": {
+        "a": "ജവഹർലാൽ നെഹ്‌റു",
+        "b": "സുഭാഷ് ചന്ദ്ര ബോസ്",
+        "c": "മഹാത്മാ ഗാന്ധി",
+        "d": "സർദാർ വല്ലഭ്ഭായ് പട്ടേൽ"
+      },
+      "correctFeedback_ml": "ശരി! 1930-ൽ ദണ്ഡി മാർച്ചിന് നേതൃത്വം നൽകിയത് മഹാത്മാ ഗാന്ധിയാണ്.",
+      "wrongFeedback_ml": "സബർമതിയിൽ നിന്ന് ഗുജറാത്ത് തീരത്തേക്ക് 390 കി.മീ. നടന്ന നേതാവാണ് ഉത്തരം.",
+      "hint_ml": "സബർമതി ആശ്രമത്തിൽ നിന്ന് ഗുജറാത്ത് തീരത്തേക്ക് നടന്ന വ്യക്തിയെ ഓർക്കൂ.",
+      "explanation_ml": "ദണ്ഡി മാർച്ച് (ഉപ്പ് സത്യാഗ്രഹം) 1930 മാർച്ച് 12-ന് ആരംഭിച്ചു. മഹാത്മാ ഗാന്ധി 78 അനുയായികളോടൊപ്പം സബർമതി ആശ്രമത്തിൽ നിന്ന് ഗുജറാത്തിലെ ദണ്ഡിയിലേക്ക് 390 കി.മീ. നടന്നു. 1930 ഏപ്രിൽ 6-ന് ഗാന്ധിജി പ്രകൃതിദത്ത ഉപ്പ് എടുത്ത് ഉപ്പ് നിയമം ലംഘിച്ചു. ഇത് നിയമലംഘന പ്രസ്ഥാനത്തിന്റെ തുടക്കമായിരുന്നു."
+    },
+    {
+      "level": 2,
+      "order": 1,
+      "title": "INC Session 1920 — Non-Cooperation",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "indian-history",
+        "inc-sessions",
+        "non-cooperation",
+        "037-23"
+      ],
+      "questionText": "The INC Session of 1920 that endorsed the programme of the Non-Cooperation Movement was held at:",
+      "options": {
+        "a": "Calcutta",
+        "b": "Nagpur",
+        "c": "Allahabad",
+        "d": "Madras"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The Nagpur Session of December 1920 officially adopted the Non-Cooperation programme.",
+      "wrongFeedback": "The session was held in a city in central India, not in Bengal or South India.",
+      "hint": "This city is now the capital of Maharashtra's Vidarbha region.",
+      "explanation": "The Nagpur Session of the INC in December 1920, under the presidency of C. Vijayaraghavachariar, officially adopted Mahatma Gandhi's Non-Cooperation programme. This session also reorganized the Congress on a linguistic provincial basis and changed the membership fee to 4 annas. The earlier Calcutta special session in September 1920 had initially approved the programme.",
+      "questionText_ml": "1920-ൽ നിസ്സഹകരണ പ്രസ്ഥാനത്തിന് അംഗീകാരം നൽകിയ ഇന്ത്യൻ നാഷണൽ കോൺഗ്രസ് സമ്മേളനം എവിടെ വച്ചാണ് നടന്നത്?",
+      "options_ml": {
+        "a": "കൊൽക്കത്ത",
+        "b": "നാഗ്പൂർ",
+        "c": "അലഹബാദ്",
+        "d": "മദ്രാസ്"
+      },
+      "correctFeedback_ml": "ശരി! 1920 ഡിസംബറിലെ നാഗ്പൂർ സമ്മേളനം നിസ്സഹകരണ പ്രസ്ഥാനം ഔദ്യോഗികമായി അംഗീകരിച്ചു.",
+      "wrongFeedback_ml": "ബംഗാളിലോ ദക്ഷിണേന്ത്യയിലോ അല്ല, മധ്യ ഇന്ത്യയിലെ ഒരു നഗരത്തിലാണ് ഈ സമ്മേളനം നടന്നത്.",
+      "hint_ml": "മഹാരാഷ്ട്രയിലെ വിദർഭ മേഖലയുടെ തലസ്ഥാനമായ നഗരമാണിത്.",
+      "explanation_ml": "1920 ഡിസംബറിൽ സി. വിജയരാഘവാചാരിയാരുടെ അധ്യക്ഷതയിൽ നടന്ന നാഗ്പൂർ സമ്മേളനമാണ് മഹാത്മാ ഗാന്ധിയുടെ നിസ്സഹകരണ പരിപാടി ഔദ്യോഗികമായി അംഗീകരിച്ചത്. ഈ സമ്മേളനം കോൺഗ്രസിനെ ഭാഷാടിസ്ഥാനത്തിൽ പുനഃസംഘടിപ്പിക്കുകയും അംഗത്വ ഫീസ് 4 അണയായി നിശ്ചയിക്കുകയും ചെയ്തു."
+    },
+    {
+      "level": 2,
+      "order": 2,
+      "title": "Partition of Bengal — Year",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "indian-history",
+        "partition-of-bengal",
+        "psc-kerala"
+      ],
+      "questionText": "In which year was the Partition of Bengal carried out by Lord Curzon?",
+      "options": {
+        "a": "1903",
+        "b": "1905",
+        "c": "1907",
+        "d": "1911"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The Partition of Bengal was carried out in 1905.",
+      "wrongFeedback": "It happened in the first decade of the 20th century, before its annulment.",
+      "hint": "The partition was annulled 6 years later in 1911.",
+      "explanation": "Lord Curzon partitioned Bengal on 16 October 1905, dividing it into Eastern Bengal and Assam (Muslim majority) and the rest of Bengal (Hindu majority). This led to the Swadeshi and Boycott movements. The partition was annulled in 1911 by Lord Hardinge at the Delhi Durbar.",
+      "questionText_ml": "ബംഗാൾ വിഭജനം ലോർഡ് കഴ്‌സൺ നടപ്പിലാക്കിയത് ഏത് വർഷമാണ്?",
+      "options_ml": {
+        "a": "1903",
+        "b": "1905",
+        "c": "1907",
+        "d": "1911"
+      },
+      "correctFeedback_ml": "ശരി! ബംഗാൾ വിഭജനം 1905-ൽ നടപ്പിലാക്കി.",
+      "wrongFeedback_ml": "ഇരുപതാം നൂറ്റാണ്ടിന്റെ ആദ്യ ദശകത്തിലാണ് ഈ സംഭവം.",
+      "hint_ml": "ഈ വിഭജനം 1911-ൽ റദ്ദാക്കപ്പെട്ടു — അതിന് 6 വർഷം മുമ്പായിരുന്നു.",
+      "explanation_ml": "ലോർഡ് കഴ്‌സൺ 1905 ഒക്ടോബർ 16-ന് ബംഗാൾ വിഭജിച്ചു. കിഴക്കൻ ബംഗാളും (മുസ്‌ലിം ഭൂരിപക്ഷം) ബാക്കി ബംഗാളും (ഹിന്ദു ഭൂരിപക്ഷം) ആയി വിഭജിച്ചു. ഇത് സ്വദേശി, ബഹിഷ്‌കരണ പ്രസ്ഥാനങ്ങൾക്ക് കാരണമായി. 1911-ൽ ഡൽഹി ദർബാറിൽ ലോർഡ് ഹാർഡിംഗ് വിഭജനം റദ്ദാക്കി."
+    },
+    {
+      "level": 2,
+      "order": 3,
+      "title": "Simon Commission — Year",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "indian-history",
+        "simon-commission",
+        "psc-kerala"
+      ],
+      "questionText": "The Simon Commission visited India in which year?",
+      "options": {
+        "a": "1925",
+        "b": "1928",
+        "c": "1930",
+        "d": "1932"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The Simon Commission arrived in India in 1928.",
+      "wrongFeedback": "It arrived in India before the Civil Disobedience Movement began.",
+      "hint": "The slogan 'Simon Go Back' became famous across India in this year.",
+      "explanation": "The Simon Commission, headed by Sir John Simon, was appointed in 1927 and arrived in India on 3 February 1928. It was boycotted because it had no Indian members. The famous slogan 'Simon Go Back' was used nationwide. Lala Lajpat Rai was fatally injured during protests against the commission in Lahore.",
+      "questionText_ml": "സൈമൺ കമ്മീഷൻ ഇന്ത്യ സന്ദർശിച്ചത് ഏത് വർഷമാണ്?",
+      "options_ml": {
+        "a": "1925",
+        "b": "1928",
+        "c": "1930",
+        "d": "1932"
+      },
+      "correctFeedback_ml": "ശരി! സൈമൺ കമ്മീഷൻ 1928-ൽ ഇന്ത്യയിൽ എത്തി.",
+      "wrongFeedback_ml": "നിയമലംഘന പ്രസ്ഥാനം തുടങ്ങുന്നതിന് മുമ്പ് ഇത് ഇന്ത്യയിൽ എത്തിയിരുന്നു.",
+      "hint_ml": "'Simon Go Back' എന്ന മുദ്രാവാക്യം ഇന്ത്യയിലാകെ മുഴങ്ങിയ വർഷമാണിത്.",
+      "explanation_ml": "സർ ജോൺ സൈമണിന്റെ നേതൃത്വത്തിൽ 1927-ൽ നിയമിക്കപ്പെട്ട സൈമൺ കമ്മീഷൻ 1928 ഫെബ്രുവരി 3-ന് ഇന്ത്യയിൽ എത്തി. ഇന്ത്യൻ അംഗങ്ങൾ ഇല്ലാതിരുന്നതിനാൽ ഇത് ബഹിഷ്‌കരിക്കപ്പെട്ടു. 'Simon Go Back' എന്ന മുദ്രാവാക്യം രാജ്യവ്യാപകമായി ഉയർന്നു. ലാഹോറിൽ പ്രതിഷേധത്തിനിടെ ലാലാ ലജ്‌പത് റായ് മാരകമായി പരിക്കേറ്റു."
+    },
+    {
+      "level": 2,
+      "order": 4,
+      "title": "Regulating Act — Year",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "indian-history",
+        "regulating-act",
+        "british-acts",
+        "psc-kerala"
+      ],
+      "questionText": "The Regulating Act, which was the first step by the British Parliament to control the East India Company, was passed in which year?",
+      "options": {
+        "a": "1765",
+        "b": "1773",
+        "c": "1784",
+        "d": "1793"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The Regulating Act was passed in 1773.",
+      "wrongFeedback": "This was the first British parliamentary act to regulate the affairs of the East India Company in India.",
+      "hint": "It came about a decade after the Battle of Buxar.",
+      "explanation": "The Regulating Act of 1773 was the first step taken by the British Government to regulate the affairs of the East India Company in India. It designated the Governor of Bengal as the Governor-General of Bengal and created the Supreme Court at Calcutta. Warren Hastings became the first Governor-General under this Act.",
+      "questionText_ml": "ഈസ്റ്റ് ഇന്ത്യ കമ്പനിയെ നിയന്ത്രിക്കാൻ ബ്രിട്ടീഷ് പാർലമെന്റ് ആദ്യമായി പാസാക്കിയ റഗുലേറ്റിംഗ് ആക്ട് ഏത് വർഷമാണ് പാസാക്കിയത്?",
+      "options_ml": {
+        "a": "1765",
+        "b": "1773",
+        "c": "1784",
+        "d": "1793"
+      },
+      "correctFeedback_ml": "ശരി! റഗുലേറ്റിംഗ് ആക്ട് 1773-ൽ പാസാക്കി.",
+      "wrongFeedback_ml": "ഇന്ത്യയിലെ ഈസ്റ്റ് ഇന്ത്യ കമ്പനിയുടെ കാര്യങ്ങൾ നിയന്ത്രിക്കാൻ ബ്രിട്ടീഷ് പാർലമെന്റ് ആദ്യമായി എടുത്ത നടപടിയായിരുന്നു ഇത്.",
+      "hint_ml": "ബക്‌സർ യുദ്ധത്തിന് ഏകദേശം ഒരു ദശാബ്ദത്തിന് ശേഷമാണ് ഇത് വന്നത്.",
+      "explanation_ml": "1773-ലെ റഗുലേറ്റിംഗ് ആക്ട് ഇന്ത്യയിലെ ഈസ്റ്റ് ഇന്ത്യ കമ്പനിയുടെ കാര്യങ്ങൾ നിയന്ത്രിക്കാൻ ബ്രിട്ടീഷ് ഗവൺമെന്റ് എടുത്ത ആദ്യ നടപടിയായിരുന്നു. ബംഗാൾ ഗവർണറെ ബംഗാൾ ഗവർണർ ജനറലായി മാറ്റി. കൊൽക്കത്തയിൽ സുപ്രീം കോടതി സ്ഥാപിച്ചു. വാറൻ ഹേസ്റ്റിങ്‌സ് ഈ നിയമപ്രകാരമുള്ള ആദ്യ ഗവർണർ ജനറലായി."
+    },
+    {
+      "level": 2,
+      "order": 5,
+      "title": "INA Founder — Subhas Chandra Bose",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "indian-history",
+        "ina",
+        "subhas-chandra-bose",
+        "psc-kerala"
+      ],
+      "questionText": "Who reorganized the Indian National Army (INA) and gave the slogan 'Give me blood and I shall give you freedom'?",
+      "options": {
+        "a": "Rashbehari Bose",
+        "b": "Subhas Chandra Bose",
+        "c": "Captain Mohan Singh",
+        "d": "Shah Nawaz Khan"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! Subhas Chandra Bose reorganized the INA and gave this famous slogan.",
+      "wrongFeedback": "The leader was also known by a famous honorific meaning 'leader'.",
+      "hint": "He was popularly known as 'Netaji'.",
+      "explanation": "Subhas Chandra Bose (Netaji) reorganized the Indian National Army (Azad Hind Fauj) in 1943 with Japanese support in Southeast Asia. The INA was originally formed by Captain Mohan Singh in 1942 with Rashbehari Bose's help, but Netaji took over and revitalized it. His famous slogans include 'Give me blood, and I shall give you freedom' and 'Jai Hind'.",
+      "questionText_ml": "ഇന്ത്യൻ നാഷണൽ ആർമി (INA) പുനഃസംഘടിപ്പിക്കുകയും 'എനിക്ക് രക്തം തരൂ, ഞാൻ നിങ്ങൾക്ക് സ്വാതന്ത്ര്യം തരാം' എന്ന മുദ്രാവാക്യം നൽകുകയും ചെയ്തത് ആരാണ്?",
+      "options_ml": {
+        "a": "രാഷ്‌ബിഹാരി ബോസ്",
+        "b": "സുഭാഷ് ചന്ദ്ര ബോസ്",
+        "c": "ക്യാപ്റ്റൻ മോഹൻ സിംഗ്",
+        "d": "ഷാ നവാസ് ഖാൻ"
+      },
+      "correctFeedback_ml": "ശരി! സുഭാഷ് ചന്ദ്ര ബോസ് ആണ് INA പുനഃസംഘടിപ്പിച്ചതും ഈ പ്രസിദ്ധ മുദ്രാവാക്യം നൽകിയതും.",
+      "wrongFeedback_ml": "'നേതാവ്' എന്നർഥം വരുന്ന ഒരു ബഹുമതിപ്പേരിൽ അറിയപ്പെടുന്ന വ്യക്തിയാണ് ഈ നേതാവ്.",
+      "hint_ml": "'നേതാജി' എന്ന പേരിൽ അറിയപ്പെടുന്ന വ്യക്തിയാണ് ഉത്തരം.",
+      "explanation_ml": "സുഭാഷ് ചന്ദ്ര ബോസ് (നേതാജി) 1943-ൽ ജപ്പാന്റെ സഹായത്തോടെ തെക്കുകിഴക്കൻ ഏഷ്യയിൽ ഇന്ത്യൻ നാഷണൽ ആർമി (ആസാദ് ഹിന്ദ് ഫൗജ്) പുനഃസംഘടിപ്പിച്ചു. ക്യാപ്റ്റൻ മോഹൻ സിംഗ് 1942-ൽ രാഷ്‌ബിഹാരി ബോസിന്റെ സഹായത്തോടെ INA രൂപീകരിച്ചിരുന്നുവെങ്കിലും നേതാജി അത് ഏറ്റെടുത്ത് ശക്തിപ്പെടുത്തി. 'Give me blood, and I shall give you freedom', 'Jai Hind' എന്നിവ അദ്ദേഹത്തിന്റെ പ്രസിദ്ധ മുദ്രാവാക്യങ്ങളാണ്."
+    },
+    {
+      "level": 3,
+      "order": 1,
+      "title": "Pitt's India Act — Year and Purpose",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "indian-history",
+        "pitts-india-act",
+        "british-acts",
+        "psc-kerala"
+      ],
+      "questionText": "Pitt's India Act was passed in which year, and what did it establish?",
+      "options": {
+        "a": "1773 — Established the Supreme Court",
+        "b": "1784 — Established the Board of Control",
+        "c": "1793 — Introduced Permanent Settlement",
+        "d": "1813 — Ended Company's trade monopoly"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! Pitt's India Act of 1784 established the Board of Control.",
+      "wrongFeedback": "This Act was meant to fix the weaknesses of the Regulating Act of 1773.",
+      "hint": "It came 11 years after the Regulating Act.",
+      "explanation": "Pitt's India Act was passed in 1784 to address the shortcomings of the Regulating Act of 1773. It established a Board of Control with 6 members to supervise the civil, military, and revenue affairs of the East India Company in India. This created a system of dual control — the Company's Court of Directors managed commercial affairs, while the Board of Control managed political affairs.",
+      "questionText_ml": "പിറ്റ്‌സ് ഇന്ത്യ ആക്ട് ഏത് വർഷം പാസാക്കി, അത് എന്ത് സ്ഥാപിച്ചു?",
+      "options_ml": {
+        "a": "1773 — സുപ്രീം കോടതി സ്ഥാപിച്ചു",
+        "b": "1784 — ബോർഡ് ഓഫ് കൺട്രോൾ സ്ഥാപിച്ചു",
+        "c": "1793 — ശാശ്വത ഭൂനികുതി സമ്പ്രദായം ആരംഭിച്ചു",
+        "d": "1813 — കമ്പനിയുടെ വ്യാപാര കുത്തക അവസാനിപ്പിച്ചു"
+      },
+      "correctFeedback_ml": "ശരി! 1784-ലെ പിറ്റ്‌സ് ഇന്ത്യ ആക്ട് ബോർഡ് ഓഫ് കൺട്രോൾ സ്ഥാപിച്ചു.",
+      "wrongFeedback_ml": "1773-ലെ റഗുലേറ്റിംഗ് ആക്ടിന്റെ പോരായ്മകൾ പരിഹരിക്കാനാണ് ഈ ആക്ട് വന്നത്.",
+      "hint_ml": "റഗുലേറ്റിംഗ് ആക്ടിന് 11 വർഷത്തിന് ശേഷം വന്ന നിയമമാണ്.",
+      "explanation_ml": "1784-ലെ പിറ്റ്‌സ് ഇന്ത്യ ആക്ട് 1773-ലെ റഗുലേറ്റിംഗ് ആക്ടിന്റെ പോരായ്മകൾ പരിഹരിക്കാൻ പാസാക്കിയതാണ്. ഇത് 6 അംഗങ്ങളുള്ള ബോർഡ് ഓഫ് കൺട്രോൾ സ്ഥാപിച്ചു. ഈസ്റ്റ് ഇന്ത്യ കമ്പനിയുടെ സിവിൽ, മിലിറ്ററി, റവന്യൂ കാര്യങ്ങൾ ഇത് മേൽനോട്ടം വഹിച്ചു. ഇതോടെ ഇരട്ട ഭരണ സമ്പ്രദായം (dual control) നിലവിൽ വന്നു."
+    },
+    {
+      "level": 3,
+      "order": 2,
+      "title": "Charter Act 1813 — Key Provisions",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "indian-history",
+        "charter-act-1813",
+        "british-acts",
+        "psc-kerala"
+      ],
+      "questionText": "Which of the following is NOT a feature of the Charter Act of 1813?",
+      "options": {
+        "a": "Ended the Company's trade monopoly in India except for tea and China trade",
+        "b": "Allowed Christian missionaries to propagate religion in India",
+        "c": "Allocated Rs. 1 lakh annually for education in India",
+        "d": "Introduced open competition for civil services recruitment"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! Open competition for civil services was introduced by the Charter Act of 1853, not 1813.",
+      "wrongFeedback": "One of these features belongs to a later Charter Act, not the one passed in 1813.",
+      "hint": "Open competition for recruitment came 40 years after the 1813 Act.",
+      "explanation": "The Charter Act of 1813 ended the Company's trade monopoly (except tea and China trade), allowed missionaries in India, and allocated Rs. 1 lakh for education in India — the first parliamentary acknowledgment of state responsibility for education. However, open competition for civil services was introduced by the Charter Act of 1853.",
+      "questionText_ml": "ചാർട്ടർ ആക്ട് 1813-ന്റെ സവിശേഷത അല്ലാത്തത് ഏതാണ്?",
+      "options_ml": {
+        "a": "തേയിലയും ചൈന വ്യാപാരവും ഒഴികെ കമ്പനിയുടെ വ്യാപാര കുത്തക അവസാനിപ്പിച്ചു",
+        "b": "ക്രിസ്ത്യൻ മിഷനറിമാർക്ക് ഇന്ത്യയിൽ മതപ്രചാരണത്തിന് അനുമതി നൽകി",
+        "c": "ഇന്ത്യയിലെ വിദ്യാഭ്യാസത്തിനായി പ്രതിവർഷം 1 ലക്ഷം രൂപ നീക്കിവച്ചു",
+        "d": "സിവിൽ സർവീസ് നിയമനത്തിന് തുറന്ന മത്സര പരീക്ഷ ഏർപ്പെടുത്തി"
+      },
+      "correctFeedback_ml": "ശരി! സിവിൽ സർവീസ് നിയമനത്തിന് തുറന്ന മത്സര പരീക്ഷ ഏർപ്പെടുത്തിയത് 1853-ലെ ചാർട്ടർ ആക്ട് ആണ്, 1813-ലെ ആക്ട് അല്ല.",
+      "wrongFeedback_ml": "ഈ സവിശേഷതകളിൽ ഒന്ന് 1813 അല്ല, പിന്നീടുള്ള ഒരു ചാർട്ടർ ആക്ടിൽ പെടുന്നതാണ്.",
+      "hint_ml": "തുറന്ന മത്സര പരീക്ഷ 1813-ലെ ആക്ടിന് 40 വർഷത്തിന് ശേഷമാണ് വന്നത്.",
+      "explanation_ml": "1813-ലെ ചാർട്ടർ ആക്ട് കമ്പനിയുടെ വ്യാപാര കുത്തക (തേയില, ചൈന വ്യാപാരം ഒഴികെ) അവസാനിപ്പിച്ചു, മിഷനറിമാർക്ക് അനുമതി നൽകി, ഇന്ത്യയിലെ വിദ്യാഭ്യാസത്തിന് 1 ലക്ഷം രൂപ അനുവദിച്ചു. എന്നാൽ സിവിൽ സർവീസ് നിയമനത്തിന് തുറന്ന മത്സര പരീക്ഷ 1853-ലെ ചാർട്ടർ ആക്ട് ആണ് ഏർപ്പെടുത്തിയത്."
+    },
+    {
+      "level": 3,
+      "order": 3,
+      "title": "Morley-Minto Reforms — Key Feature",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "indian-history",
+        "morley-minto",
+        "indian-councils-act-1909",
+        "psc-kerala"
+      ],
+      "questionText": "The Indian Councils Act of 1909 (Morley-Minto Reforms) is particularly known for introducing:",
+      "options": {
+        "a": "Dyarchy in provinces",
+        "b": "Separate electorates for Muslims",
+        "c": "Provincial autonomy",
+        "d": "Universal adult franchise"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The Morley-Minto Reforms introduced separate electorates for Muslims.",
+      "wrongFeedback": "This reform introduced a communal representation concept that became highly controversial.",
+      "hint": "This Act introduced a concept that divided voters along religious lines.",
+      "explanation": "The Indian Councils Act of 1909 (Morley-Minto Reforms) introduced separate electorates for Muslims, which was seen as a 'divide and rule' policy. Under this system, Muslim representatives could only be elected by Muslim voters. Dyarchy was introduced by the Montagu-Chelmsford Reforms (1919), and provincial autonomy came with the Government of India Act (1935).",
+      "questionText_ml": "1909-ലെ ഇന്ത്യൻ കൗൺസിൽ ആക്ട് (മോർലി-മിന്റോ പരിഷ്‌കാരങ്ങൾ) പ്രത്യേകമായി ഏർപ്പെടുത്തിയതാണ്:",
+      "options_ml": {
+        "a": "പ്രവിശ്യകളിൽ ദ്വിഭരണം",
+        "b": "മുസ്‌ലിംകൾക്ക് പ്രത്യേക തിരഞ്ഞെടുപ്പ് മണ്ഡലങ്ങൾ",
+        "c": "പ്രവിശ്യാ സ്വയംഭരണം",
+        "d": "സാർവത്രിക മുതിർന്ന വോട്ടവകാശം"
+      },
+      "correctFeedback_ml": "ശരി! മോർലി-മിന്റോ പരിഷ്‌കാരങ്ങൾ മുസ്‌ലിംകൾക്ക് പ്രത്യേക തിരഞ്ഞെടുപ്പ് മണ്ഡലങ്ങൾ ഏർപ്പെടുത്തി.",
+      "wrongFeedback_ml": "മതപരമായ അടിസ്ഥാനത്തിൽ വോട്ടർമാരെ വിഭജിക്കുന്ന ഒരു ആശയമാണ് ഈ പരിഷ്‌കാരം കൊണ്ടുവന്നത്.",
+      "hint_ml": "മതപരമായ അടിസ്ഥാനത്തിൽ വോട്ടർമാരെ വേർതിരിക്കുന്ന ആശയം ഏർപ്പെടുത്തിയ ആക്ട് ആണിത്.",
+      "explanation_ml": "1909-ലെ ഇന്ത്യൻ കൗൺസിൽ ആക്ട് (മോർലി-മിന്റോ) മുസ്‌ലിംകൾക്ക് പ്രത്യേക തിരഞ്ഞെടുപ്പ് മണ്ഡലങ്ങൾ ഏർപ്പെടുത്തി. ഇത് 'ഭിന്നിപ്പിച്ച് ഭരിക്കുക' നയമായി വിമർശിക്കപ്പെട്ടു. ദ്വിഭരണം 1919-ലെ മോണ്ടേഗ്-ചെംസ്‌ഫോർഡ് പരിഷ്‌കാരങ്ങളും, പ്രവിശ്യാ സ്വയംഭരണം 1935-ലെ ഗവൺമെന്റ് ഓഫ് ഇന്ത്യ ആക്ടും ഏർപ്പെടുത്തി."
+    },
+    {
+      "level": 3,
+      "order": 4,
+      "title": "Cabinet Mission — Year and Purpose",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "indian-history",
+        "cabinet-mission",
+        "psc-kerala"
+      ],
+      "questionText": "The Cabinet Mission Plan of 1946 proposed:",
+      "options": {
+        "a": "Immediate partition of India into two nations",
+        "b": "A united India with a federal structure having three groups of provinces",
+        "c": "Complete independence with no dominion status",
+        "d": "Transfer of power only to the Indian National Congress"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The Cabinet Mission proposed a united India with a three-tier federal structure.",
+      "wrongFeedback": "The mission rejected the demand for a separate nation and proposed a different solution.",
+      "hint": "The mission rejected the idea of partition and proposed a grouping plan instead.",
+      "explanation": "The Cabinet Mission arrived in India in March 1946 under Lord Pethick-Lawrence. It rejected the demand for a separate Pakistan and proposed a united Indian federation with a three-tier structure: Centre, Groups of Provinces, and Provinces. It also proposed a Constituent Assembly. The plan was initially accepted by both Congress and the Muslim League but later fell apart.",
+      "questionText_ml": "1946-ലെ ക്യാബിനറ്റ് മിഷൻ പ്ലാൻ നിർദ്ദേശിച്ചത്:",
+      "options_ml": {
+        "a": "ഇന്ത്യയെ ഉടൻ രണ്ട് രാഷ്ട്രങ്ങളായി വിഭജിക്കുക",
+        "b": "മൂന്ന് പ്രവിശ്യാ ഗ്രൂപ്പുകളുള്ള ഫെഡറൽ ഘടനയിൽ ഒരു ഐക്യ ഇന്ത്യ",
+        "c": "ഡൊമിനിയൻ പദവിയില്ലാത്ത പൂർണ സ്വാതന്ത്ര്യം",
+        "d": "ഇന്ത്യൻ നാഷണൽ കോൺഗ്രസിന് മാത്രം അധികാരം കൈമാറ്റം"
+      },
+      "correctFeedback_ml": "ശരി! ക്യാബിനറ്റ് മിഷൻ മൂന്ന്-തട്ട് ഫെഡറൽ ഘടനയിൽ ഒരു ഐക്യ ഇന്ത്യ നിർദ്ദേശിച്ചു.",
+      "wrongFeedback_ml": "പ്രത്യേക രാഷ്ട്രം എന്ന ആവശ്യം മിഷൻ നിരസിച്ചു; പകരം വേറൊരു പരിഹാരം നിർദ്ദേശിച്ചു.",
+      "hint_ml": "വിഭജനം എന്ന ആശയം നിരസിച്ച് ഗ്രൂപ്പിംഗ് പ്ലാൻ മുന്നോട്ടുവച്ച മിഷൻ ആണിത്.",
+      "explanation_ml": "ക്യാബിനറ്റ് മിഷൻ 1946 മാർച്ചിൽ ലോർഡ് പെഥിക്-ലോറൻസിന്റെ നേതൃത്വത്തിൽ ഇന്ത്യയിൽ എത്തി. പ്രത്യേക പാക്കിസ്ഥാൻ ആവശ്യം നിരസിക്കുകയും കേന്ദ്രം, പ്രവിശ്യാ ഗ്രൂപ്പുകൾ, പ്രവിശ്യകൾ എന്നിങ്ങനെ മൂന്ന്-തട്ട് ഫെഡറൽ ഘടന നിർദ്ദേശിക്കുകയും ചെയ്തു. ഭരണഘടനാ നിർമ്മാണ സഭയും നിർദ്ദേശിച്ചു."
+    },
+    {
+      "level": 3,
+      "order": 5,
+      "title": "Raja Ram Mohan Roy — Social Reform",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "indian-history",
+        "social-reform",
+        "raja-ram-mohan-roy",
+        "psc-kerala"
+      ],
+      "questionText": "Raja Ram Mohan Roy is best known for his efforts in abolishing which social evil?",
+      "options": {
+        "a": "Child marriage",
+        "b": "Sati (self-immolation of widows)",
+        "c": "Untouchability",
+        "d": "Dowry system"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! Raja Ram Mohan Roy played a key role in the abolition of Sati.",
+      "wrongFeedback": "His greatest achievement in social reform was the elimination of a practice involving widows.",
+      "hint": "He founded the Brahmo Samaj and fought against a practice where widows were burned alive.",
+      "explanation": "Raja Ram Mohan Roy (1772-1833), known as the 'Father of the Indian Renaissance', founded the Brahmo Samaj in 1828. His persistent campaign against Sati led to the Bengal Sati Regulation of 1829, passed by Governor-General Lord William Bentinck, which banned the practice of Sati in British India.",
+      "questionText_ml": "രാജാ റാം മോഹൻ റോയ് ഏത് സാമൂഹ്യ തിന്മ നിർമ്മാർജനം ചെയ്യുന്നതിനുള്ള ശ്രമങ്ങൾക്കാണ് ഏറ്റവും പ്രസിദ്ധൻ?",
+      "options_ml": {
+        "a": "ബാലവിവാഹം",
+        "b": "സതി (വിധവകളുടെ ആത്മാഹുതി)",
+        "c": "അയിത്തം",
+        "d": "സ്ത്രീധന സമ്പ്രദായം"
+      },
+      "correctFeedback_ml": "ശരി! സതി നിർത്തലാക്കുന്നതിൽ രാജാ റാം മോഹൻ റോയ് നിർണായക പങ്ക് വഹിച്ചു.",
+      "wrongFeedback_ml": "വിധവകളുമായി ബന്ധപ്പെട്ട ഒരു ക്രൂരമായ ആചാരം ഇല്ലാതാക്കുന്നതിലായിരുന്നു അദ്ദേഹത്തിന്റെ ഏറ്റവും വലിയ നേട്ടം.",
+      "hint_ml": "ബ്രഹ്മസമാജം സ്ഥാപിക്കുകയും വിധവകളെ ചുടുന്ന ആചാരത്തിനെതിരെ പോരാടുകയും ചെയ്ത വ്യക്തിയാണ് ഇത്.",
+      "explanation_ml": "രാജാ റാം മോഹൻ റോയ് (1772-1833), 'ഇന്ത്യൻ നവോത്ഥാനത്തിന്റെ പിതാവ്' എന്നറിയപ്പെടുന്നു. 1828-ൽ ബ്രഹ്മസമാജം സ്ഥാപിച്ചു. സതിക്കെതിരായ അദ്ദേഹത്തിന്റെ നിരന്തര പ്രചാരണം 1829-ൽ ഗവർണർ ജനറൽ ലോർഡ് വില്യം ബെന്റിങ്ക് പാസാക്കിയ ബംഗാൾ സതി നിയന്ത്രണ ചട്ടത്തിന് വഴിയൊരുക്കി."
+    },
+        {
+      "level": 4,
+      "order": 1,
+      "title": "Government of India Act 1935 — Statement Analysis",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "indian-history",
+        "goi-act-1935",
+        "statement-based",
+        "psc-kerala"
+      ],
+      "questionText": "Consider the following statements regarding the Government of India Act, 1935:\n1. The Act proposed the formation of an All India Federation comprising British Indian Provinces and Princely States.\n2. Defence and Foreign Affairs were to be managed by the federal legislature under the Act.\n\nWhich of the above statements is/are correct?",
+      "options": {
+        "a": "1 only",
+        "b": "2 only",
+        "c": "Both 1 and 2",
+        "d": "Neither 1 nor 2"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Only statement 1 is correct. Defence and Foreign Affairs remained under the Governor-General, not the federal legislature.",
+      "wrongFeedback": "One statement is about the federal structure, and the other is about who controlled Defence and Foreign Affairs.",
+      "hint": "The Governor-General retained certain critical portfolios directly under his control.",
+      "explanation": "Statement 1 is correct: The Government of India Act, 1935 proposed an All India Federation comprising British Indian Provinces and Princely States, but it never came into effect because the required number of Princely States did not join. Statement 2 is incorrect: Defence and Foreign Affairs remained under the direct control of the Governor-General, not the federal legislature. These were 'reserved subjects' not transferred to Indian ministers.",
+      "questionText_ml": "ഇന്ത്യാ ഗവൺമെന്റ് ആക്ട് 1935 സംബന്ധിച്ച താഴെ പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക:\n1. ബ്രിട്ടീഷ് ഇന്ത്യൻ പ്രവിശ്യകളും നാട്ടുരാജ്യങ്ങളും ഉൾക്കൊള്ളുന്ന ഒരു അഖിലേന്ത്യാ ഫെഡറേഷൻ രൂപീകരിക്കാൻ ഈ നിയമം നിർദ്ദേശിച്ചു.\n2. ഈ നിയമപ്രകാരം പ്രതിരോധവും വിദേശകാര്യവും ഫെഡറൽ നിയമനിർമ്മാണ സഭയാണ് കൈകാര്യം ചെയ്യേണ്ടിയിരുന്നത്.\n\nമുകളിൽ നൽകിയിട്ടുള്ള പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
+      "options_ml": {
+        "a": "1 മാത്രം",
+        "b": "2 മാത്രം",
+        "c": "1-ഉം 2-ഉം",
+        "d": "1-ഉം 2-ഉം അല്ല"
+      },
+      "correctFeedback_ml": "ശരി! പ്രസ്താവന 1 മാത്രമാണ് ശരി. പ്രതിരോധവും വിദേശകാര്യവും ഫെഡറൽ ലെജിസ്ലേച്ചറിന് അല്ല, ഗവർണർ ജനറലിന്റെ നിയന്ത്രണത്തിലായിരുന്നു.",
+      "wrongFeedback_ml": "ഒരു പ്രസ്താവന ഫെഡറൽ ഘടനയെ കുറിച്ചാണ്; മറ്റൊന്ന് പ്രതിരോധവും വിദേശകാര്യവും ആർക്കാണ് നിയന്ത്രണം എന്നതിനെക്കുറിച്ചാണ്.",
+      "hint_ml": "ഗവർണർ ജനറൽ ചില നിർണായക വിഷയങ്ങൾ നേരിട്ട് നിയന്ത്രിച്ചിരുന്നു.",
+      "explanation_ml": "പ്രസ്താവന 1 ശരിയാണ്: 1935-ലെ ഗവൺമെന്റ് ഓഫ് ഇന്ത്യ ആക്ട് ബ്രിട്ടീഷ് ഇന്ത്യൻ പ്രവിശ്യകളും നാട്ടുരാജ്യങ്ങളും ഉൾക്കൊള്ളുന്ന അഖിലേന്ത്യാ ഫെഡറേഷൻ നിർദ്ദേശിച്ചു, പക്ഷേ ആവശ്യമായ നാട്ടുരാജ്യങ്ങൾ ചേരാത്തതിനാൽ ഇത് നടപ്പിലായില്ല. പ്രസ്താവന 2 തെറ്റാണ്: പ്രതിരോധവും വിദേശകാര്യവും ഗവർണർ ജനറലിന്റെ നേരിട്ടുള്ള നിയന്ത്രണത്തിലായിരുന്നു. ഇവ ഇന്ത്യൻ മന്ത്രിമാർക്ക് കൈമാറാത്ത 'reserved subjects' ആയിരുന്നു."
+    },
+    {
+      "level": 4,
+      "order": 2,
+      "title": "Scenario — Montagu-Chelmsford Reforms",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "indian-history",
+        "montagu-chelmsford",
+        "goi-act-1919",
+        "psc-kerala"
+      ],
+      "questionText": "The Government of India Act, 1919 introduced a system where provincial subjects were divided into 'Reserved' and 'Transferred' categories. What was this system called?",
+      "options": {
+        "a": "Federal System",
+        "b": "Dyarchy",
+        "c": "Bicameralism",
+        "d": "Provincial Autonomy"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The system of dividing subjects into Reserved and Transferred categories was called Dyarchy.",
+      "wrongFeedback": "This system introduced dual governance at the provincial level with two sets of subjects.",
+      "hint": "The term comes from a Greek word meaning 'rule by two'.",
+      "explanation": "The Government of India Act, 1919 (based on the Montagu-Chelmsford Report) introduced Dyarchy at the provincial level. Under this system, provincial subjects were divided into Reserved (under Governor, e.g., law and order, finance) and Transferred (under Indian ministers responsible to legislature, e.g., education, health). Dyarchy was abolished by the Government of India Act, 1935, which introduced Provincial Autonomy instead.",
+      "questionText_ml": "1919-ലെ ഗവൺമെന്റ് ഓഫ് ഇന്ത്യ ആക്ട് പ്രവിശ്യാ വിഷയങ്ങളെ 'റിസർവ്ഡ്', 'ട്രാൻസ്ഫേർഡ്' എന്നിങ്ങനെ വിഭജിക്കുന്ന ഒരു സംവിധാനം ഏർപ്പെടുത്തി. ഈ സംവിധാനം ഏത് പേരിലാണ് അറിയപ്പെടുന്നത്?",
+      "options_ml": {
+        "a": "ഫെഡറൽ സംവിധാനം",
+        "b": "ദ്വിഭരണം (Dyarchy)",
+        "c": "ദ്വിമണ്ഡല സംവിധാനം",
+        "d": "പ്രവിശ്യാ സ്വയംഭരണം"
+      },
+      "correctFeedback_ml": "ശരി! വിഷയങ്ങളെ റിസർവ്ഡ്, ട്രാൻസ്ഫേർഡ് എന്ന് വിഭജിച്ച സംവിധാനം ദ്വിഭരണം (Dyarchy) എന്നാണ് അറിയപ്പെടുന്നത്.",
+      "wrongFeedback_ml": "പ്രവിശ്യാ തലത്തിൽ രണ്ട് തരം വിഷയങ്ങളുള്ള ഇരട്ട ഭരണ സംവിധാനമായിരുന്നു ഇത്.",
+      "hint_ml": "'രണ്ടുപേരുടെ ഭരണം' എന്നർഥം വരുന്ന ഗ്രീക്ക് വാക്കിൽ നിന്നാണ് ഈ പദം വന്നത്.",
+      "explanation_ml": "1919-ലെ ഗവൺമെന്റ് ഓഫ് ഇന്ത്യ ആക്ട് (മോണ്ടേഗ്-ചെംസ്‌ഫോർഡ് റിപ്പോർട്ടിന്റെ അടിസ്ഥാനത്തിൽ) പ്രവിശ്യാ തലത്തിൽ ദ്വിഭരണം ഏർപ്പെടുത്തി. റിസർവ്ഡ് വിഷയങ്ങൾ (നിയമ-ക്രമം, ധനകാര്യം) ഗവർണറുടെ കീഴിലും, ട്രാൻസ്ഫേർഡ് വിഷയങ്ങൾ (വിദ്യാഭ്യാസം, ആരോഗ്യം) ഇന്ത്യൻ മന്ത്രിമാരുടെ കീഴിലും ആയിരുന്നു. 1935-ലെ ആക്ട് ദ്വിഭരണം നിർത്തലാക്കി പ്രവിശ്യാ സ്വയംഭരണം ഏർപ്പെടുത്തി."
+    },
+    {
+      "level": 4,
+      "order": 3,
+      "title": "Scenario — Cripps Mission Failure",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "indian-history",
+        "cripps-mission",
+        "psc-kerala"
+      ],
+      "questionText": "The Cripps Mission of 1942 was rejected by the Indian National Congress primarily because:",
+      "options": {
+        "a": "It did not promise any form of self-governance",
+        "b": "It proposed immediate partition of India",
+        "c": "It offered only Dominion Status after the war and allowed provinces to opt out of the Indian Union",
+        "d": "It demanded India to join World War II with full military support"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! The Congress rejected the Cripps Mission because it offered only Dominion Status and allowed secession by provinces.",
+      "wrongFeedback": "The Congress wanted full independence, and the opt-out clause was seen as a potential path to partition.",
+      "hint": "The mission came during World War II and offered post-war reforms that fell short of Congress expectations.",
+      "explanation": "Sir Stafford Cripps came to India in March 1942 with proposals for post-war constitutional reforms. Key proposals included Dominion Status (not full independence) after the war, an elected Constituent Assembly, and a clause allowing individual provinces to opt out of the Indian Union. Congress rejected it because they wanted immediate full independence and saw the opt-out clause as planting seeds for partition. Gandhi called it a 'post-dated cheque on a crashing bank'.",
+      "questionText_ml": "1942-ലെ ക്രിപ്‌സ് മിഷൻ ഇന്ത്യൻ നാഷണൽ കോൺഗ്രസ് പ്രധാനമായും നിരസിച്ചത് ഈ കാരണത്താലാണ്:",
+      "options_ml": {
+        "a": "ഒരു തരത്തിലുള്ള സ്വയംഭരണവും വാഗ്ദാനം ചെയ്തില്ല",
+        "b": "ഇന്ത്യയുടെ ഉടനടിയുള്ള വിഭജനം നിർദ്ദേശിച്ചു",
+        "c": "യുദ്ധത്തിന് ശേഷം ഡൊമിനിയൻ പദവി മാത്രം വാഗ്ദാനം ചെയ്യുകയും പ്രവിശ്യകൾക്ക് ഇന്ത്യൻ യൂണിയനിൽ നിന്ന് പിന്മാറാൻ അനുമതി നൽകുകയും ചെയ്തു",
+        "d": "പൂർണ സൈനിക പിന്തുണയോടെ രണ്ടാം ലോകമഹായുദ്ധത്തിൽ ചേരാൻ ഇന്ത്യയോട് ആവശ്യപ്പെട്ടു"
+      },
+      "correctFeedback_ml": "ശരി! ഡൊമിനിയൻ പദവി മാത്രം വാഗ്ദാനം ചെയ്തതും പ്രവിശ്യകൾക്ക് പിന്മാറാനുള്ള അനുമതിയും ആയിരുന്നു നിരസിക്കാനുള്ള പ്രധാന കാരണങ്ങൾ.",
+      "wrongFeedback_ml": "കോൺഗ്രസ് പൂർണ സ്വാതന്ത്ര്യം ആവശ്യപ്പെട്ടു; പിന്മാറ്റ വ്യവസ്ഥ വിഭജനത്തിലേക്ക് നയിക്കുമെന്ന ആശങ്കയുമുണ്ടായിരുന്നു.",
+      "hint_ml": "രണ്ടാം ലോക മഹായുദ്ധ കാലത്ത് വന്ന ഈ മിഷൻ യുദ്ധാനന്തര പരിഷ്‌കാരങ്ങൾ വാഗ്ദാനം ചെയ്തു; എന്നാൽ കോൺഗ്രസിന്റെ പ്രതീക്ഷകൾക്ക് അനുസരിച്ചായിരുന്നില്ല.",
+      "explanation_ml": "സർ സ്റ്റാഫോർഡ് ക്രിപ്‌സ് 1942 മാർച്ചിൽ യുദ്ധാനന്തര ഭരണഘടനാ പരിഷ്‌കാര നിർദ്ദേശങ്ങളുമായി ഇന്ത്യയിൽ എത്തി. യുദ്ധത്തിനു ശേഷം ഡൊമിനിയൻ പദവി (പൂർണ സ്വാതന്ത്ര്യമല്ല), തിരഞ്ഞെടുക്കപ്പെട്ട ഭരണഘടനാ സഭ, പ്രവിശ്യകൾക്ക് ഇന്ത്യൻ യൂണിയനിൽ നിന്ന് പിന്മാറാനുള്ള അനുമതി എന്നിവ പ്രധാന നിർദ്ദേശങ്ങളായിരുന്നു. ഗാന്ധിജി ഇതിനെ 'തകരുന്ന ബാങ്കിന്മേലുള്ള പിന്തീയതി ചെക്ക്' എന്നു വിശേഷിപ്പിച്ചു."
+    },
+    {
+      "level": 4,
+      "order": 4,
+      "title": "Scenario — Identity of Bank Employee Impersonator",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "indian-history",
+        "round-table-conference",
+        "psc-kerala"
+      ],
+      "questionText": "Consider the following statements about the Round Table Conferences:\n1. The First Round Table Conference (1930) was boycotted by the Indian National Congress.\n2. Mahatma Gandhi attended the Second Round Table Conference (1931) as the sole Congress representative.\n3. The Third Round Table Conference (1932) was attended by all major Indian political parties.\n\nWhich of the above statements is/are correct?",
+      "options": {
+        "a": "1 and 2 only",
+        "b": "2 and 3 only",
+        "c": "1 only",
+        "d": "1, 2 and 3"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Statements 1 and 2 are correct. The Third RTC was boycotted by most major parties including Congress.",
+      "wrongFeedback": "The Third Round Table Conference had very limited Indian participation.",
+      "hint": "Think about which conferences Gandhi attended and which ones the Congress boycotted.",
+      "explanation": "Statement 1 is correct: Congress boycotted the First RTC (1930) as the Civil Disobedience Movement was ongoing. Statement 2 is correct: After the Gandhi-Irwin Pact (1931), Gandhi attended the Second RTC as the sole Congress representative but returned disappointed. Statement 3 is incorrect: The Third RTC (1932) was boycotted by Congress and most major parties, making it largely unrepresentative. Its recommendations led to the Government of India Act, 1935.",
+      "questionText_ml": "വട്ടമേശ സമ്മേളനങ്ങളെ കുറിച്ചുള്ള താഴെ പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക:\n1. ഒന്നാം വട്ടമേശ സമ്മേളനം (1930) ഇന്ത്യൻ നാഷണൽ കോൺഗ്രസ് ബഹിഷ്‌കരിച്ചു.\n2. രണ്ടാം വട്ടമേശ സമ്മേളനത്തിൽ (1931) മഹാത്മാ ഗാന്ധി കോൺഗ്രസിന്റെ ഏക പ്രതിനിധിയായി പങ്കെടുത്തു.\n3. മൂന്നാം വട്ടമേശ സമ്മേളനത്തിൽ (1932) എല്ലാ പ്രധാന ഇന്ത്യൻ രാഷ്ട്രീയ പാർട്ടികളും പങ്കെടുത്തു.\n\nമുകളിൽ നൽകിയ പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
+      "options_ml": {
+        "a": "1, 2 മാത്രം",
+        "b": "2, 3 മാത്രം",
+        "c": "1 മാത്രം",
+        "d": "1, 2, 3"
+      },
+      "correctFeedback_ml": "ശരി! 1, 2 പ്രസ്താവനകൾ ശരിയാണ്. മൂന്നാം വട്ടമേശ സമ്മേളനം കോൺഗ്രസ് ഉൾപ്പെടെ മിക്ക പാർട്ടികളും ബഹിഷ്‌കരിച്ചു.",
+      "wrongFeedback_ml": "മൂന്നാം വട്ടമേശ സമ്മേളനത്തിൽ വളരെ പരിമിതമായ ഇന്ത്യൻ പ്രാതിനിധ്യമേ ഉണ്ടായിരുന്നുള്ളൂ.",
+      "hint_ml": "ഗാന്ധിജി ഏത് സമ്മേളനത്തിൽ പങ്കെടുത്തു, ഏത് സമ്മേളനം കോൺഗ്രസ് ബഹിഷ്‌കരിച്ചു എന്ന് ചിന്തിക്കൂ.",
+      "explanation_ml": "പ്രസ്താവന 1 ശരി: നിയമലംഘന പ്രസ്ഥാനം നടക്കുന്ന സമയമായതിനാൽ കോൺഗ്രസ് ഒന്നാം RTC (1930) ബഹിഷ്‌കരിച്ചു. പ്രസ്താവന 2 ശരി: ഗാന്ധി-ഇർവിൻ ഉടമ്പടിക്ക് (1931) ശേഷം ഗാന്ധിജി രണ്ടാം RTC-യിൽ കോൺഗ്രസിന്റെ ഏക പ്രതിനിധിയായി പങ്കെടുത്തു. പ്രസ്താവന 3 തെറ്റ്: മൂന്നാം RTC (1932) കോൺഗ്രസ് ഉൾപ്പെടെ മിക്ക പ്രധാന പാർട്ടികളും ബഹിഷ്‌കരിച്ചു."
+    },
+    {
+      "level": 4,
+      "order": 5,
+      "title": "Scenario — Indian Councils Act 1853",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "indian-history",
+        "indian-councils-act-1853",
+        "british-acts",
+        "psc-kerala"
+      ],
+      "questionText": "Which British Act is considered the first step towards a parliamentary system in India, as it attempted to separate legislative and executive functions for the first time?",
+      "options": {
+        "a": "Charter Act of 1833",
+        "b": "Indian Councils Act of 1853",
+        "c": "Indian Councils Act of 1861",
+        "d": "Government of India Act of 1858"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The Indian Councils Act of 1853 was the first step towards a parliamentary system in India.",
+      "wrongFeedback": "It was passed in the 1850s and attempted a key separation of powers.",
+      "hint": "This Act enlarged the Governor-General's Council and introduced the separation of legislative and executive functions.",
+      "explanation": "The Indian Councils Act of 1853 is considered the first step towards a parliamentary system in India. It enlarged the Governor-General's Legislative Council to include additional members and, for the first time, attempted to separate the legislative and executive functions of the Governor-General's Council. It also introduced an open competition system for recruitment to civil services, as recommended by the Macaulay Committee.",
+      "questionText_ml": "ഇന്ത്യയിൽ ആദ്യമായി നിയമനിർമ്മാണ, എക്സിക്യൂട്ടീവ് പ്രവർത്തനങ്ങളുടെ വേർതിരിവ് ശ്രമിച്ച, പാർലമെന്ററി സംവിധാനത്തിലേക്കുള്ള ആദ്യ ചുവടുവയ്പ്പായി കണക്കാക്കുന്ന ബ്രിട്ടീഷ് നിയമം ഏതാണ്?",
+      "options_ml": {
+        "a": "ചാർട്ടർ ആക്ട് 1833",
+        "b": "ഇന്ത്യൻ കൗൺസിൽ ആക്ട് 1853",
+        "c": "ഇന്ത്യൻ കൗൺസിൽ ആക്ട് 1861",
+        "d": "ഗവൺമെന്റ് ഓഫ് ഇന്ത്യ ആക്ട് 1858"
+      },
+      "correctFeedback_ml": "ശരി! 1853-ലെ ഇന്ത്യൻ കൗൺസിൽ ആക്ട് ഇന്ത്യയിൽ പാർലമെന്ററി സംവിധാനത്തിലേക്കുള്ള ആദ്യ ചുവടുവയ്പ്പായി കണക്കാക്കപ്പെടുന്നു.",
+      "wrongFeedback_ml": "1850-കളിലാണ് ഈ ആക്ട് പാസാക്കിയത്; അധികാര വിഭജനത്തിന്റെ നിർണായക ശ്രമമായിരുന്നു ഇത്.",
+      "hint_ml": "ഗവർണർ ജനറലിന്റെ കൗൺസിൽ വിപുലീകരിക്കുകയും നിയമനിർമ്മാണ-എക്സിക്യൂട്ടീവ് വേർതിരിവ് ഏർപ്പെടുത്തുകയും ചെയ്ത ആക്ട് ആണിത്.",
+      "explanation_ml": "1853-ലെ ഇന്ത്യൻ കൗൺസിൽ ആക്ട് ഇന്ത്യയിലെ പാർലമെന്ററി സംവിധാനത്തിലേക്കുള്ള ആദ്യ ചുവടുവയ്പ്പായി കണക്കാക്കപ്പെടുന്നു. ഗവർണർ ജനറലിന്റെ ലെജിസ്ലേറ്റീവ് കൗൺസിൽ വിപുലീകരിക്കുകയും, ആദ്യമായി നിയമനിർമ്മാണ, എക്സിക്യൂട്ടീവ് പ്രവർത്തനങ്ങളുടെ വേർതിരിവ് ശ്രമിക്കുകയും ചെയ്തു. മെക്കാളെ കമ്മിറ്റിയുടെ ശുപാർശ പ്രകാരം സിവിൽ സർവീസിലേക്ക് തുറന്ന മത്സര പരീക്ഷ ഏർപ്പെടുത്തുകയും ചെയ്തു."
+    },
+    {
+      "level": 5,
+      "order": 1,
+      "title": "Odd One Out — Tribal vs National Movement",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "indian-history",
+        "tribal-movements",
+        "odd-one-out",
+        "075-21"
+      ],
+      "questionText": "Which one of the following does not belong to the same category?\ni. Ulghulan Movement\nii. Sapha Har Movement\niii. Kacha Naga Rebellion\niv. Ghadar Movement",
+      "options": {
+        "a": "i only",
+        "b": "ii only",
+        "c": "iii only",
+        "d": "iv only"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! The Ghadar Movement was a revolutionary nationalist movement, while the others were tribal uprisings.",
+      "wrongFeedback": "Three of the four are tribal movements. One is a revolutionary nationalist movement led by overseas Indians.",
+      "hint": "One of these was led by Indians abroad (USA and Canada), while the rest were internal tribal revolts.",
+      "explanation": "Ulghulan Movement was a tribal revolt led by Birsa Munda in Jharkhand. Sapha Har Movement was a tribal socio-religious reform movement among the Santals in Bihar. Kacha Naga Rebellion was a tribal uprising by the Kacha Naga tribe in the Naga Hills. The Ghadar Movement was a revolutionary nationalist movement by overseas Indians (especially in USA and Canada) in the early 20th century — not a tribal movement.",
+      "questionText_ml": "താഴെ പറയുന്നവയിൽ ഏതാണ് ഒരേ വിഭാഗത്തിൽ പെടാത്തത്?\ni. ഉൽഗുലാൻ പ്രസ്ഥാനം\nii. സഫാ ഹാർ പ്രസ്ഥാനം\niii. കച്ച നാഗ കലാപം\niv. ഗദാർ പ്രസ്ഥാനം",
+      "options_ml": {
+        "a": "i മാത്രം",
+        "b": "ii മാത്രം",
+        "c": "iii മാത്രം",
+        "d": "iv മാത്രം"
+      },
+      "correctFeedback_ml": "ശരി! ഗദാർ പ്രസ്ഥാനം ഒരു വിപ്ലവ ദേശീയ പ്രസ്ഥാനമായിരുന്നു; മറ്റ് മൂന്നും ഗോത്ര കലാപങ്ങളാണ്.",
+      "wrongFeedback_ml": "നാലെണ്ണത്തിൽ മൂന്ന് ഗോത്ര പ്രസ്ഥാനങ്ങളാണ്. ഒന്ന് വിദേശ ഇന്ത്യക്കാർ നയിച്ച വിപ്ലവ ദേശീയ പ്രസ്ഥാനമാണ്.",
+      "hint_ml": "ഒന്ന് വിദേശത്തുള്ള (യുഎസ്എ, കാനഡ) ഇന്ത്യക്കാർ നയിച്ചതാണ്; ബാക്കിയുള്ളവ ആന്തരിക ഗോത്ര കലാപങ്ങളാണ്.",
+      "explanation_ml": "ഉൽഗുലാൻ പ്രസ്ഥാനം ജാർഖണ്ഡിൽ ബിർസ മുണ്ട നയിച്ച ഗോത്ര കലാപമായിരുന്നു. സഫാ ഹാർ പ്രസ്ഥാനം ബിഹാറിലെ സന്താൾ വിഭാഗത്തിന്റെ ഗോത്ര സാമൂഹ്യ-മത പരിഷ്‌കരണ പ്രസ്ഥാനമായിരുന്നു. കച്ച നാഗ കലാപം നാഗ കുന്നുകളിലെ ഗോത്ര കലാപമായിരുന്നു. ഗദാർ പ്രസ്ഥാനം ഇരുപതാം നൂറ്റാണ്ടിന്റെ തുടക്കത്തിൽ വിദേശ ഇന്ത്യക്കാർ (യുഎസ്‌എ, കാനഡ) നയിച്ച വിപ്ലവ ദേശീയ പ്രസ്ഥാനമായിരുന്നു — ഗോത്ര പ്രസ്ഥാനമല്ല."
+    },
+    {
+      "level": 5,
+      "order": 2,
+      "title": "Match — British Acts and Their Features",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "indian-history",
+        "british-acts",
+        "matching",
+        "psc-kerala"
+      ],
+      "questionText": "Match the following British Acts with their key features:\n1. Pitt's India Act\n2. Charter Act 1813\n3. Government of India Act 1935\n4. Indian Councils Act 1853\n\na) Established Board of Control\nb) Ended Company's trade monopoly (except tea and China)\nc) Introduced Provincial Autonomy\nd) First step towards parliamentary system",
+      "options": {
+        "a": "1-a, 2-b, 3-c, 4-d",
+        "b": "1-b, 2-a, 3-d, 4-c",
+        "c": "1-a, 2-d, 3-c, 4-b",
+        "d": "1-d, 2-b, 3-a, 4-c"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Pitt's India Act (Board of Control), Charter Act 1813 (trade monopoly ended), GOI Act 1935 (Provincial Autonomy), Indian Councils Act 1853 (parliamentary system).",
+      "wrongFeedback": "Match each Act chronologically with the reform it introduced.",
+      "hint": "Pitt's India Act created a 'Board' and the 1853 Act was the first 'parliamentary' step.",
+      "explanation": "Pitt's India Act (1784) established the Board of Control to supervise Company affairs. Charter Act of 1813 ended the Company's trade monopoly except for tea and China trade. Government of India Act, 1935 introduced Provincial Autonomy and proposed an All India Federation. Indian Councils Act of 1853 was the first step towards a parliamentary system by separating legislative and executive functions.",
+      "questionText_ml": "താഴെ പറയുന്ന ബ്രിട്ടീഷ് നിയമങ്ങളെ അവയുടെ പ്രധാന സവിശേഷതകളുമായി ചേർക്കുക:\n1. പിറ്റ്‌സ് ഇന്ത്യ ആക്ട്\n2. ചാർട്ടർ ആക്ട് 1813\n3. ഗവൺമെന്റ് ഓഫ് ഇന്ത്യ ആക്ട് 1935\n4. ഇന്ത്യൻ കൗൺസിൽ ആക്ട് 1853\n\na) ബോർഡ് ഓഫ് കൺട്രോൾ സ്ഥാപിച്ചു\nb) കമ്പനിയുടെ വ്യാപാര കുത്തക അവസാനിപ്പിച്ചു (തേയില, ചൈന ഒഴികെ)\nc) പ്രവിശ്യാ സ്വയംഭരണം ഏർപ്പെടുത്തി\nd) പാർലമെന്ററി സംവിധാനത്തിലേക്കുള്ള ആദ്യ ചുവടുവയ്പ്പ്",
+      "options_ml": {
+        "a": "1-a, 2-b, 3-c, 4-d",
+        "b": "1-b, 2-a, 3-d, 4-c",
+        "c": "1-a, 2-d, 3-c, 4-b",
+        "d": "1-d, 2-b, 3-a, 4-c"
+      },
+      "correctFeedback_ml": "ശരി! പിറ്റ്‌സ് ഇന്ത്യ ആക്ട് (ബോർഡ് ഓഫ് കൺട്രോൾ), ചാർട്ടർ ആക്ട് 1813 (വ്യാപാര കുത്തക അവസാനിപ്പിച്ചു), GOI ആക്ട് 1935 (പ്രവിശ്യാ സ്വയംഭരണം), ഇന്ത്യൻ കൗൺസിൽ ആക്ട് 1853 (പാർലമെന്ററി സംവിധാനം).",
+      "wrongFeedback_ml": "ഓരോ ആക്ടിനെയും അത് ഏർപ്പെടുത്തിയ പരിഷ്‌കാരവുമായി കാലക്രമത്തിൽ ചേർക്കൂ.",
+      "hint_ml": "പിറ്റ്‌സ് ഇന്ത്യ ആക്ട് ഒരു 'ബോർഡ്' സ്ഥാപിച്ചു; 1853-ലെ ആക്ട് ആദ്യ 'പാർലമെന്ററി' ചുവടുവയ്പ്പായിരുന്നു.",
+      "explanation_ml": "പിറ്റ്‌സ് ഇന്ത്യ ആക്ട് (1784) കമ്പനി കാര്യങ്ങൾ മേൽനോട്ടം വഹിക്കാൻ ബോർഡ് ഓഫ് കൺട്രോൾ സ്ഥാപിച്ചു. 1813-ലെ ചാർട്ടർ ആക്ട് തേയില, ചൈന വ്യാപാരം ഒഴികെ കമ്പനിയുടെ വ്യാപാര കുത്തക അവസാനിപ്പിച്ചു. 1935-ലെ GOI ആക്ട് പ്രവിശ്യാ സ്വയംഭരണവും അഖിലേന്ത്യാ ഫെഡറേഷനും നിർദ്ദേശിച്ചു. 1853-ലെ ഇന്ത്യൻ കൗൺസിൽ ആക്ട് നിയമനിർമ്മാണ-എക്സിക്യൂട്ടീവ് വേർതിരിവ് ശ്രമിച്ച ആദ്യ നടപടിയായിരുന്നു."
+    },
+    {
+      "level": 5,
+      "order": 3,
+      "title": "Match — Movements and Leaders",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "indian-history",
+        "movements-leaders",
+        "matching",
+        "psc-kerala"
+      ],
+      "questionText": "Match the following movements with their leaders:\n1. Quit India Movement\n2. Swadeshi Movement\n3. Khilafat Movement\n4. Non-Cooperation Movement\n\na) Mahatma Gandhi\nb) Bal Gangadhar Tilak and others\nc) Mahatma Gandhi and Ali Brothers\nd) Mahatma Gandhi",
+      "options": {
+        "a": "1-a, 2-b, 3-c, 4-d",
+        "b": "1-d, 2-c, 3-b, 4-a",
+        "c": "1-b, 2-a, 3-d, 4-c",
+        "d": "1-a, 2-c, 3-b, 4-d"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Quit India (Gandhi), Swadeshi (Tilak and others), Khilafat (Gandhi and Ali Brothers), Non-Cooperation (Gandhi).",
+      "wrongFeedback": "The Swadeshi Movement involved multiple leaders including Tilak, while the Khilafat Movement was jointly led.",
+      "hint": "The Khilafat Movement was uniquely led by both Gandhi and the Ali Brothers together.",
+      "explanation": "Quit India Movement (1942) was led by Mahatma Gandhi with the 'Do or Die' call. The Swadeshi Movement (1905) was led by leaders like Bal Gangadhar Tilak, Bipin Chandra Pal, Lala Lajpat Rai, and Aurobindo Ghosh. The Khilafat Movement (1919-1924) was jointly led by Mahatma Gandhi and the Ali Brothers (Muhammad Ali and Shaukat Ali). The Non-Cooperation Movement (1920-1922) was led by Mahatma Gandhi.",
+      "questionText_ml": "താഴെ പറയുന്ന പ്രസ്ഥാനങ്ങളെ അവയുടെ നേതാക്കളുമായി ചേർക്കുക:\n1. ക്വിറ്റ് ഇന്ത്യ പ്രസ്ഥാനം\n2. സ്വദേശി പ്രസ്ഥാനം\n3. ഖിലാഫത്ത് പ്രസ്ഥാനം\n4. നിസ്സഹകരണ പ്രസ്ഥാനം\n\na) മഹാത്മാ ഗാന്ധി\nb) ബാലഗംഗാധര തിലകനും മറ്റുള്ളവരും\nc) മഹാത്മാ ഗാന്ധിയും അലി സഹോദരങ്ങളും\nd) മഹാത്മാ ഗാന്ധി",
+      "options_ml": {
+        "a": "1-a, 2-b, 3-c, 4-d",
+        "b": "1-d, 2-c, 3-b, 4-a",
+        "c": "1-b, 2-a, 3-d, 4-c",
+        "d": "1-a, 2-c, 3-b, 4-d"
+      },
+      "correctFeedback_ml": "ശരി! ക്വിറ്റ് ഇന്ത്യ (ഗാന്ധി), സ്വദേശി (തിലകനും മറ്റുള്ളവരും), ഖിലാഫത്ത് (ഗാന്ധിയും അലി സഹോദരങ്ങളും), നിസ്സഹകരണം (ഗാന്ധി).",
+      "wrongFeedback_ml": "സ്വദേശി പ്രസ്ഥാനത്തിൽ തിലകൻ ഉൾപ്പെടെ ഒന്നിലധികം നേതാക്കൾ ഉണ്ടായിരുന്നു; ഖിലാഫത്ത് സംയുക്ത നേതൃത്വത്തിലായിരുന്നു.",
+      "hint_ml": "ഖിലാഫത്ത് പ്രസ്ഥാനം ഗാന്ധിജിയും അലി സഹോദരങ്ങളും ചേർന്ന് നയിച്ചു എന്ന പ്രത്യേകത ശ്രദ്ധിക്കൂ.",
+      "explanation_ml": "ക്വിറ്റ് ഇന്ത്യ പ്രസ്ഥാനം (1942) മഹാത്മാ ഗാന്ധി 'ചെയ്യുക അല്ലെങ്കിൽ മരിക്കുക' ആഹ്വാനത്തോടെ നയിച്ചു. സ്വദേശി പ്രസ്ഥാനം (1905) തിലകൻ, ബിപിൻ ചന്ദ്ര പാൽ, ലാലാ ലജ്‌പത് റായ്, അരവിന്ദ ഘോഷ് തുടങ്ങിയവർ നയിച്ചു. ഖിലാഫത്ത് പ്രസ്ഥാനം (1919-1924) ഗാന്ധിജിയും അലി സഹോദരങ്ങളും (മുഹമ്മദ് അലി, ഷൗക്കത്ത് അലി) ചേർന്ന് നയിച്ചു. നിസ്സഹകരണ പ്രസ്ഥാനം (1920-1922) ഗാന്ധിജി നയിച്ചു."
+    },
+    {
+      "level": 5,
+      "order": 4,
+      "title": "Match — Social Reformers and Organisations",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "indian-history",
+        "social-reform",
+        "matching",
+        "psc-kerala"
+      ],
+      "questionText": "Match the following social reformers with the organisations they founded:\n1. Raja Ram Mohan Roy\n2. Swami Dayanand Saraswati\n3. Annie Besant\n4. Jyotirao Phule\n\na) Brahmo Samaj\nb) Arya Samaj\nc) Theosophical Society (in India) / Home Rule League\nd) Satyashodhak Samaj",
+      "options": {
+        "a": "1-a, 2-b, 3-c, 4-d",
+        "b": "1-b, 2-a, 3-d, 4-c",
+        "c": "1-a, 2-d, 3-b, 4-c",
+        "d": "1-c, 2-b, 3-a, 4-d"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Raja Ram Mohan Roy (Brahmo Samaj), Dayanand Saraswati (Arya Samaj), Annie Besant (Theosophical Society/Home Rule League), Jyotirao Phule (Satyashodhak Samaj).",
+      "wrongFeedback": "Each reformer is strongly associated with one specific organisation.",
+      "hint": "Raja Ram Mohan Roy is associated with 'Brahmo' and Jyotirao Phule with 'Satya' (truth).",
+      "explanation": "Raja Ram Mohan Roy founded the Brahmo Samaj in 1828. Swami Dayanand Saraswati founded the Arya Samaj in 1875. Annie Besant led the Theosophical Society in India and founded the Home Rule League in 1916. Jyotirao Phule founded the Satyashodhak Samaj (Truth Seekers' Society) in 1873 to fight caste discrimination.",
+      "questionText_ml": "താഴെ പറയുന്ന സാമൂഹ്യ പരിഷ്‌കർത്താക്കളെ അവർ സ്ഥാപിച്ച സംഘടനകളുമായി ചേർക്കുക:\n1. രാജാ റാം മോഹൻ റോയ്\n2. സ്വാമി ദയാനന്ദ സരസ്വതി\n3. ആനി ബസന്റ്\n4. ജ്യോതിറാവു ഫൂലെ\n\na) ബ്രഹ്മസമാജം\nb) ആര്യസമാജം\nc) തിയോസഫിക്കൽ സൊസൈറ്റി / ഹോം റൂൾ ലീഗ്\nd) സത്യശോധക് സമാജ്",
+      "options_ml": {
+        "a": "1-a, 2-b, 3-c, 4-d",
+        "b": "1-b, 2-a, 3-d, 4-c",
+        "c": "1-a, 2-d, 3-b, 4-c",
+        "d": "1-c, 2-b, 3-a, 4-d"
+      },
+      "correctFeedback_ml": "ശരി! രാജാ റാം മോഹൻ റോയ് (ബ്രഹ്മസമാജം), ദയാനന്ദ സരസ്വതി (ആര്യസമാജം), ആനി ബസന്റ് (തിയോസഫിക്കൽ സൊസൈറ്റി/ഹോം റൂൾ ലീഗ്), ജ്യോതിറാവു ഫൂലെ (സത്യശോധക് സമാജ്).",
+      "wrongFeedback_ml": "ഓരോ പരിഷ്‌കർത്താവും ഒരു പ്രത്യേക സംഘടനയുമായി ശക്തമായി ബന്ധപ്പെട്ടിരിക്കുന്നു.",
+      "hint_ml": "രാജാ റാം മോഹൻ റോയ് 'ബ്രഹ്മ'-യുമായും ജ്യോതിറാവു ഫൂലെ 'സത്യ' (truth)-യുമായും ബന്ധപ്പെട്ടിരിക്കുന്നു.",
+      "explanation_ml": "രാജാ റാം മോഹൻ റോയ് 1828-ൽ ബ്രഹ്മസമാജം സ്ഥാപിച്ചു. സ്വാമി ദയാനന്ദ സരസ്വതി 1875-ൽ ആര്യസമാജം സ്ഥാപിച്ചു. ആനി ബസന്റ് ഇന്ത്യയിൽ തിയോസഫിക്കൽ സൊസൈറ്റി നയിക്കുകയും 1916-ൽ ഹോം റൂൾ ലീഗ് സ്ഥാപിക്കുകയും ചെയ്തു. ജ്യോതിറാവു ഫൂലെ ജാതി വിവേചനത്തിനെതിരെ 1873-ൽ സത്യശോധക് സമാജ് (സത്യാന്വേഷകരുടെ സമിതി) സ്ഥാപിച്ചു."
+    },
+    {
+      "level": 5,
+      "order": 5,
+      "title": "Chronological Order — Freedom Movements",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "indian-history",
+        "chronology",
+        "psc-kerala"
+      ],
+      "questionText": "Arrange the following events in correct chronological order:\ni. Quit India Movement\nii. Non-Cooperation Movement\niii. Civil Disobedience Movement\niv. Swadeshi Movement\n\nChoose the correct order:",
+      "options": {
+        "a": "iv, ii, iii, i",
+        "b": "ii, iv, iii, i",
+        "c": "iv, iii, ii, i",
+        "d": "ii, iii, iv, i"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! The correct order is: Swadeshi (1905) → Non-Cooperation (1920) → Civil Disobedience (1930) → Quit India (1942).",
+      "wrongFeedback": "Arrange from the earliest movement to the latest. The first one happened in 1905.",
+      "hint": "The earliest movement was triggered by the Partition of Bengal.",
+      "explanation": "The correct chronological order is: Swadeshi Movement (1905, triggered by Partition of Bengal) → Non-Cooperation Movement (1920, launched by Gandhi after Jallianwala Bagh and Khilafat issue) → Civil Disobedience Movement (1930, started with Dandi March) → Quit India Movement (1942, 'Do or Die' call by Gandhi during WWII).",
+      "questionText_ml": "താഴെ പറയുന്ന സംഭവങ്ങൾ ശരിയായ കാലക്രമത്തിൽ ക്രമീകരിക്കുക:\ni. ക്വിറ്റ് ഇന്ത്യ പ്രസ്ഥാനം\nii. നിസ്സഹകരണ പ്രസ്ഥാനം\niii. നിയമലംഘന പ്രസ്ഥാനം\niv. സ്വദേശി പ്രസ്ഥാനം\n\nശരിയായ ക്രമം തിരഞ്ഞെടുക്കുക:",
+      "options_ml": {
+        "a": "iv, ii, iii, i",
+        "b": "ii, iv, iii, i",
+        "c": "iv, iii, ii, i",
+        "d": "ii, iii, iv, i"
+      },
+      "correctFeedback_ml": "ശരി! ശരിയായ ക്രമം: സ്വദേശി (1905) → നിസ്സഹകരണം (1920) → നിയമലംഘനം (1930) → ക്വിറ്റ് ഇന്ത്യ (1942).",
+      "wrongFeedback_ml": "ഏറ്റവും പഴയ പ്രസ്ഥാനം മുതൽ ഏറ്റവും പുതിയത് വരെ ക്രമീകരിക്കൂ. ആദ്യത്തേത് 1905-ൽ നടന്നു.",
+      "hint_ml": "ബംഗാൾ വിഭജനം മൂലം ഉയർന്നുവന്ന പ്രസ്ഥാനമാണ് ആദ്യത്തേത്.",
+      "explanation_ml": "ശരിയായ കാലക്രമം: സ്വദേശി പ്രസ്ഥാനം (1905, ബംഗാൾ വിഭജനം മൂലം) → നിസ്സഹകരണ പ്രസ്ഥാനം (1920, ജാലിയൻവാലാ ബാഗ്, ഖിലാഫത്ത് പ്രശ്‌നം) → നിയമലംഘന പ്രസ്ഥാനം (1930, ദണ്ഡി മാർച്ചോടെ ആരംഭം) → ക്വിറ്റ് ഇന്ത്യ പ്രസ്ഥാനം (1942, രണ്ടാം ലോക മഹായുദ്ധ കാലത്ത് ഗാന്ധിജിയുടെ 'ചെയ്യുക അല്ലെങ്കിൽ മരിക്കുക' ആഹ്വാനം)."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+// client/src/Pages/admin/QuizManager.module.scss
+
+@use '@/styles/variables' as v;
+
+.wrapper {
+  background: var(--color-bg-alt);
+  min-height: calc(100vh - 80px);
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+
+  h1 {
+    color: var(--color-text);
+    flex: 1;
+    margin: 0;
+  }
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: v.$color-primary;
+  font-weight: 600;
+  font-size: 0.9rem;
+
+  &:hover { text-decoration: underline; }
+}
+
+.addBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.muted {
+  color: var(--color-text-muted);
+  text-align: center;
+  padding: 40px 0;
+}
+
+/* ─── Table ───────────────────────────────────────────────── */
+.table {
+  width: 100%;
+  background: var(--color-card);
+  border-radius: v.$radius-md;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border-collapse: collapse;
+
+  th,
+  td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 0.88rem;
+  }
+
+  th {
+    background: v.$color-secondary;
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.72rem;
+    letter-spacing: 0.5px;
+  }
+
+  tr:hover { background: var(--color-bg-alt); }
+
+  code {
+    background: var(--color-input-bg);
+    color: var(--color-text);
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.8rem;
+  }
+}
+
+/* ─── Badges ──────────────────────────────────────────────── */
+.badgeOk {
+  background: rgba(40, 167, 69, 0.15);
+  color: v.$color-success;
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.badgeOff {
+  background: rgba(115, 135, 156, 0.15);
+  color: var(--color-text-muted);
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* ─── Action Buttons ──────────────────────────────────────── */
+.actions {
+  white-space: nowrap;
+  display: flex;
+  gap: 6px;
+}
+
+.iconBtn,
+.iconBtnDanger {
+  width: 30px;
+  height: 30px;
+  border-radius: v.$radius-sm;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: v.$transition;
+  border: none;
+  background: var(--color-input-bg);
+  color: var(--color-text);
+
+  &:hover { background: v.$color-primary; color: #fff; }
+}
+
+.iconBtnDanger:hover { background: v.$color-error; color: #fff; }
+
+/* ─── Modal ───────────────────────────────────────────────── */
+.modalBackdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modal {
+  background: var(--color-card);
+  border-radius: v.$radius-lg;
+  padding: 30px;
+  width: 100%;
+  max-width: 700px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+
+  h2 { color: var(--color-text); margin-bottom: 24px; }
+}
+
+/* ─── Form ────────────────────────────────────────────────── */
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+
+  @media (max-width: v.$bp-md) { grid-template-columns: 1fr; }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.fieldFull {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+}
+
+.field label,
+.fieldFull label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 6px;
+}
+
+.hint {
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+  margin-top: 4px;
+}
+
+.checkboxRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 0.9rem !important;
+  font-weight: 400 !important;
+  color: var(--color-text-light) !important;
+}
+
+.modalActions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border);
+}

@@ -1,0 +1,907 @@
+
+{
+  "topic": "General Science",
+  "subject": {
+    "name": "PSC Kerala"
+  },
+  "quiz": {
+    "displayName": "PSC Kerala",
+    "description": "Kerala PSC exam preparation — General Science (Physics, Chemistry, Biology). Bilingual (English + Malayalam).",
+    "iconUrl": "/images/categories/psc.png",
+    "totalLevels": 5,
+    "questionsPerLevel": 5,
+    "totalDurationSec": 600,
+    "passingScorePct": 50,
+    "maxHintsPerSession": 3
+  },
+  "defaultLevel": 1,
+  "questions": [
+    {
+      "level": 1,
+      "order": 1,
+      "title": "Insulin Production",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "biology",
+        "human-body",
+        "hormones",
+        "psc-kerala"
+      ],
+      "questionText": "Which organ in the human body produces the hormone insulin?",
+      "options": {
+        "a": "Pituitary gland",
+        "b": "Pancreas",
+        "c": "Liver",
+        "d": "Thyroid gland"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! Insulin is produced by the pancreas.",
+      "wrongFeedback": "This organ is located behind the stomach and is essential for regulating blood sugar.",
+      "hint": "It contains special cells called Islets of Langerhans.",
+      "explanation": "Insulin is a peptide hormone produced by beta cells of the pancreatic islets (Islets of Langerhans). It regulates the metabolism of carbohydrates, fats, and protein by promoting the absorption of glucose from the blood into liver, fat, and skeletal muscle cells.",
+      "questionText_ml": "ഇൻസുലിൻ എന്ന ഹോർമോൺ ഉല്‌പാദിപ്പിക്കുന്ന അവയവം ഏതാണ്?",
+      "options_ml": {
+        "a": "പിറ്റ്യൂറ്ററി ഗ്രന്ഥി",
+        "b": "പാൻക്രിയാസ് (ആഗ്നേയഗ്രന്ഥി)",
+        "c": "കരൾ",
+        "d": "തൈറോയ്‌ഡ് ഗ്രന്ഥി"
+      },
+      "correctFeedback_ml": "ശരി! പാൻക്രിയാസാണ് ഇൻസുലിൻ ഉത്പാദിപ്പിക്കുന്നത്.",
+      "wrongFeedback_ml": "രക്തത്തിലെ പഞ്ചസാരയുടെ അളവ് നിയന്ത്രിക്കുന്ന, ആമാശയത്തിന് പിന്നിലായി സ്ഥിതിചെയ്യുന്ന അവയവമാണിത്.",
+      "hint_ml": "ഐലറ്റ്സ് ഓഫ് ലാംഗർഹാൻസ് എന്ന കോശങ്ങൾ കാണപ്പെടുന്ന അവയവമാണിത്.",
+      "explanation_ml": "പാൻക്രിയാസിലെ (ആഗ്നേയഗ്രന്ഥി) ഐലറ്റ്സ് ഓഫ് ലാംഗർഹാൻസിലെ ബീറ്റാ കോശങ്ങളാണ് ഇൻസുലിൻ എന്ന ഹോർമോൺ ഉത്പാദിപ്പിക്കുന്നത്. രക്തത്തിലെ ഗ്ലൂക്കോസിന്റെ അളവ് നിയന്ത്രിക്കാൻ ഇത് സഹായിക്കുന്നു."
+    },
+    {
+      "level": 1,
+      "order": 2,
+      "title": "Speed of Light",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "physics",
+        "light",
+        "psc-kerala"
+      ],
+      "questionText": "In which of the following mediums does light travel the fastest?",
+      "options": {
+        "a": "Solid",
+        "b": "Liquid",
+        "c": "Vacuum",
+        "d": "Gas"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Light travels fastest in a vacuum.",
+      "wrongFeedback": "Unlike sound, light does not require a material medium to travel. In fact, matter slows it down.",
+      "hint": "It is empty space with no matter.",
+      "explanation": "Light travels fastest in a vacuum, where its speed is exactly 299,792,458 meters per second (approx. 3 × 10^8 m/s). When light enters a material medium (like air, water, or glass), it interacts with the atoms and its propagation speed decreases.",
+      "questionText_ml": "പ്രകാശ വേഗത ഏറ്റവും കൂടിയ മാധ്യമം ഏത്?",
+      "options_ml": {
+        "a": "ഖരം",
+        "b": "ദ്രാവകം",
+        "c": "ശൂന്യത (Vacuum)",
+        "d": "വാതകം"
+      },
+      "correctFeedback_ml": "ശരി! ശൂന്യതയിലാണ് പ്രകാശം ഏറ്റവും വേഗത്തിൽ സഞ്ചരിക്കുന്നത്.",
+      "wrongFeedback_ml": "ശബ്ദത്തിൽ നിന്ന് വ്യത്യസ്തമായി പ്രകാശത്തിന് സഞ്ചരിക്കാൻ ഒരു മാധ്യമം ആവശ്യമില്ല. മാധ്യമങ്ങൾ പ്രകാശവേഗത കുറയ്ക്കുന്നു.",
+      "hint_ml": "പദാർത്ഥങ്ങളൊന്നുമില്ലാത്ത ശൂന്യമായ സ്ഥലമാണ് ഉത്തരം.",
+      "explanation_ml": "പ്രകാശം ഏറ്റവും വേഗത്തിൽ സഞ്ചരിക്കുന്നത് ശൂന്യതയിലൂടെയാണ് (സെക്കൻഡിൽ ഏകദേശം 3 ലക്ഷം കിലോമീറ്റർ). വായു, ജലം, ഗ്ലാസ് തുടങ്ങിയ മാധ്യമങ്ങളിലൂടെ കടന്നുപോകുമ്പോൾ പ്രകാശത്തിന്റെ വേഗത കുറയുന്നു."
+    },
+    {
+      "level": 1,
+      "order": 3,
+      "title": "Waterborne Disease",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "biology",
+        "diseases",
+        "psc-kerala"
+      ],
+      "questionText": "Which of the following is NOT an airborne disease?",
+      "options": {
+        "a": "Anthrax",
+        "b": "Chickenpox",
+        "c": "Tuberculosis",
+        "d": "Cholera"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! Cholera is a waterborne disease, not airborne.",
+      "wrongFeedback": "Look for the disease that is primarily spread through contaminated water and food.",
+      "hint": "This disease causes severe diarrhea and is caused by Vibrio cholerae bacteria.",
+      "explanation": "Cholera is an infectious disease that causes severe watery diarrhea, which can lead to dehydration and even death if untreated. It is caused by eating food or drinking water contaminated with a bacterium called Vibrio cholerae. Anthrax, Chickenpox, and Tuberculosis can all be transmitted through the air.",
+      "questionText_ml": "വായുവിൽ കൂടി പകരാത്ത രോഗം ഏത്?",
+      "options_ml": {
+        "a": "ആന്ത്രാക്സ്",
+        "b": "ചിക്കൻപോക്സ്",
+        "c": "ക്ഷയം",
+        "d": "കോളറ"
+      },
+      "correctFeedback_ml": "ശരി! കോളറ ജലത്തിലൂടെ പകരുന്ന രോഗമാണ്, വായുവിലൂടെയല്ല.",
+      "wrongFeedback_ml": "മലിനമായ ജലത്തിലൂടെയും ഭക്ഷണത്തിലൂടെയും പ്രധാനമായും പകരുന്ന രോഗം കണ്ടെത്തുക.",
+      "hint_ml": "വിബ്രിയോ കോളറേ എന്ന ബാക്ടീരിയ മുഖേന മലിനജലത്തിൽ നിന്ന് പകരുന്ന രോഗമാണിത്.",
+      "explanation_ml": "മലിനമായ ജലത്തിലൂടെയും ഭക്ഷണത്തിലൂടെയും പകരുന്ന രോഗമാണ് കോളറ (Vibrio cholerae എന്ന ബാക്ടീരിയയാണ് കാരണം). എന്നാൽ ആന്ത്രാക്സ്, ചിക്കൻപോക്സ്, ക്ഷയം (Tuberculosis) എന്നിവ വായുവിലൂടെ പകരാൻ സാധ്യതയുള്ള രോഗങ്ങളാണ്."
+    },
+    {
+      "level": 1,
+      "order": 4,
+      "title": "Storage of Glucose",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "biology",
+        "human-body",
+        "psc-kerala"
+      ],
+      "questionText": "In the human body, excess glucose is stored as glycogen primarily in the:",
+      "options": {
+        "a": "Liver and muscles",
+        "b": "Kidneys",
+        "c": "Heart",
+        "d": "Muscles only"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Glycogen is stored in the liver and muscles.",
+      "wrongFeedback": "It is stored in two major places: the main metabolic organ and the tissues used for movement.",
+      "hint": "One is the largest internal organ, and the other helps us move.",
+      "explanation": "When the body has extra glucose, it converts it into a polysaccharide called glycogen. The majority of glycogen is stored in skeletal muscles (for local energy use) and the liver (to maintain blood sugar levels for the rest of the body).",
+      "questionText_ml": "മനുഷ്യ ശരീരത്തിൽ ഗ്ലൂക്കോസ് സംഭരണം (Glycogen ആയി) നടക്കുന്നത് എവിടെയാണ്?",
+      "options_ml": {
+        "a": "കരളും പേശികളും",
+        "b": "വൃക്ക",
+        "c": "ഹൃദയം",
+        "d": "പേശികൾ മാത്രം"
+      },
+      "correctFeedback_ml": "ശരി! കരളിലും പേശികളിലുമാണ് ഗ്ലൈക്കൊജൻ സംഭരിക്കപ്പെടുന്നത്.",
+      "wrongFeedback_ml": "പ്രധാന ഉപാപചയ അവയവത്തിലും ചലനത്തിന് സഹായിക്കുന്ന കലകളിലുമായാണ് ഇത് സംഭരിക്കുന്നത്.",
+      "hint_ml": "ശരീരത്തിലെ ഏറ്റവും വലിയ ആന്തരിക അവയവവും ചലനത്തിന് സഹായിക്കുന്ന അവയവങ്ങളും ചേർന്നതാണ് ഉത്തരം.",
+      "explanation_ml": "ശരീരത്തിൽ അധികമുള്ള ഗ്ലൂക്കോസിനെ ഗ്ലൈക്കൊജൻ (Glycogen) ആക്കി മാറ്റി പ്രധാനമായും സംഭരിക്കുന്നത് കരളിലും (Liver) പേശികളിലുമാണ് (Muscles). രക്തത്തിലെ പഞ്ചസാരയുടെ അളവ് നിലനിർത്താൻ കരൾ സഹായിക്കുമ്പോൾ, ചലനത്തിനായുള്ള ഊർജ്ജം പേശികളിലെ ഗ്ലൈക്കൊജൻ നൽകുന്നു."
+    },
+    {
+      "level": 1,
+      "order": 5,
+      "title": "World Mental Health Day",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "important-days",
+        "health",
+        "psc-kerala"
+      ],
+      "questionText": "When is World Mental Health Day observed?",
+      "options": {
+        "a": "November 10",
+        "b": "November 14",
+        "c": "October 16",
+        "d": "October 10"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! World Mental Health Day is October 10.",
+      "wrongFeedback": "It is observed in the same month as World Food Day (Oct 16) but on the 10th.",
+      "hint": "It falls on the 10th day of the 10th month.",
+      "explanation": "World Mental Health Day is observed globally on October 10 every year. The overall objective is to raise awareness of mental health issues around the world and to mobilize efforts in support of mental health.",
+      "questionText_ml": "ലോക മാനസികാരോഗ്യ ദിനം എന്നാണ് ആചരിക്കുന്നത്?",
+      "options_ml": {
+        "a": "നവംബർ 10",
+        "b": "നവംബർ 14",
+        "c": "ഒക്ടോബർ 16",
+        "d": "ഒക്ടോബർ 10"
+      },
+      "correctFeedback_ml": "ശരി! ഒക്ടോബർ 10-നാണ് ലോക മാനസികാരോഗ്യ ദിനം.",
+      "wrongFeedback_ml": "പത്താം മാസത്തിലെ പത്താം തീയതിയാണ് ഇത് ആചരിക്കുന്നത്.",
+      "hint_ml": "10/10 (പത്താം മാസം പത്താം തീയതി) ഓർക്കുക.",
+      "explanation_ml": "എല്ലാ വർഷവും ഒക്ടോബർ 10-നാണ് ലോക മാനസികാരോഗ്യ ദിനമായി ആചരിക്കുന്നത്. മാനസികാരോഗ്യ പ്രശ്നങ്ങളെക്കുറിച്ച് ലോകമെമ്പാടും അവബോധം സൃഷ്ടിക്കുന്നതിനും മാനസികാരോഗ്യ പ്രവർത്തനങ്ങളെ പിന്തുണയ്ക്കുന്നതിനുമായാണ് ഈ ദിനം ആചരിക്കുന്നത്."
+    },
+    {
+      "level": 2,
+      "order": 1,
+      "title": "Protein in Plants",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "biology",
+        "botany",
+        "nutrition",
+        "psc-kerala"
+      ],
+      "questionText": "Which category of plants is known as the 'protein entrepreneurs' of the plant world?",
+      "options": {
+        "a": "Tuber crops",
+        "b": "Fruits",
+        "c": "Legumes",
+        "d": "Cereals"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Legumes are the protein entrepreneurs of the plant world.",
+      "wrongFeedback": "This category includes beans, peas, and lentils which are highly rich in protein.",
+      "hint": "Think of plants that fix nitrogen in their roots and produce beans or lentils.",
+      "explanation": "Legumes (pulses, beans, peas) are called the 'protein entrepreneurs' of the plant world because they are a major source of plant-based protein. They have a symbiotic relationship with nitrogen-fixing bacteria in their root nodules, which helps them produce high amounts of protein.",
+      "questionText_ml": "സസ്യ ലോകത്തിലെ 'മാംസ്യ സംരംഭകർ' (Protein entrepreneurs) എന്നറിയപ്പെടുന്ന സസ്യ വർഗം ഏത്?",
+      "options_ml": {
+        "a": "കിഴങ്ങു വർഗം",
+        "b": "പഴ വർഗം",
+        "c": "പയറു വർഗം",
+        "d": "ധാന്യ വർഗം"
+      },
+      "correctFeedback_ml": "ശരി! പയറുവർഗങ്ങളെയാണ് സസ്യലോകത്തെ മാംസ്യ സംരംഭകർ എന്ന് വിളിക്കുന്നത്.",
+      "wrongFeedback_ml": "ഏറ്റവും കൂടുതൽ പ്രോട്ടീൻ (മാംസ്യം) അടങ്ങിയിട്ടുള്ള സസ്യവർഗമാണിത്.",
+      "hint_ml": "മണ്ണിലെ നൈട്രജൻ വലിച്ചെടുത്ത് വളരുന്ന കടല, മുതിര എന്നിവ ഉൾപ്പെടുന്ന വിഭാഗമാണിത്.",
+      "explanation_ml": "സസ്യങ്ങളിൽ ഏറ്റവും കൂടുതൽ മാംസ്യം (പ്രോട്ടീൻ) ഉത്പാദിപ്പിക്കുന്ന വിഭാഗമായതിനാലാണ് പയറുവർഗങ്ങളെ (Legumes) 'മാംസ്യ സംരംഭകർ' എന്ന് വിളിക്കുന്നത്. ഇവയുടെ വേരുകളിലെ മുഴകളിൽ കാണപ്പെടുന്ന റൈസോബിയം ബാക്ടീരിയകൾ അന്തരീക്ഷ നൈട്രജനെ വലിച്ചെടുത്ത് ചെടിക്ക് നൽകാൻ സഹായിക്കുന്നു."
+    },
+    {
+      "level": 2,
+      "order": 2,
+      "title": "Baking Soda Chemical Name",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "chemistry",
+        "compounds",
+        "psc-kerala"
+      ],
+      "questionText": "What is the chemical name of baking soda?",
+      "options": {
+        "a": "Calcium oxide",
+        "b": "Calcium hydroxide",
+        "c": "Sodium carbonate",
+        "d": "Sodium bicarbonate"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! The chemical name of baking soda is Sodium bicarbonate.",
+      "wrongFeedback": "Sodium carbonate is washing soda. Baking soda has an extra 'bi' or 'hydrogen' in its name.",
+      "hint": "It contains 'bi' in its chemical name.",
+      "explanation": "Baking soda, widely used in cooking and as an antacid, is chemically known as Sodium bicarbonate (NaHCO3). Sodium carbonate (Na2CO3) is washing soda, calcium oxide is quicklime, and calcium hydroxide is slaked lime.",
+      "questionText_ml": "അപ്പക്കാരത്തിൻ്റെ (Baking Soda) രാസനാമം എന്ത്?",
+      "options_ml": {
+        "a": "കാൽസ്യം ഓക്സൈഡ്",
+        "b": "കാൽസ്യം ഹൈഡ്രോക്സൈഡ്",
+        "c": "സോഡിയം കാർബണേറ്റ്",
+        "d": "സോഡിയം ബൈകാർബണേറ്റ്"
+      },
+      "correctFeedback_ml": "ശരി! അപ്പക്കാരത്തിന്റെ രാസനാമം സോഡിയം ബൈകാർബണേറ്റ് എന്നാണ്.",
+      "wrongFeedback_ml": "സോഡിയം കാർബണേറ്റ് എന്നത് അലക്കുകാരമാണ് (Washing Soda). അപ്പക്കാരത്തിന് മറ്റൊരു പേരാണ്.",
+      "hint_ml": "പേരിന്റെ നടുവിൽ 'ബൈ' (bi) എന്ന പദമുള്ള ഓപ്ഷനാണ് ഉത്തരം.",
+      "explanation_ml": "ബേക്കിംഗ് സോഡ (അപ്പക്കാരം) എന്നത് സോഡിയം ബൈകാർബണേറ്റ് (NaHCO3) ആണ്. എന്നാൽ അലക്കുകാരം (Washing Soda) അറിയപ്പെടുന്നത് സോഡിയം കാർബണേറ്റ് എന്നാണ്. കാൽസ്യം ഓക്സൈഡ് ചുണ്ണാമ്പുകല്ലും, കാൽസ്യം ഹൈഡ്രോക്സൈഡ് കുമ്മായവുമാണ്."
+    },
+    {
+      "level": 2,
+      "order": 3,
+      "title": "Acid in Car Batteries",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "chemistry",
+        "acids",
+        "psc-kerala"
+      ],
+      "questionText": "Which acid is commonly used in motor vehicle batteries?",
+      "options": {
+        "a": "Nitric acid",
+        "b": "Sulfuric acid",
+        "c": "Citric acid",
+        "d": "Tannic acid"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! Sulfuric acid is used in car batteries.",
+      "wrongFeedback": "This acid is a strong mineral acid widely used in lead-acid batteries.",
+      "hint": "It is often called the 'King of Chemicals'.",
+      "explanation": "Sulfuric acid (H2SO4) is a highly corrosive strong mineral acid. It is the primary electrolyte used in lead-acid batteries, which are standard in most motor vehicles to provide the high current required by automobile starter motors.",
+      "questionText_ml": "മോട്ടോർ വാഹനങ്ങളിലെ ബാറ്ററികളിൽ ഉപയോഗിക്കുന്ന ആസിഡ് ഏത്?",
+      "options_ml": {
+        "a": "നൈട്രിക് ആസിഡ്",
+        "b": "സൾഫ്യൂരിക് ആസിഡ്",
+        "c": "സിട്രിക് ആസിഡ്",
+        "d": "ടാനിക് ആസിഡ്"
+      },
+      "correctFeedback_ml": "ശരി! വാഹനങ്ങളിലെ ബാറ്ററികളിൽ സൾഫ്യൂരിക് ആസിഡ് ഉപയോഗിക്കുന്നു.",
+      "wrongFeedback_ml": "രാസവസ്തുക്കളുടെ രാജാവ് എന്നറിയപ്പെടുന്ന ശക്തമായ ആസിഡാണിത്.",
+      "hint_ml": "'രാസവസ്തുക്കളുടെ രാജാവ്' എന്ന് വിളിക്കപ്പെടുന്ന ആസിഡാണിത്.",
+      "explanation_ml": "മോട്ടോർ വാഹനങ്ങളിലെ ലെഡ്-ആസിഡ് ബാറ്ററികളിൽ ഇലക്ട്രോലൈറ്റ് ആയി ഉപയോഗിക്കുന്നത് സൾഫ്യൂരിക് ആസിഡ് (H2SO4) ആണ്. വ്യാവസായിക പ്രാധാന്യം കാരണം ഇതിനെ 'രാസവസ്തുക്കളുടെ രാജാവ്' എന്നും വിളിക്കുന്നു."
+    },
+    {
+      "level": 2,
+      "order": 4,
+      "title": "Dengue Fever Vector",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "biology",
+        "diseases",
+        "vectors",
+        "psc-kerala"
+      ],
+      "questionText": "Which species of mosquito is primarily responsible for transmitting Dengue fever?",
+      "options": {
+        "a": "Culex",
+        "b": "Anopheles",
+        "c": "Aedes aegypti",
+        "d": "Mansonia"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Aedes aegypti spreads Dengue fever.",
+      "wrongFeedback": "Anopheles spreads malaria, and Culex spreads filariasis/Japanese encephalitis.",
+      "hint": "This mosquito bites during the day and has white markings on its legs.",
+      "explanation": "Dengue fever is a mosquito-borne viral disease transmitted primarily by the Aedes aegypti mosquito. This mosquito bites mainly during the day. Anopheles mosquitoes transmit malaria, while Culex mosquitoes transmit Japanese encephalitis and lymphatic filariasis.",
+      "questionText_ml": "ഡെങ്കിപ്പനി പരത്തുന്നത് ഏത് ഇനത്തിൽപെട്ട കൊതുകുകളാണ്?",
+      "options_ml": {
+        "a": "ക്യൂലക്സ‌്",
+        "b": "അനോഫിലസ്",
+        "c": "ഈഡിസ് ഈജിപ്തി",
+        "d": "മാൻസോണിയ"
+      },
+      "correctFeedback_ml": "ശരി! ഈഡിസ് ഈജിപ്തിയാണ് ഡെങ്കിപ്പനി പരത്തുന്നത്.",
+      "wrongFeedback_ml": "അനോഫിലസ് മലമ്പനിയും ക്യൂലക്സ് മന്ത് രോഗവും പരത്തുന്നു.",
+      "hint_ml": "പകൽ സമയത്ത് കടിക്കുന്നതും കാലുകളിൽ വെളുത്ത പുള്ളികളുള്ളതുമായ കൊതുകാണിത്.",
+      "explanation_ml": "ഡെങ്കിപ്പനി പരത്തുന്നത് ഈഡിസ് ഈജിപ്തി (Aedes aegypti) കൊതുകുകളാണ്. ഇവ സാധാരണയായി പകൽ സമയത്താണ് കടിക്കുന്നത്. അനോഫിലസ് കൊതുകുകൾ മലമ്പനിയും (Malaria), ക്യൂലക്സ് കൊതുകുകൾ മന്ത് രോഗവും (Filariasis) പരത്തുന്നു."
+    },
+    {
+      "level": 2,
+      "order": 5,
+      "title": "Uranium Ore",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "chemistry",
+        "ores",
+        "metals",
+        "psc-kerala"
+      ],
+      "questionText": "Which of the following is an ore of Uranium?",
+      "options": {
+        "a": "Pitchblende",
+        "b": "Pyrolusite",
+        "c": "Cassiterite",
+        "d": "Calamine"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Pitchblende is an ore of Uranium.",
+      "wrongFeedback": "Pyrolusite is an ore of Manganese, and Calamine is an ore of Zinc.",
+      "hint": "Marie Curie discovered radium and polonium from this highly radioactive black ore.",
+      "explanation": "Pitchblende (Uraninite) is a radioactive, uranium-rich mineral and ore. Pyrolusite is an ore of Manganese, Cassiterite is an ore of Tin, and Calamine is an ore of Zinc.",
+      "questionText_ml": "താഴെ പറയുന്നവയിൽ യുറേനിയത്തിന്റെ അയിര് ഏത്?",
+      "options_ml": {
+        "a": "പിച്ച്ബ്ലെൻഡ്",
+        "b": "പൈറോലുസൈറ്റ്",
+        "c": "കാസിറ്ററൈറ്റ്",
+        "d": "കലാമിൻ"
+      },
+      "correctFeedback_ml": "ശരി! പിച്ച്ബ്ലെൻഡ് ആണ് യുറേനിയത്തിന്റെ പ്രധാന അയിര്.",
+      "wrongFeedback_ml": "പൈറോലുസൈറ്റ് മാംഗനീസിന്റെയും കലാമിൻ സിങ്കിന്റെയും അയിരാണ്.",
+      "hint_ml": "മേരി ക്യൂറി റേഡിയവും പൊളോണിയവും വേർതിരിച്ചെടുത്ത കറുത്ത നിറമുള്ള അയിരാണിത്.",
+      "explanation_ml": "യുറേനിയത്തിന്റെ പ്രധാന അയിരാണ് പിച്ച്ബ്ലെൻഡ് (Pitchblende). റേഡിയോ ആക്ടിവിറ്റി ഉള്ള ഈ അയിരിൽ നിന്നാണ് മേരി ക്യൂറിയും പിയറി ക്യൂറിയും ചേർന്ന് റേഡിയം, പൊളോണിയം എന്നീ മൂലകങ്ങൾ വേർതിരിച്ചെടുത്തത്. പൈറോലുസൈറ്റ് (മാംഗനീസ്), കാസിറ്ററൈറ്റ് (ടിൻ), കലാമിൻ (സിങ്ക്) എന്നിവയാണ് മറ്റ് മൂലകങ്ങളുടെ അയിരുകൾ."
+    },
+    {
+      "level": 3,
+      "order": 1,
+      "title": "Somatotropin Deficiency",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "biology",
+        "hormones",
+        "diseases",
+        "psc-kerala"
+      ],
+      "questionText": "The deficiency of the hormone Somatotropin during childhood leads to:",
+      "options": {
+        "a": "Acromegaly",
+        "b": "Xerophthalmia",
+        "c": "Dwarfism",
+        "d": "Diabetes insipidus"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Deficiency of Somatotropin causes dwarfism.",
+      "wrongFeedback": "Somatotropin is the growth hormone. Lack of it stunts physical growth.",
+      "hint": "This condition results in an abnormally short stature.",
+      "explanation": "Somatotropin is the growth hormone (GH) produced by the pituitary gland. Its deficiency during childhood results in stunted growth, a condition known as Dwarfism. Overproduction in childhood leads to gigantism, and overproduction in adulthood leads to acromegaly.",
+      "questionText_ml": "സൊമാറ്റോട്രോപിൻ്റെ (വളർച്ചാ ഹോർമോൺ) അപര്യാപ്‌തത മൂലമുണ്ടാകുന്ന രോഗം ഏത്?",
+      "options_ml": {
+        "a": "അക്രോമെഗാലി",
+        "b": "സിറോഫ്താൽമിയ",
+        "c": "വാമനത്വം (Dwarfism)",
+        "d": "ഡയബെറ്റിസ് ഇൻസിപിഡസ്"
+      },
+      "correctFeedback_ml": "ശരി! വളർച്ചാ ഹോർമോണിന്റെ കുറവ് വാമനത്വത്തിന് കാരണമാകുന്നു.",
+      "wrongFeedback_ml": "സൊമാറ്റോട്രോപിൻ ഒരു വളർച്ചാ ഹോർമോണാണ്. ഇതിന്റെ കുറവ് ശരീരവളർച്ചയെ മുരടിപ്പിക്കുന്നു.",
+      "hint_ml": "ശരീരവളർച്ച മുരടിച്ച് ഉയരക്കുറവുണ്ടാകുന്ന അവസ്ഥയാണിത്.",
+      "explanation_ml": "പിറ്റ്യൂറ്ററി ഗ്രന്ഥി ഉത്പാദിപ്പിക്കുന്ന വളർച്ചാ ഹോർമോണാണ് സൊമാറ്റോട്രോപിൻ. കുട്ടിക്കാലത്ത് ഇതിന്റെ ഉത്പാദനം കുറഞ്ഞാൽ ശരീരവളർച്ച മുരടിക്കുന്ന അവസ്ഥയായ വാമനത്വത്തിന് (Dwarfism) കാരണമാകുന്നു. കൂടിയാൽ ഭീമാകാരത്വവും (Gigantism), മുതിർന്നവരിൽ കൂടിയാൽ അക്രോമെഗാലിയും ഉണ്ടാകുന്നു."
+    },
+    {
+      "level": 3,
+      "order": 2,
+      "title": "Hinge Joint Example",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "biology",
+        "anatomy",
+        "psc-kerala"
+      ],
+      "questionText": "Which of the following is an example of a hinge joint in the human body?",
+      "options": {
+        "a": "Wrist",
+        "b": "Knee",
+        "c": "Hip bone",
+        "d": "Shoulder bone"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The knee is an example of a hinge joint.",
+      "wrongFeedback": "A hinge joint only allows movement back and forth in one direction, like a door hinge.",
+      "hint": "Think of the joint in your leg that bends in only one direction.",
+      "explanation": "A hinge joint allows movement in primarily one plane (flexion and extension), similar to the hinge of a door. The knee and elbow joints are classic examples of hinge joints. The shoulder and hip are ball-and-socket joints, which allow multi-directional movement.",
+      "questionText_ml": "തന്നിരിക്കുന്നവയിൽ കോണിയ സന്ധിക്ക് (Hinge Joint) ഉദാഹരണം ഏതാണ്?",
+      "options_ml": {
+        "a": "മണിബന്ധം (Wrist)",
+        "b": "കാൽമുട്ട് (Knee)",
+        "c": "ഇടുപ്പെല്ല് (Hip)",
+        "d": "തോളെല്ല് (Shoulder)"
+      },
+      "correctFeedback_ml": "ശരി! കാൽമുട്ട് കോണിയ സന്ധിക്ക് ഉദാഹരണമാണ്.",
+      "wrongFeedback_ml": "വാതിലിന്റെ വിജാഗിരി പോലെ ഒരു വശത്തേക്ക് മാത്രം ചലിപ്പിക്കാൻ കഴിയുന്ന സന്ധിയാണിത്.",
+      "hint_ml": "കാലിൽ ഒരു വശത്തേക്ക് മാത്രം മടക്കാൻ കഴിയുന്ന സന്ധി ഓർക്കുക.",
+      "explanation_ml": "വാതിലിന്റെ വിജാഗിരി പോലെ ഒരു ദിശയിലേക്ക് മാത്രം ചലിപ്പിക്കാൻ സാധിക്കുന്ന അസ്ഥിസന്ധികളാണ് കോണിയ സന്ധികൾ (Hinge Joints). കാൽമുട്ട്, കൈമുട്ട് എന്നിവ ഇതിന് ഉദാഹരണങ്ങളാണ്. എന്നാൽ തോൾ, ഇടുപ്പ് എന്നിവ ഗോള-കുഴിക സന്ധിക്ക് (Ball and Socket Joint) ഉദാഹരണമാണ്."
+    },
+    {
+      "level": 3,
+      "order": 3,
+      "title": "Ignition Temperature",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "physics",
+        "chemistry",
+        "heat",
+        "psc-kerala"
+      ],
+      "questionText": "What is the definition of ignition temperature?",
+      "options": {
+        "a": "The temperature generated after partial combustion.",
+        "b": "The lowest temperature at which a substance catches fire.",
+        "c": "The highest temperature at which a substance catches fire.",
+        "d": "The temperature available when 1 kg of fuel undergoes complete combustion."
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! Ignition temperature is the lowest temperature at which a substance ignites.",
+      "wrongFeedback": "It is the minimum threshold of heat required to start a fire.",
+      "hint": "Think of the minimum heat needed for combustion to begin.",
+      "explanation": "The ignition temperature (or kindling point) of a substance is the lowest temperature at which it spontaneously ignites in normal atmosphere without an external source of ignition, such as a flame or spark.",
+      "questionText_ml": "ജ്വലന താപനില (Ignition Temperature) എന്നാൽ എന്ത്?",
+      "options_ml": {
+        "a": "ഭാഗിക ജ്വലനത്തിനു ശേഷം ഉണ്ടാകുന്ന താപനില.",
+        "b": "ഒരു പദാർത്ഥത്തെ തീ പിടിപ്പിക്കുന്ന ഏറ്റവും കുറഞ്ഞ താപനില.",
+        "c": "ഒരു പദാർത്ഥത്തെ തീ പിടിപ്പിക്കുന്ന ഏറ്റവും കൂടിയ താപനില.",
+        "d": "1 kg ഇന്ധനം പൂർണ്ണജ്വലനത്തിന് വിധേയമാകുമ്പോൾ ലഭ്യമാകുന്ന താപനില."
+      },
+      "correctFeedback_ml": "ശരി! ഒരു വസ്തു തീപിടിക്കാൻ ആവശ്യമായ ഏറ്റവും കുറഞ്ഞ താപനിലയാണിത്.",
+      "wrongFeedback_ml": "ഒരു ഇന്ധനത്തിൽ ജ്വലനം തുടങ്ങാൻ ആവശ്യമായ ഏറ്റവും കുറഞ്ഞ ചൂടിന്റെ അളവാണിത്.",
+      "hint_ml": "തീപിടിക്കാൻ ആവശ്യമുള്ള ഏറ്റവും കുറഞ്ഞ താപനില ഓർക്കുക.",
+      "explanation_ml": "ഒരു പദാർത്ഥത്തിന് തീ പിടിക്കാൻ ആവശ്യമായ ഏറ്റവും കുറഞ്ഞ താപനിലയെയാണ് അതിന്റെ ജ്വലന താപനില (Ignition Temperature) എന്ന് വിളിക്കുന്നത്. ഓരോ ഇന്ധനത്തിനും ജ്വലന താപനില വ്യത്യസ്തമായിരിക്കും."
+    },
+    {
+      "level": 3,
+      "order": 4,
+      "title": "Conservation of Momentum",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "physics",
+        "mechanics",
+        "psc-kerala"
+      ],
+      "questionText": "Which law of motion establishes the law of conservation of momentum?",
+      "options": {
+        "a": "Newton's First Law of Motion",
+        "b": "Newton's Second Law of Motion",
+        "c": "Newton's Third Law of Motion",
+        "d": "All of the above"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! The law of conservation of momentum is derived from Newton's Third Law.",
+      "wrongFeedback": "It is based on the law that states every action has an equal and opposite reaction.",
+      "hint": "Action and reaction forces explain how momentum is conserved.",
+      "explanation": "The law of conservation of momentum states that the total momentum of a closed system remains constant. This principle is a direct consequence of Newton's Third Law of Motion, which states that for every action, there is an equal and opposite reaction.",
+      "questionText_ml": "ആക്കം സംരക്ഷിക്കുന്നതിനുള്ള നിയമം (Law of Conservation of Momentum) നിർവചിക്കുന്ന ചലന നിയമം ഏത്?",
+      "options_ml": {
+        "a": "ഒന്നാം ചലന നിയമം",
+        "b": "രണ്ടാം ചലന നിയമം",
+        "c": "മൂന്നാം ചലന നിയമം",
+        "d": "മുകളിൽ പറഞ്ഞ എല്ലാം"
+      },
+      "correctFeedback_ml": "ശരി! ന്യൂട്ടന്റെ മൂന്നാം ചലന നിയമമാണ് ഇതിന് അടിസ്ഥാനം.",
+      "wrongFeedback_ml": "ഓരോ പ്രവർത്തനത്തിനും തുല്യവും വിപരീതവുമായ പ്രതിപ്രവർത്തനം ഉണ്ടായിരിക്കും എന്ന് പറയുന്ന നിയമമാണ് ഉത്തരം.",
+      "hint_ml": "പ്രവർത്തനവും പ്രതിപ്രവർത്തനവും തുല്യമാണെന്ന് പറയുന്ന ന്യൂട്ടന്റെ നിയമമാണിത്.",
+      "explanation_ml": "ബാഹ്യബലങ്ങളൊന്നും പ്രവർത്തിക്കാത്തപ്പോൾ, പരസ്പരം പ്രതിപ്രവർത്തിക്കുന്ന വസ്തുക്കളുടെ ആകെ ആക്കം (Momentum) എപ്പോഴും സ്ഥിരമായിരിക്കും എന്നതാണ് ആക്ക സംരക്ഷണ നിയമം. ഇത് ന്യൂട്ടന്റെ മൂന്നാം ചലന നിയമത്തെ (ഓരോ പ്രവർത്തനത്തിനും തുല്യവും വിപരീതവുമായ പ്രതിപ്രവർത്തനം) അടിസ്ഥാനമാക്കിയുള്ളതാണ്."
+    },
+    {
+      "level": 3,
+      "order": 5,
+      "title": "Primary Colours Theory",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "physics",
+        "light",
+        "discoveries",
+        "psc-kerala"
+      ],
+      "questionText": "Who proposed the theory of the three primary colours (red, green, blue) of light?",
+      "options": {
+        "a": "Thomas Young",
+        "b": "Galileo Galilei",
+        "c": "C.V. Raman",
+        "d": "Marie Curie"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Thomas Young proposed the trichromatic theory of color vision.",
+      "wrongFeedback": "He was an English polymath who also performed the famous double-slit experiment.",
+      "hint": "He is also famous for the double-slit experiment proving light acts as a wave.",
+      "explanation": "The trichromatic theory, or Young-Helmholtz theory, was first proposed by Thomas Young in 1802. He suggested that the eye contains three types of color receptors, sensitive to red, green, and blue light, combinations of which produce all other colors.",
+      "questionText_ml": "പ്രകാശത്തിന് പ്രാഥമിക വർണ്ണങ്ങൾ മൂന്നെണ്ണം (ചുവപ്പ്, പച്ച, നീല) ആണെന്ന തത്വം ആവിഷ്ക്കരിച്ചത് ആര്?",
+      "options_ml": {
+        "a": "തോമസ് യങ്",
+        "b": "ഗലീലിയോ",
+        "c": "സി.വി. രാമൻ",
+        "d": "മേരി ക്യൂറി"
+      },
+      "correctFeedback_ml": "ശരി! തോമസ് യങ് ആണ് ഈ തത്വം ആദ്യമായി അവതരിപ്പിച്ചത്.",
+      "wrongFeedback_ml": "പ്രകാശം ഒരു തരംഗമാണെന്ന് തെളിയിച്ച വിഖ്യാതമായ 'ഡബിൾ-സ്ലിറ്റ് പരീക്ഷണം' നടത്തിയ ശാസ്ത്രജ്ഞനാണ് ഉത്തരം.",
+      "hint_ml": "പ്രകാശത്തിന്റെ സ്വഭാവം വിശദീകരിച്ച ഡബിൾ-സ്ലിറ്റ് പരീക്ഷണം നടത്തിയ വ്യക്തി.",
+      "explanation_ml": "പ്രകാശത്തിന്റെ മൂന്ന് പ്രാഥമിക വർണ്ണങ്ങൾ (ചുവപ്പ്, പച്ച, നീല) ചേർന്നാണ് മറ്റ് നിറങ്ങളുണ്ടാകുന്നത് എന്ന ട്രൈക്രോമാറ്റിക് സിദ്ധാന്തം (Trichromatic theory) 1802-ൽ ആദ്യമായി അവതരിപ്പിച്ചത് തോമസ് യങ് ആണ്. പിന്നീട് ഹെർമൻ വോൺ ഹെൽംഹോൾട്സ് ഇത് വികസിപ്പിച്ചു."
+    },
+        {
+      "level": 4,
+      "order": 1,
+      "title": "Floatation of Ice — Assertion & Reason",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "physics",
+        "density",
+        "water",
+        "psc-kerala"
+      ],
+      "questionText": "Statement (S): Ice floats on water.\nReason (R): When water turns to ice, it shrinks, its volume decreases, and density increases.\n\nEvaluate the statements:",
+      "options": {
+        "a": "Both S and R are true, and R is the correct explanation of S",
+        "b": "Both S and R are true, but R is not the correct explanation of S",
+        "c": "S is true, but R is false",
+        "d": "S is false, but R is true"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Statement S is true, but Reason R is entirely false.",
+      "wrongFeedback": "Think about the anomalous expansion of water. Does water shrink or expand when it freezes?",
+      "hint": "Ice floats because it is less dense than water, meaning water expands when it freezes.",
+      "explanation": "Statement S is true: ice floats on water. However, Reason R is false. Due to the anomalous expansion of water, when water freezes into ice, it expands, its volume increases, and its density decreases. Because its density is lower than that of liquid water, it floats.",
+      "questionText_ml": "പ്രസ്താവന (S): ഐസ് കട്ട ജലത്തിൽ പൊങ്ങിക്കിടക്കും.\nകാരണം (R): ജലം ഐസാകുമ്പോൾ ചുരുങ്ങുകയും വ്യാപ്‌തം കുറയുകയും സാന്ദ്രത കൂടുകയും ചെയ്യും.\n\nപ്രസ്താവനകൾ വിലയിരുത്തുക:",
+      "options_ml": {
+        "a": "S ഉം R ഉം ശരിയാണ്. S നുള്ള ശരിയായ വിശദീകരണം ആണ് R.",
+        "b": "S ഉം R ഉം ശരിയാണ്. S നുള്ള ശരിയായ വിശദീകരണം അല്ല R.",
+        "c": "S ശരിയാണ്, R തെറ്റാണ്.",
+        "d": "S തെറ്റാണ്, R ശരിയാണ്."
+      },
+      "correctFeedback_ml": "ശരി! പ്രസ്താവന ശരിയാണ്, എന്നാൽ കാരണം തെറ്റാണ്.",
+      "wrongFeedback_ml": "ജലത്തിന്റെ അസാധാരണ വികാസം (Anomalous expansion) ഓർക്കുക. ജലം ഉറയുമ്പോൾ വ്യാപ്തം കൂടുകയാണോ കുറയുകയാണോ ചെയ്യുന്നത്?",
+      "hint_ml": "ജലം ഐസാകുമ്പോൾ അതിന്റെ വ്യാപ്തം വർദ്ധിക്കുകയും സാന്ദ്രത കുറയുകയും ചെയ്യുന്നു.",
+      "explanation_ml": "പ്രസ്താവന (S) ശരിയാണ്. എന്നാൽ കാരണം (R) പൂർണ്ണമായും തെറ്റാണ്. ജലം ഉറഞ്ഞ് ഐസാകുമ്പോൾ അത് വികസിക്കുകയും വ്യാപ്തം കൂടുകയും ചെയ്യുന്നു. തൽഫലമായി അതിന്റെ സാന്ദ്രത ജലത്തേക്കാൾ കുറയുന്നു. സാന്ദ്രത കുറവായതിനാലാണ് ഐസ് ജലത്തിൽ പൊങ്ങിക്കിടക്കുന്നത്."
+    },
+    {
+      "level": 4,
+      "order": 2,
+      "title": "Non-metal Oxides & Acids",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "chemistry",
+        "acids-bases",
+        "psc-kerala"
+      ],
+      "questionText": "Consider the following statements:\n1. Non-metal oxides dissolve in water to form acids.\n2. Acids dissolve in water to provide hydroxide (OH-) ions.\n\nWhich of the above is/are correct?",
+      "options": {
+        "a": "Statement 1 is true, Statement 2 is false",
+        "b": "Statement 1 is false, Statement 2 is true",
+        "c": "Both statements 1 and 2 are true",
+        "d": "Both statements 1 and 2 are false"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Statement 1 is true, but statement 2 is false.",
+      "wrongFeedback": "Remember the Arrhenius definition of acids and bases. What ion do acids release?",
+      "hint": "Acids release Hydrogen (H+) ions, not Hydroxide (OH-) ions.",
+      "explanation": "Statement 1 is true: non-metal oxides (like CO2, SO2) are generally acidic in nature and dissolve in water to form acids (like carbonic acid, sulfurous acid). Statement 2 is false: Acids dissolve in water to provide hydrogen (H+) ions. Bases provide hydroxide (OH-) ions.",
+      "questionText_ml": "താഴെ തന്നിരിക്കുന്ന പ്രസ്‌താവനകൾ പരിഗണിക്കുക:\n1. അലോഹ ഓക്സൈഡുകൾ ജലത്തിൽ ലയിച്ചാൽ ആസിഡുകൾ ഉണ്ടാകുന്നു.\n2. ആസിഡുകൾ ജലത്തിൽ ലയിക്കുമ്പോൾ ഹൈഡ്രോക്സൈഡ് അയോണുകൾ പ്രദാനം ചെയ്യുന്നു.\n\nശരിയായത് കണ്ടെത്തുക:",
+      "options_ml": {
+        "a": "പ്രസ്താവന 1 ശരിയാണ്, പ്രസ്‌താവന 2 തെറ്റാണ്",
+        "b": "പ്രസ്താവന 1 തെറ്റാണ്, പ്രസ്‌താവന 2 ശരിയാണ്",
+        "c": "പ്രസ്താവന 1, 2 എന്നിവ രണ്ടും ശരിയാണ്",
+        "d": "പ്രസ്താവന 1, 2 എന്നിവ രണ്ടും തെറ്റാണ്"
+      },
+      "correctFeedback_ml": "ശരി! അലോഹ ഓക്സൈഡുകൾ ആസിഡുകളുണ്ടാക്കുന്നു, എന്നാൽ ആസിഡുകൾ ഹൈഡ്രജൻ അയോണുകളാണ് നൽകുന്നത്.",
+      "wrongFeedback_ml": "ആസിഡുകൾ ജലത്തിൽ ലയിക്കുമ്പോൾ ഏത് അയോൺ ആണ് നൽകുന്നത് എന്ന് ചിന്തിക്കുക.",
+      "hint_ml": "ആസിഡുകൾ ഹൈഡ്രജൻ (H+) അയോണുകളാണ് നൽകുന്നത്; ഹൈഡ്രോക്സൈഡ് (OH-) അയോണുകൾ നൽകുന്നത് ആൽക്കലികളാണ്.",
+      "explanation_ml": "പ്രസ്താവന 1 ശരിയാണ്: കാർബൺ ഡൈ ഓക്സൈഡ് പോലെയുള്ള അലോഹ ഓക്സൈഡുകൾ ജലത്തിൽ ലയിക്കുമ്പോൾ ആസിഡുകളാകുന്നു. പ്രസ്താവന 2 തെറ്റാണ്: ആസിഡുകൾ ജലത്തിൽ ലയിക്കുമ്പോൾ ഹൈഡ്രജൻ (H+) അയോണുകളാണ് നൽകുന്നത്. ഹൈഡ്രോക്സൈഡ് (OH-) അയോണുകൾ നൽകുന്നത് ബേസുകളാണ് (ആൽക്കലികൾ)."
+    },
+    {
+      "level": 4,
+      "order": 3,
+      "title": "Scattering of Light",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "physics",
+        "optics",
+        "light",
+        "psc-kerala"
+      ],
+      "questionText": "Statement (S): In visible light, Violet colour undergoes maximum scattering.\nReason (R): Colours with shorter wavelengths undergo more scattering.\n\nEvaluate the statements:",
+      "options": {
+        "a": "S is true, R is false",
+        "b": "S is false, R is true",
+        "c": "S and R are true, and R is the correct explanation of S",
+        "d": "S and R are true, but R is not the correct explanation of S"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Violet has the shortest wavelength and thus scatters the most.",
+      "wrongFeedback": "Think about Rayleigh's law of scattering, which relates scattering intensity inversely to wavelength.",
+      "hint": "According to Rayleigh scattering, shorter wavelengths scatter much more than longer ones.",
+      "explanation": "Both statements are true. According to Rayleigh's law of scattering, the intensity of scattered light is inversely proportional to the fourth power of its wavelength. Since violet light has the shortest wavelength in the visible spectrum, it is scattered the most by atmospheric particles.",
+      "questionText_ml": "പ്രസ്താവന (S): ദൃശ്യ പ്രകാശത്തിൽ വിസരണം (Scattering) കൂടുതൽ സംഭവിക്കുന്ന നിറം വയലറ്റ് ആണ്.\nകാരണം (R): തരംഗദൈർഘ്യം കുറഞ്ഞ വർണ്ണം കൂടുതൽ വിസരണത്തിനു വിധേയമാകുന്നു.\n\nപ്രസ്താവനകൾ വിലയിരുത്തുക:",
+      "options_ml": {
+        "a": "S ശരിയാണ്, R തെറ്റാണ്",
+        "b": "S തെറ്റാണ്, R ശരിയാണ്",
+        "c": "S ഉം R ഉം ശരിയാണ്, S നുള്ള ശരിയായ വിശദീകരണമാണ് R.",
+        "d": "S ഉം R ഉം ശരിയാണ്, S നുള്ള ശരിയായ വിശദീകരണമല്ല R."
+      },
+      "correctFeedback_ml": "ശരി! തരംഗദൈർഘ്യം കുറഞ്ഞ വയലറ്റ് നിറമാണ് ഏറ്റവും കൂടുതൽ വിസരണത്തിന് വിധേയമാകുന്നത്.",
+      "wrongFeedback_ml": "പ്രകാശ വിസരണവും തരംഗദൈർഘ്യവും തമ്മിലുള്ള ബന്ധം (റാലെ നിയമം) ഓർക്കുക.",
+      "hint_ml": "തരംഗദൈർഘ്യം കുറയുന്തോറും പ്രകാശ വിസരണം കൂടും എന്നതാണ് റാലെ നിയമം.",
+      "explanation_ml": "രണ്ട് പ്രസ്താവനകളും ശരിയാണ്. റാലെ നിയമപ്രകാരം (Rayleigh scattering), പ്രകാശത്തിന്റെ വിസരണം തരംഗദൈർഘ്യത്തിന് വിപരീതാനുപാതത്തിലാണ്. ദൃശ്യപ്രകാശത്തിൽ ഏറ്റവും തരംഗദൈർഘ്യം കുറഞ്ഞത് വയലറ്റ് നിറത്തിനായതിനാൽ, അത് ഏറ്റവും കൂടുതൽ വിസരണത്തിന് (Scattering) വിധേയമാകുന്നു."
+    },
+    {
+      "level": 4,
+      "order": 4,
+      "title": "Dalton's Atomic Theory Errors",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "chemistry",
+        "atomic-theory",
+        "psc-kerala"
+      ],
+      "questionText": "Which of the following ideas from Dalton's atomic theory are INCORRECT according to modern science?\n1. The smallest particle that can take part in a chemical reaction is a molecule.\n2. All atoms of a given element are different in size and properties.",
+      "options": {
+        "a": "1 only",
+        "b": "2 only",
+        "c": "Both 1 and 2",
+        "d": "Neither 1 nor 2"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Both statements are incorrect representations of atomic theory.",
+      "wrongFeedback": "Read carefully. Dalton actually said atoms are identical, and atoms (not molecules) are the smallest participating particles.",
+      "hint": "The atom is the smallest particle in a reaction, and Dalton stated atoms of the same element are identical.",
+      "explanation": "Statement 1 is incorrect because the smallest particle that takes part in a chemical reaction is an atom, not a molecule. Statement 2 is incorrect because Dalton's theory originally stated that all atoms of a given element are perfectly identical in mass and properties.",
+      "questionText_ml": "ഡാൾട്ടൻറെ അറ്റോമിക സിദ്ധാന്തത്തിലെ ചില ആശയങ്ങളിൽ തെറ്റായവ തിരഞ്ഞെടുക്കുക:\n1. രാസപ്രവർത്തനത്തിൽ ഏർപ്പെടാൻ കഴിയുന്ന ഏറ്റവും ചെറിയ കണികയാണ് തന്മാത്ര.\n2. ഒരു മൂലകത്തിന്റെ ആറ്റങ്ങളെല്ലാം ഗുണത്തിലും വലിപ്പത്തിലും വ്യത്യസ്തമാണ്.",
+      "options_ml": {
+        "a": "1 മാത്രം",
+        "b": "2 മാത്രം",
+        "c": "1 ഉം 2 ഉം",
+        "d": "ഇവയൊന്നുമല്ല"
+      },
+      "correctFeedback_ml": "ശരി! രണ്ട് പ്രസ്താവനകളും തെറ്റാണ്.",
+      "wrongFeedback_ml": "രാസപ്രവർത്തനത്തിൽ പങ്കെടുക്കുന്ന ഏറ്റവും ചെറിയ കണിക ഏതാണെന്ന് ഓർക്കുക. ഒരേ മൂലകത്തിന്റെ ആറ്റങ്ങൾ സമാനമായിരിക്കുമോ?",
+      "hint_ml": "ആറ്റമാണ് ഏറ്റവും ചെറിയ കണിക; ഒരേ മൂലകത്തിന്റെ എല്ലാ ആറ്റങ്ങളും സമാനമാണ് എന്നാണ് ഡാൾട്ടൻ പറഞ്ഞത്.",
+      "explanation_ml": "രണ്ട് പ്രസ്താവനകളും തെറ്റാണ്. 1) രാസപ്രവർത്തനത്തിൽ ഏർപ്പെടാൻ കഴിയുന്ന ഏറ്റവും ചെറിയ കണിക ആറ്റം ആണ്, തന്മാത്രയല്ല. 2) ഒരു മൂലകത്തിന്റെ ആറ്റങ്ങളെല്ലാം ഗുണത്തിലും വലിപ്പത്തിലും സമാനമായിരിക്കും എന്നാണ് ഡാൾട്ടൻ സിദ്ധാന്തിച്ചത് (പിന്നീട് ഐസോടോപ്പുകൾ കണ്ടെത്തിയതോടെ ഇതിൽ മാറ്റം വന്നു)."
+    },
+    {
+      "level": 4,
+      "order": 5,
+      "title": "Latent Heat Concept",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "physics",
+        "thermodynamics",
+        "psc-kerala"
+      ],
+      "questionText": "Find the correct statements regarding Latent Heat:\n1. It is the heat absorbed or released during a change of state without increasing the temperature.\n2. Steam has a higher latent heat than boiling water.\n3. The latent heat of fusion of ice is 80 kcal/kg (or 80 cal/g).",
+      "options": {
+        "a": "1 and 2 only",
+        "b": "2 and 3 only",
+        "c": "1 and 3 only",
+        "d": "1, 2, and 3"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! All three statements are factually correct.",
+      "wrongFeedback": "Review the definition of latent heat and the values for water/ice.",
+      "hint": "Steam causes more severe burns than boiling water because of its high latent heat.",
+      "explanation": "1. Latent heat is indeed the hidden heat absorbed/released without temperature change during a phase transition. 2. Steam at 100°C contains an extra 540 cal/g of latent heat of vaporization compared to boiling water at 100°C, causing more severe burns. 3. The latent heat of fusion of ice is exactly 80 cal/g (or 80 kcal/kg).",
+      "questionText_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ ലീനതാപം (Latent Heat) സംബന്ധിച്ച ശരിയായ പ്രസ്‌താവനകൾ കണ്ടെത്തുക:\n1. ഒരവസ്ഥയിൽ നിന്നും മറ്റൊരവസ്ഥയിലേക്ക് മാറ്റം നടക്കുമ്പോൾ ഊഷ്‌മാവിൽ വർദ്ധനവുണ്ടാക്കാതെ സ്വീകരിക്കുന്ന താപമാണ് ലീനതാപം.\n2. നീരാവിക്ക് തിളച്ച ജലത്തേക്കാൾ ലീനതാപം കൂടുതലാണ്.\n3. 0°C ൽ ഉള്ള ഐസിൻ്റെ ദ്രവീകരണ ലീനതാപം 80 kcal/kg ആണ്.",
+      "options_ml": {
+        "a": "1 ഉം 2 ഉം മാത്രം",
+        "b": "2 ഉം 3 ഉം മാത്രം",
+        "c": "1 ഉം 3 ഉം മാത്രം",
+        "d": "1, 2, 3 എന്നിവ"
+      },
+      "correctFeedback_ml": "ശരി! നൽകിയിട്ടുള്ള മൂന്ന് പ്രസ്താവനകളും ശരിയാണ്.",
+      "wrongFeedback_ml": "അവസ്ഥാമാറ്റ സമയത്തെ താപനിലയെക്കുറിച്ചും, നീരാവിയുടെ കാഠിന്യത്തെക്കുറിച്ചും ചിന്തിക്കുക.",
+      "hint_ml": "തിളച്ച വെള്ളത്തേക്കാൾ നീരാവി പൊള്ളലേൽപ്പിക്കാൻ കാരണമാകുന്നത് ഉയർന്ന ലീനതാപം ഉള്ളതുകൊണ്ടാണ്.",
+      "explanation_ml": "മൂന്ന് പ്രസ്താവനകളും ശരിയാണ്. അവസ്ഥാമാറ്റം സംഭവിക്കുമ്പോൾ താപനിലയിൽ മാറ്റമില്ലാതെ പദാർത്ഥം ആഗിരണം ചെയ്യുന്നതോ പുറത്തുവിടുന്നതോ ആയ താപമാണ് ലീനതാപം. തിളച്ച ജലത്തേക്കാൾ 540 cal/g അധിക താപം (Latent heat of vaporization) നീരാവിയിലുണ്ട്. ഐസിന്റെ ദ്രവീകരണ ലീനതാപം 80 cal/g (അല്ലെങ്കിൽ 80 kcal/kg) ആണ്."
+    },
+    {
+      "level": 5,
+      "order": 1,
+      "title": "Match Periodic Laws",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "chemistry",
+        "periodic-table",
+        "matching",
+        "psc-kerala"
+      ],
+      "questionText": "Which of the following pairs linking periodic laws to their scientists are CORRECT?\n1. Law of Octaves — Dobereiner\n2. Modern Periodic Law — Moseley\n3. Law of Triads — John Newlands\n4. Periodic Law — Mendeleev",
+      "options": {
+        "a": "2 and 4 only",
+        "b": "2, 3, and 4 only",
+        "c": "1, 2, and 4 only",
+        "d": "1, 2, 3, and 4"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Only Moseley and Mendeleev are paired correctly here.",
+      "wrongFeedback": "Newlands proposed the Law of Octaves, and Dobereiner proposed the Law of Triads. Pairs 1 and 3 are swapped.",
+      "hint": "Pairs 1 and 3 have their scientists swapped.",
+      "explanation": "1. Law of Octaves was proposed by John Newlands. 2. Modern Periodic Law was formulated by Henry Moseley. 3. Law of Triads was proposed by Johann Dobereiner. 4. The original Periodic Law was developed by Dmitri Mendeleev. Therefore, only pairs 2 and 4 are correct.",
+      "questionText_ml": "പീരിയോഡിക് നിയമങ്ങളെയും ശാസ്ത്രജ്ഞരെയും കുറിച്ചുള്ള ശരിയായ ജോഡികൾ തെരഞ്ഞെടുക്കുക:\n1. അഷ്ടകനിയമം — ഡോബറെയനർ\n2. ആധുനിക ക്രമാവർത്തന നിയമം — മോസ്‌ലി\n3. ട്രയാഡ്സ് നിയമം (ത്രികങ്ങൾ) — ജോൺ ന്യൂലാൻഡ്‌സ്\n4. ക്രമാവർത്തന നിയമം (പീരിയോഡിക് നിയമം) — മെൻഡലീഫ്",
+      "options_ml": {
+        "a": "2, 4 എന്നിവ മാത്രം",
+        "b": "2, 3, 4 എന്നിവ മാത്രം",
+        "c": "1, 2, 4 എന്നിവ മാത്രം",
+        "d": "1, 2, 3, 4 എന്നിവ"
+      },
+      "correctFeedback_ml": "ശരി! മോസ്‌ലിയും മെൻഡലീഫും ഉൾപ്പെടുന്ന 2, 4 ജോഡികൾ മാത്രമാണ് ശരി.",
+      "wrongFeedback_ml": "അഷ്ടകനിയമവും ത്രികനിയമവും (Triads) കണ്ടെത്തിയ ശാസ്ത്രജ്ഞർ പരസ്പരം മാറിപ്പോയിട്ടുണ്ട്.",
+      "hint_ml": "അഷ്ടകനിയമം ന്യൂലാൻഡ്സും, ത്രികങ്ങൾ ഡോബറെയനറും ആണ് കണ്ടെത്തിയത്.",
+      "explanation_ml": "ജോഡി 1 ഉം 3 ഉം തെറ്റാണ്. അഷ്ടകനിയമം (Law of Octaves) കണ്ടെത്തിയത് ജോൺ ന്യൂലാൻഡ്‌സ് ആണ്. ത്രികനിയമം (Triads) കണ്ടെത്തിയത് ഡോബറെയനർ ആണ്. ആധുനിക ക്രമാവർത്തന നിയമം ഹെൻറി മോസ്‌ലിയും, ആദ്യത്തെ ക്രമാവർത്തന നിയമം മെൻഡലീഫും ആവിഷ്ക്കരിച്ചു. അതിനാൽ 2, 4 എന്നിവ ശരിയാണ്."
+    },
+    {
+      "level": 5,
+      "order": 2,
+      "title": "Identify Microorganisms",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "biology",
+        "microbiology",
+        "psc-kerala"
+      ],
+      "questionText": "Identify the microorganisms based on these characteristics:\nI. Unicellular without a distinct nucleus or cell organelles, reproduces by binary fission.\nII. A simple structure containing genetic material enclosed within a protein coat.",
+      "options": {
+        "a": "I. Virus, II. Bacteria",
+        "b": "I. Virus, II. Protozoa",
+        "c": "I. Bacteria, II. Virus",
+        "d": "I. Fungus, II. Virus"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! I describes Bacteria, and II describes a Virus.",
+      "wrongFeedback": "Think about which organism is a prokaryote (no nucleus) and which is essentially just DNA/RNA in a protein shell.",
+      "hint": "The one with a protein coat is not considered a true living cell.",
+      "explanation": "I describes Bacteria, which are prokaryotic (lacking a true nucleus and membrane-bound organelles) and multiply via binary fission. II describes a Virus, which is non-cellular and consists merely of genetic material (DNA or RNA) wrapped in a protein coat (capsid).",
+      "questionText_ml": "തന്നിരിക്കുന്ന സവിശേഷതകളെ ഏത് സൂക്ഷ്‌മജീവികളുടേതാണെന്ന് തിരിച്ചറിഞ്ഞ് കണ്ടെത്തുക:\n1. വ്യക്തമായ ന്യൂക്ലിയസ് ഇല്ലാത്ത ഏകകോശജീവികൾ, കോശാംഗങ്ങൾ ഇല്ല, ദ്വിവിഭജനത്തിലൂടെ പെരുകുന്നു.\n2. പ്രോട്ടീൻ ആവരണത്തിനുള്ളിൽ ജനിതകവസ്‌തു ഉൾക്കൊള്ളുന്ന ലഘുഘടന.",
+      "options_ml": {
+        "a": "1. വൈറസ്, 2. ബാക്ടീരിയ",
+        "b": "1. വൈറസ്, 2. പ്രോട്ടോസോവ",
+        "c": "1. ബാക്ടീരിയ, 2. വൈറസ്",
+        "d": "1. ഫംഗസ്, 2. വൈറസ്"
+      },
+      "correctFeedback_ml": "ശരി! ഒന്നാമത്തേത് ബാക്ടീരിയയും രണ്ടാമത്തേത് വൈറസുമാണ്.",
+      "wrongFeedback_ml": "യഥാർത്ഥ കോശഘടന ഇല്ലാത്തതും പ്രോട്ടീൻ കോട്ടിനുള്ളിൽ ജനിതകവസ്തു മാത്രം ഉള്ളതും ഏതിനാണെന്ന് ചിന്തിക്കുക.",
+      "hint_ml": "പ്രോട്ടീൻ ആവരണമുള്ളത് വൈറസുകൾക്കാണ്.",
+      "explanation_ml": "1. ബാക്ടീരിയകൾ പ്രോകാരിയോട്ടുകളാണ്, അവയ്ക്ക് വ്യക്തമായ ന്യൂക്ലിയസോ കോശാംഗങ്ങളോ ഇല്ല. അവ ദ്വിവിഭജനം (Binary fission) വഴിയാണ് പെരുകുന്നത്. 2. വൈറസുകൾക്ക് പൂർണ്ണമായ കോശഘടനയില്ല; അവ പ്രോട്ടീൻ ആവരണത്തിനുള്ളിൽ ഡിഎൻഎ അല്ലെങ്കിൽ ആർഎൻഎ ഉൾക്കൊള്ളുന്ന ലഘുഘടനകൾ മാത്രമാണ്."
+    },
+    {
+      "level": 5,
+      "order": 3,
+      "title": "Physical & Chemical Changes",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "chemistry",
+        "reactions",
+        "psc-kerala"
+      ],
+      "questionText": "Consider the following pairs regarding changes in matter:\n1. Melting of ice: Physical change\n2. Digestion of food: Chemical change\n3. Burning of wood: Chemical change\n\nWhich of these pairs are correctly matched?",
+      "options": {
+        "a": "1, 2, and 3",
+        "b": "1 and 3 only",
+        "c": "2 and 3 only",
+        "d": "1 and 2 only"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! All three examples are perfectly matched.",
+      "wrongFeedback": "Ask yourself: is a new substance formed? If yes, it is a chemical change.",
+      "hint": "Ice turning to water is reversible (physical). Burning and digesting create entirely new substances (chemical).",
+      "explanation": "1. Melting of ice is a physical change because no new substance is formed (it is still H2O). 2. Digestion of food breaks down complex molecules into simpler new chemical substances, making it a chemical change. 3. Burning of wood produces ash, CO2, and water vapor, which are new substances, making it a chemical change.",
+      "questionText_ml": "പദാർത്ഥങ്ങളുടെ അവസ്ഥാ മാറ്റം സംബന്ധിച്ച് താഴെ പറയുന്ന ജോഡികൾ പരിഗണിക്കുക:\n1. ഐസ് ഉരുകുന്നത്: ഭൗതിക മാറ്റം\n2. ഭക്ഷണത്തിൻ്റെ ദഹനം: രാസമാറ്റം\n3. വിറക് കത്തുന്നത്: രാസമാറ്റം\n\nമുകളിൽ നൽകിയിരിക്കുന്ന ജോഡികളിൽ ഏതാണ് ശരിയായി പൊരുത്തപ്പെടുന്നത്?",
+      "options_ml": {
+        "a": "1, 2, 3 എന്നിവ",
+        "b": "1 ഉം 3 ഉം മാത്രം",
+        "c": "2 ഉം 3 ഉം മാത്രം",
+        "d": "1 ഉം 2 ഉം മാത്രം"
+      },
+      "correctFeedback_ml": "ശരി! നൽകിയിട്ടുള്ള മൂന്ന് ജോഡികളും ശരിയാണ്.",
+      "wrongFeedback_ml": "പുതിയൊരു പദാർത്ഥം ഉണ്ടാകുന്നുണ്ടോ എന്ന് പരിശോധിക്കുക. പുതിയ പദാർത്ഥം ഉണ്ടാകുന്നത് രാസമാറ്റമാണ്.",
+      "hint_ml": "ഐസ് വെള്ളമാകുന്നത് പഴയ പദാർത്ഥം തന്നെയാണ്. ദഹനവും ജ്വലനവും പുതിയ പദാർത്ഥങ്ങൾ ഉണ്ടാക്കുന്നു.",
+      "explanation_ml": "1. ഐസ് ഉരുകുന്നത് ഭൗതിക മാറ്റമാണ് (Physical change), കാരണം പുതിയൊരു പദാർത്ഥം ഉണ്ടാകുന്നില്ല. 2. ഭക്ഷണത്തിന്റെ ദഹനം സങ്കീർണ്ണമായ പദാർത്ഥങ്ങളെ പുതിയ ലളിത പദാർത്ഥങ്ങളാക്കി മാറ്റുന്നു, അതിനാൽ ഇത് രാസമാറ്റമാണ്. 3. വിറക് കത്തുമ്പോൾ ചാരം, പുക എന്നീ പുതിയ പദാർത്ഥങ്ങൾ ഉണ്ടാകുന്നു, അതിനാൽ ഇതും രാസമാറ്റമാണ് (Chemical change)."
+    },
+    {
+      "level": 5,
+      "order": 4,
+      "title": "Graphite Properties",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "chemistry",
+        "carbon",
+        "psc-kerala"
+      ],
+      "questionText": "Evaluate the following statements about Graphite:\n1. It is used to make electrodes in dry cells.\n2. The presence of free electrons not involved in covalent bonding gives graphite its electrical conductivity.\n\nAre these statements correct?",
+      "options": {
+        "a": "Both 1 and 2 are correct",
+        "b": "Only 1 is correct",
+        "c": "Only 2 is correct",
+        "d": "Neither 1 nor 2 is correct"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Graphite has free electrons making it a conductor, hence its use in electrodes.",
+      "wrongFeedback": "Graphite is an exceptional non-metal because it conducts electricity.",
+      "hint": "In graphite's structure, each carbon is bonded to 3 others, leaving one delocalized electron.",
+      "explanation": "Both statements are correct. Graphite is an allotrope of carbon. Unlike diamond, each carbon atom in graphite is covalently bonded to three other carbon atoms, leaving one free, delocalized electron. These free electrons allow graphite to conduct electricity, which is why it is used as an electrode in batteries and dry cells.",
+      "questionText_ml": "ഗ്രാഫൈറ്റിനെ കുറിച്ച് താഴെ തന്നിരിക്കുന്ന പ്രസ്‌താവനകളെ വിലയിരുത്തുക:\n1. ഡ്രൈസെല്ലിലെ ഇലക്ട്രോഡുകൾ നിർമ്മിക്കാൻ ഉപയോഗിക്കുന്നു.\n2. സഹസംയോജക ബന്ധനത്തിൽ (Covalent bonding) ഏർപ്പെടാത്ത സ്വതന്ത്ര ഇലക്ട്രോണുകളുടെ സാന്നിധ്യമാണ് ഗ്രാഫൈറ്റിന് വൈദ്യുത ചാലകത നൽകുന്നത്.\n\nഈ പ്രസ്താവനകൾ ശരിയാണോ?",
+      "options_ml": {
+        "a": "1, 2 എന്നിവ ശരിയാണ്",
+        "b": "1 മാത്രം ശരിയാണ്",
+        "c": "2 മാത്രം ശരിയാണ്",
+        "d": "1, 2 എന്നിവ തെറ്റാണ്"
+      },
+      "correctFeedback_ml": "ശരി! രണ്ട് പ്രസ്താവനകളും ശരിയാണ്.",
+      "wrongFeedback_ml": "വൈദ്യുതി കടത്തിവിടുന്ന ഒരു അലോഹമാണ് ഗ്രാഫൈറ്റ് എന്ന് ഓർക്കുക.",
+      "hint_ml": "ഗ്രാഫൈറ്റിലെ സ്വതന്ത്ര ഇലക്ട്രോണുകളാണ് അതിനെ മികച്ച ചാലകമാക്കുന്നത്.",
+      "explanation_ml": "രണ്ട് പ്രസ്താവനകളും ശരിയാണ്. ഗ്രാഫൈറ്റ് കാർബണിന്റെ ഒരു രൂപാന്തരമാണ്. ഗ്രാഫൈറ്റിന്റെ ഘടനയിൽ ഒരു കാർബൺ ആറ്റം മറ്റ് മൂന്ന് ആറ്റങ്ങളുമായി മാത്രമേ ബന്ധനത്തിൽ ഏർപ്പെടുന്നുള്ളൂ. ബാക്കിയുള്ള ഒരു സ്വതന്ത്ര ഇലക്ട്രോൺ വൈദ്യുതി കടത്തിവിടാൻ സഹായിക്കുന്നു. ഈ ചാലകത കാരണമാണ് ഡ്രൈസെല്ലുകളിൽ (ബാറ്ററികളിൽ) ഇലക്ട്രോഡായി ഇത് ഉപയോഗിക്കുന്നത്."
+    },
+    {
+      "level": 5,
+      "order": 5,
+      "title": "Heavy Metal Toxicity",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "biology",
+        "chemistry",
+        "diseases",
+        "psc-kerala"
+      ],
+      "questionText": "Which of the following pairs correctly match elements to the diseases caused by their toxicity/accumulation?\n1. Cadmium - Itai-Itai\n2. Lead - Hyperkalemia\n3. Copper - Wilson's disease\n4. Potassium - Plumbism",
+      "options": {
+        "a": "1 and 2 only",
+        "b": "1 and 3 only",
+        "c": "2 and 4 only",
+        "d": "3 and 4 only"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! Cadmium causes Itai-Itai, and Copper accumulation causes Wilson's disease.",
+      "wrongFeedback": "Lead toxicity causes Plumbism, and Potassium imbalance relates to Hyperkalemia. Pairs 2 and 4 are mixed up.",
+      "hint": "Lead poisoning is called Plumbism (from its Latin name Plumbum).",
+      "explanation": "1. Cadmium poisoning causes Itai-Itai disease. 3. Wilson's disease is a genetic disorder causing copper accumulation. However, 2 and 4 are incorrect: Lead (Plumbum) poisoning is called Plumbism, and Hyperkalemia is the medical term for elevated potassium in the blood.",
+      "questionText_ml": "താഴെ തന്നിരിക്കുന്ന മൂലകങ്ങളും അവയുടെ വിഷാംശം/അമിത അളവ് മൂലമുണ്ടാകുന്ന രോഗങ്ങളും സംബന്ധിച്ച ജോഡികളിൽ ശരിയായവ തെരഞ്ഞെടുക്കുക:\n1. കാഡ്മിയം - ഇതായ്-ഇതായ്\n2. ലെഡ് - ഹൈപ്പർകലേമിയ\n3. കോപ്പർ (ചെമ്പ്) - വിൽസൺസ് രോഗം\n4. പൊട്ടാസ്യം - പ്ലംബിസം",
+      "options_ml": {
+        "a": "1, 2 എന്നിവ മാത്രം",
+        "b": "1, 3 എന്നിവ മാത്രം",
+        "c": "2, 4 എന്നിവ മാത്രം",
+        "d": "3, 4 എന്നിവ മാത്രം"
+      },
+      "correctFeedback_ml": "ശരി! കാഡ്മിയവും കോപ്പറും പറയുന്ന 1, 3 ജോഡികൾ മാത്രമാണ് ശരി.",
+      "wrongFeedback_ml": "ലെഡ് (ഈയം), പൊട്ടാസ്യം എന്നിവയുടെ രോഗങ്ങൾ പരസ്പരം മാറിപ്പോയിട്ടുണ്ട്.",
+      "hint_ml": "ലെഡിന്റെ ലാറ്റിൻ പേരായ പ്ലംബം (Plumbum) എന്നതിൽ നിന്നാണ് പ്ലംബിസം എന്ന രോഗത്തിന്റെ പേരുണ്ടായത്.",
+      "explanation_ml": "ജോഡി 1 ഉം 3 ഉം ശരിയാണ്. കാഡ്മിയം വിഷാംശം ഇതായ്-ഇതായ് രോഗത്തിന് കാരണമാകുന്നു. കോപ്പർ ശരീരത്തിൽ അമിതമായി അടിഞ്ഞുകൂടുന്ന ജനിതക രോഗമാണ് വിൽസൺസ് രോഗം. എന്നാൽ ലെഡ് (ഈയം) വിഷബാധയാണ് പ്ലംബിസം എന്നറിയപ്പെടുന്നത്. രക്തത്തിൽ പൊട്ടാസ്യത്തിന്റെ അളവ് അമിതമായി കൂടുന്ന അവസ്ഥയാണ് ഹൈപ്പർകലേമിയ (Hyperkalemia)."
+    }
+  ]
+}
+    

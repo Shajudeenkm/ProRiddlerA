@@ -1,0 +1,384 @@
+@use '@/styles/variables' as v;
+
+/* ─── Page wrapper ────────────────────────────────────────── */
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(135deg, v.$color-secondary 0%, v.$color-dark-alt 100%);
+  position: relative;
+  overflow: hidden;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  &::before {
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(228, 26, 43, 0.1) 0%, transparent 65%);
+    top: -100px;
+    left: -100px;
+  }
+
+  &::after {
+    width: 320px;
+    height: 320px;
+    background: radial-gradient(circle, rgba(242, 177, 21, 0.08) 0%, transparent 65%);
+    bottom: -80px;
+    right: -80px;
+  }
+
+  @media (max-width: v.$bp-sm) {
+    justify-content: flex-start;
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+}
+
+/* ─── Card ────────────────────────────────────────────────── */
+.card {
+  width: 100%;
+  max-width: 460px;
+  background: #fff;
+  border-radius: v.$radius-lg;
+  padding: 36px 36px 32px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.35);
+  position: relative;
+  z-index: 1;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, v.$color-primary, v.$color-accent);
+    border-radius: v.$radius-lg v.$radius-lg 0 0;
+  }
+
+  @media (max-width: v.$bp-sm) {
+    padding: 28px 20px 24px;
+    border-radius: v.$radius-md;
+  }
+}
+
+/* ─── Brand ───────────────────────────────────────────────── */
+.brand {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.brandLogo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: v.$color-secondary;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 14px;
+
+  span { color: v.$color-primary; }
+}
+
+.title {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: v.$color-secondary;
+  margin: 0 0 5px;
+}
+
+.subtitle {
+  color: v.$color-text-muted;
+  font-size: 0.85rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ─── Fields ──────────────────────────────────────────────── */
+.field {
+  margin-bottom: 16px;
+}
+
+.label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: v.$color-text;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.5px solid #dde3ee;
+  border-radius: v.$radius-sm;
+  font-family: v.$font-primary;
+  font-size: 0.875rem;
+  color: v.$color-text;
+  background: v.$color-input-bg;
+  transition: v.$transition;
+  box-sizing: border-box;
+
+  &:focus {
+    outline: none;
+    border-color: v.$color-secondary;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(8, 19, 92, 0.08);
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  &.inputError {
+    border-color: v.$color-error;
+    background: rgba(220, 53, 69, 0.03);
+
+    &:focus {
+      border-color: v.$color-error;
+      box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.1);
+    }
+  }
+}
+
+/* ─── Password row (input + toggle) ──────────────────────── */
+.passwordWrap {
+  position: relative;
+}
+
+.passwordInput {
+  padding-right: 44px;
+}
+
+.showHideBtn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: v.$color-text-muted;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  transition: color 0.2s;
+
+  &:hover { color: v.$color-secondary; }
+}
+
+/* ─── Password strength ───────────────────────────────────── */
+.strengthBar {
+  display: flex;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.strengthSegment {
+  flex: 1;
+  height: 3px;
+  border-radius: 999px;
+  background: #e8ecf5;
+  transition: background 0.3s ease;
+
+  &.segWeak   { background: v.$color-error;   }
+  &.segFair   { background: v.$color-accent;  }
+  &.segGood   { background: #4caf50;          }
+  &.segStrong { background: v.$color-success; }
+}
+
+.strengthLabel {
+  font-size: 0.72rem;
+  font-weight: 600;
+  margin-top: 4px;
+  display: block;
+
+  &.labelWeak   { color: v.$color-error;   }
+  &.labelFair   { color: #b58500;          }
+  &.labelGood   { color: #388e3c;          }
+  &.labelStrong { color: v.$color-success; }
+}
+
+/* ─── Error + hint ────────────────────────────────────────── */
+.errorMsg {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: v.$color-error;
+  font-size: 0.78rem;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+.hint {
+  display: block;
+  color: v.$color-text-muted;
+  font-size: 0.72rem;
+  margin-top: 4px;
+  line-height: 1.4;
+}
+
+/* ─── Role toggle ─────────────────────────────────────────── */
+.roleToggle {
+  margin: 16px 0 20px;
+  padding: 14px 16px;
+  background: #f7f8fa;
+  border-radius: v.$radius-sm;
+  border: 1.5px solid #e8ecf5;
+  transition: border-color 0.2s, background 0.2s;
+
+  &:has(input:checked) {
+    border-color: rgba(8, 19, 92, 0.2);
+    background: rgba(8, 19, 92, 0.03);
+  }
+}
+
+.roleToggleInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.roleToggleText {
+  flex: 1;
+}
+
+.roleToggleTitle {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: v.$color-secondary;
+}
+
+.roleToggleSub {
+  display: block;
+  font-size: 0.72rem;
+  color: v.$color-text-muted;
+  margin-top: 2px;
+}
+
+/* Custom toggle switch */
+.toggle {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  flex-shrink: 0;
+
+  input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    position: absolute;
+
+    &:checked + .toggleSlider {
+      background: v.$color-secondary;
+
+      &::before {
+        transform: translateX(20px);
+      }
+    }
+
+    &:disabled + .toggleSlider {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+  }
+}
+
+.toggleSlider {
+  position: absolute;
+  inset: 0;
+  background: #ccc;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.3s;
+
+  &::before {
+    content: '';
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    left: 3px;
+    top: 3px;
+    background: #fff;
+    border-radius: 50%;
+    transition: transform 0.3s;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+  }
+}
+
+/* ─── Submit ──────────────────────────────────────────────── */
+.submitBtn {
+  width: 100%;
+  padding: 13px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  font-family: v.$font-primary;
+  color: #fff;
+  background: v.$color-primary;
+  border: none;
+  border-radius: v.$radius-sm;
+  cursor: pointer;
+  transition: v.$transition;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  &:hover:not(:disabled) {
+    background: v.$color-primary-dark;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(228, 26, 43, 0.35);
+  }
+
+  &:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+  }
+}
+
+/* ─── Footer ──────────────────────────────────────────────── */
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.875rem;
+  color: v.$color-text-muted;
+}
+
+.link {
+  color: v.$color-primary;
+  font-weight: 700;
+  text-decoration: none;
+
+  &:hover { text-decoration: underline; }
+}
+
+.backHome {
+  display: block;
+  text-align: center;
+  margin-top: 16px;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.8rem;
+  text-decoration: none;
+  transition: color 0.2s;
+  position: relative;
+  z-index: 1;
+
+  &:hover { color: rgba(255, 255, 255, 0.85); }
+}

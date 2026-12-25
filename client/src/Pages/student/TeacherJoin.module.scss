@@ -1,0 +1,387 @@
+// \client\src\Pages\student\TeacherJoin.module.scss
+
+@use '@/styles/variables' as v;
+
+.page {
+  min-height: 100vh;
+  background: var(--color-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ─── Background orbs ────────────────────────────────── */
+.orbRed {
+  position: absolute;
+  top: -80px; right: -80px;
+  width: 320px; height: 320px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(228,26,43,0.12), transparent 70%);
+  pointer-events: none;
+}
+
+.orbYellow {
+  position: absolute;
+  bottom: -80px; left: -80px;
+  width: 280px; height: 280px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(242,177,21,0.1), transparent 70%);
+  pointer-events: none;
+}
+
+/* ─── Card ───────────────────────────────────────────── */
+.card {
+  background: var(--color-card);
+  border-radius: v.$radius-lg;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+}
+
+/* ─── Card header strip ──────────────────────────────── */
+.cardHeader {
+  background: linear-gradient(135deg, v.$color-secondary, v.$color-dark-alt);
+  padding: 20px 28px;
+  text-align: center;
+}
+
+.platformBadge {
+  display: inline-block;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.3px;
+
+  &::after {
+    content: '';
+    display: block;
+    width: 36px;
+    height: 3px;
+    background: v.$color-primary;
+    margin: 6px auto 0;
+    border-radius: 2px;
+  }
+}
+
+.cardHeaderSub {
+  margin: 8px 0 0;
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.6);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* ─── Card body ──────────────────────────────────────── */
+.cardBody {
+  padding: 28px;
+
+  @media (max-width: v.$bp-sm) { padding: 20px; }
+}
+
+/* ─── Teacher row ────────────────────────────────────── */
+.teacherRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.avatarCircle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: v.$color-secondary;
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  border: 3px solid var(--color-border);
+
+  img { width: 100%; height: 100%; object-fit: cover; }
+}
+
+.teacherInfo { flex: 1; min-width: 0; }
+
+.teacherName {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0 0 4px;
+}
+
+.teacherCollege {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.collegeCode {
+  background: rgba(8,19,92,0.08);
+  color: v.$color-secondary;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.studentCount {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+.teacherBio {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin: 0 0 20px;
+  padding: 12px 14px;
+  background: var(--color-bg-alt);
+  border-radius: v.$radius-sm;
+  border-left: 3px solid var(--color-border);
+}
+
+/* ─── Code display ───────────────────────────────────── */
+.codeDisplay {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  background: var(--color-bg-alt);
+  border-radius: v.$radius-md;
+  margin-bottom: 20px;
+}
+
+.codeLabel {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+}
+
+.codeValue {
+  display: flex;
+  gap: 4px;
+}
+
+.codeDigit {
+  width: 28px;
+  height: 32px;
+  background: var(--color-card);
+  border: 1.5px solid var(--color-border);
+  border-radius: v.$radius-sm;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 700;
+  color: v.$color-secondary;
+}
+
+/* ─── Status banner ──────────────────────────────────── */
+.statusBanner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: v.$radius-sm;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+
+  svg { font-size: 1.1rem; flex-shrink: 0; }
+
+  &.success {
+    background: rgba(40,167,69,0.1);
+    color: #1e7e34;
+    border-left: 4px solid v.$color-success;
+  }
+  &.warning {
+    background: rgba(242,177,21,0.1);
+    color: #856404;
+    border-left: 4px solid v.$color-accent;
+  }
+  &.error {
+    background: rgba(220,53,69,0.08);
+    color: #c82333;
+    border-left: 4px solid v.$color-error;
+  }
+}
+
+/* ─── Actions ────────────────────────────────────────── */
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.primaryBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 13px 20px;
+  background: v.$color-primary;
+  color: #fff;
+  border: none;
+  border-radius: v.$radius-sm;
+  font-family: v.$font-primary;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: v.$transition;
+  text-decoration: none;
+  min-height: 48px;
+
+  &:hover:not(:disabled) { background: v.$color-primary-dark; }
+  &:disabled { opacity: 0.6; cursor: not-allowed; }
+}
+
+.outlineBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 12px 20px;
+  background: transparent;
+  border: 1.5px solid var(--color-border);
+  border-radius: v.$radius-sm;
+  font-family: v.$font-primary;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text);
+  cursor: pointer;
+  transition: v.$transition;
+  min-height: 46px;
+
+  &:hover {
+    border-color: v.$color-secondary;
+    color: v.$color-secondary;
+  }
+}
+
+.guestNote {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  text-align: center;
+  margin: 4px 0 0;
+  line-height: 1.5;
+}
+
+.teacherView {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px;
+  background: var(--color-bg-alt);
+  border-radius: v.$radius-sm;
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+
+  svg { flex-shrink: 0; margin-top: 2px; color: v.$color-secondary; }
+}
+
+.homeLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  margin-top: 4px;
+  transition: v.$transition;
+
+  &:hover { color: var(--color-text); }
+}
+
+/* ─── Benefits ───────────────────────────────────────── */
+.benefits {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.benefit {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  padding-left: 4px;
+}
+
+/* ─── Error card ─────────────────────────────────────── */
+.errorCard {
+  background: var(--color-card);
+  border-radius: v.$radius-lg;
+  padding: 48px 32px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+
+  h2 { color: var(--color-text); margin: 12px 0 8px; }
+  p  { color: var(--color-text-muted); font-size: 0.9rem; margin: 0 0 24px; }
+}
+
+.errorIcon {
+  font-size: 3rem;
+  color: v.$color-error;
+  display: block;
+}
+
+.homeBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 24px;
+  background: v.$color-secondary;
+  color: #fff;
+  border-radius: v.$radius-sm;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.875rem;
+  transition: v.$transition;
+
+  &:hover { background: v.$color-dark-alt; }
+}
+
+/* ─── Loader ─────────────────────────────────────────── */
+.loaderWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid var(--color-border);
+  border-top-color: v.$color-primary;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }

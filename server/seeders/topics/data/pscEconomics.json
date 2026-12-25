@@ -1,0 +1,908 @@
+{
+  "topic": "Indian Economics",
+  "subject": {
+    "name": "PSC Kerala"
+  },
+  "quiz": {
+    "displayName": "PSC Kerala",
+    "description": "Kerala PSC exam preparation — Indian Economics (Planning, RBI, GST, Banking). Bilingual (English + Malayalam).",
+    "iconUrl": "/images/categories/psc.png",
+    "totalLevels": 5,
+    "questionsPerLevel": 5,
+    "totalDurationSec": 600,
+    "passingScorePct": 50,
+    "maxHintsPerSession": 3
+  },
+  "defaultLevel": 1,
+  "questions": [
+    {
+      "level": 1,
+      "order": 1,
+      "title": "RBI Nationalization Year",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "economics",
+        "rbi",
+        "banking",
+        "psc-kerala"
+      ],
+      "questionText": "In which year was the Reserve Bank of India (RBI) nationalized?",
+      "options": {
+        "a": "1935",
+        "b": "1969",
+        "c": "1949",
+        "d": "1981"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! The RBI was nationalized in 1949.",
+      "wrongFeedback": "The RBI was established in 1935 but it was transferred to public ownership a couple of years after India's independence.",
+      "hint": "It was nationalized the same year the Indian Constitution was adopted.",
+      "explanation": "The Reserve Bank of India was established on April 1, 1935, during British rule. Following India's independence, the RBI was nationalized on January 1, 1949, under the Reserve Bank (Transfer to Public Ownership) Act, 1948, making it fully owned by the Government of India.",
+      "questionText_ml": "ഭാരതീയ റിസർവ് ബാങ്ക് (RBI) ദേശസാൽക്കരിച്ച വർഷം ഏതാണ്?",
+      "options_ml": {
+        "a": "1935",
+        "b": "1969",
+        "c": "1949",
+        "d": "1981"
+      },
+      "correctFeedback_ml": "ശരി! 1949-ലാണ് ആർ.ബി.ഐ ദേശസാൽക്കരിച്ചത്.",
+      "wrongFeedback_ml": "ആർ.ബി.ഐ സ്ഥാപിതമായത് 1935-ലാണ്, എന്നാൽ ഇന്ത്യയ്ക്ക് സ്വാതന്ത്ര്യം ലഭിച്ച് രണ്ട് വർഷത്തിന് ശേഷമാണ് ഇത് ദേശസാൽക്കരിച്ചത്.",
+      "hint_ml": "ഇന്ത്യൻ ഭരണഘടന അംഗീകരിച്ച അതേ വർഷമാണിത്.",
+      "explanation_ml": "ബ്രിട്ടീഷ് ഭരണകാലത്ത് 1935 ഏപ്രിൽ 1-നാണ് റിസർവ് ബാങ്ക് ഓഫ് ഇന്ത്യ സ്ഥാപിതമായത്. സ്വാതന്ത്ര്യാനന്തരം, റിസർവ് ബാങ്ക് (ട്രാൻസ്ഫർ ടു പബ്ലിക് ഓണർഷിപ്പ്) ആക്ട് 1948 പ്രകാരം, 1949 ജനുവരി 1-ന് ആർ.ബി.ഐ പൂർണ്ണമായും ഇന്ത്യൻ സർക്കാരിന്റെ ഉടമസ്ഥതയിലായി (ദേശസാൽക്കരിക്കപ്പെട്ടു)."
+    },
+    {
+      "level": 1,
+      "order": 2,
+      "title": "First Five-Year Plan",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "economics",
+        "five-year-plans",
+        "planning",
+        "psc-kerala"
+      ],
+      "questionText": "In which year did India's First Five-Year Plan begin its operation?",
+      "options": {
+        "a": "1954",
+        "b": "1951",
+        "c": "1953",
+        "d": "1950"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The First Five-Year Plan started in 1951.",
+      "wrongFeedback": "The Planning Commission was formed in 1950, but the first plan was launched the following year.",
+      "hint": "It was presented to the parliament by Jawaharlal Nehru one year after the Republic was formed.",
+      "explanation": "The First Five-Year Plan (1951–1956) was presented by Prime Minister Jawaharlal Nehru in 1951. It was based on the Harrod-Domar model (with modifications) and primarily focused on the development of the primary sector, specifically agriculture and irrigation.",
+      "questionText_ml": "ഇന്ത്യയുടെ ഒന്നാം പഞ്ചവത്സര പദ്ധതി പ്രവർത്തനം ആരംഭിച്ച വർഷം ഏത്?",
+      "options_ml": {
+        "a": "1954",
+        "b": "1951",
+        "c": "1953",
+        "d": "1950"
+      },
+      "correctFeedback_ml": "ശരി! ഒന്നാം പഞ്ചവത്സര പദ്ധതി 1951-ൽ ആരംഭിച്ചു.",
+      "wrongFeedback_ml": "ആസൂത്രണ കമ്മീഷൻ രൂപീകരിച്ചത് 1950-ലാണെങ്കിലും, ആദ്യത്തെ പദ്ധതി അടുത്ത വർഷമാണ് ആരംഭിച്ചത്.",
+      "hint_ml": "ഇന്ത്യ ഒരു റിപ്പബ്ലിക്ക് ആയതിന് തൊട്ടടുത്ത വർഷമാണിത്.",
+      "explanation_ml": "ഒന്നാം പഞ്ചവത്സര പദ്ധതി (1951–1956) പാർലമെന്റിൽ അവതരിപ്പിച്ചത് പ്രധാനമന്ത്രി ജവഹർലാൽ നെഹ്റുവാണ്. കാർഷിക മേഖലയ്ക്കും ജലസേചനത്തിനും മുൻഗണന നൽകിക്കൊണ്ടുള്ള ഈ പദ്ധതി ഹാരോഡ്-ഡോമർ മാതൃകയെ (Harrod-Domar model) അടിസ്ഥാനമാക്കിയുള്ളതായിരുന്നു."
+    },
+    {
+      "level": 1,
+      "order": 3,
+      "title": "Father of Indian Economics",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "economics",
+        "personalities",
+        "psc-kerala"
+      ],
+      "questionText": "Who is known as the 'Father of Indian Economics'?",
+      "options": {
+        "a": "Dadabhai Naoroji",
+        "b": "M. Visvesvaraya",
+        "c": "P. C. Mahalanobis",
+        "d": "Amartya Sen"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Dadabhai Naoroji is considered the Father of Indian Economics.",
+      "wrongFeedback": "He is the author of the 'Drain of Wealth' theory and is also known as the Grand Old Man of India.",
+      "hint": "He wrote the famous book 'Poverty and Un-British Rule in India'.",
+      "explanation": "Dadabhai Naoroji is widely regarded as the Father of Indian Economics. He was the first to calculate the national income and per capita income of India in his book 'Poverty and Un-British Rule in India', where he also introduced the 'Drain of Wealth' theory.",
+      "questionText_ml": "ഇന്ത്യൻ സാമ്പത്തിക ശാസ്ത്രത്തിന്റെ പിതാവ് എന്നറിയപ്പെടുന്നത് ആര്?",
+      "options_ml": {
+        "a": "ദാദാഭായ് നവറോജി",
+        "b": "എം. വിശ്വേശരയ്യ",
+        "c": "പി.സി. മഹലനോബിസ്",
+        "d": "അമർത്യാസെൻ"
+      },
+      "correctFeedback_ml": "ശരി! ദാദാഭായ് നവറോജിയാണ് ഇന്ത്യൻ സാമ്പത്തിക ശാസ്ത്രത്തിന്റെ പിതാവ്.",
+      "wrongFeedback_ml": "ചോർച്ചാ സിദ്ധാന്തം (Drain of Wealth theory) അവതരിപ്പിച്ച വ്യക്തിയാണ് ഉത്തരം.",
+      "hint_ml": "'ഇന്ത്യയുടെ വയോധികൻ' (Grand Old Man of India) എന്നറിയപ്പെടുന്ന വ്യക്തി.",
+      "explanation_ml": "ഇന്ത്യൻ സാമ്പത്തിക ശാസ്ത്രത്തിന്റെ പിതാവായി ദാദാഭായ് നവറോജിയെ കണക്കാക്കുന്നു. ഇന്ത്യയുടെ ദേശീയ വരുമാനവും പ്രതിശീർഷ വരുമാനവും ആദ്യമായി കണക്കാക്കിയത് അദ്ദേഹമാണ്. തൻ്റെ 'Poverty and Un-British Rule in India' എന്ന പുസ്തകത്തിലൂടെ അദ്ദേഹം ബ്രിട്ടീഷുകാരുടെ സാമ്പത്തിക ചൂഷണത്തെ തുറന്നുകാട്ടി."
+    },
+    {
+      "level": 1,
+      "order": 4,
+      "title": "Largest Agro-Based Industry",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "economics",
+        "industries",
+        "psc-kerala"
+      ],
+      "questionText": "Which is the largest agro-based industry in India?",
+      "options": {
+        "a": "Cotton textile industry",
+        "b": "Iron and steel industry",
+        "c": "Sugar industry",
+        "d": "Jute industry"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! The cotton textile industry is the largest agro-based industry in India.",
+      "wrongFeedback": "Iron and steel is a mineral-based industry. Look for the largest industry that relies on agricultural raw materials.",
+      "hint": "This industry produces the fabric used for most of the clothing worn in India.",
+      "explanation": "The cotton textile industry is the oldest and largest agro-based industry in India. It contributes significantly to industrial production, employment generation (directly and indirectly), and foreign exchange earnings.",
+      "questionText_ml": "ഇന്ത്യയിലെ ഏറ്റവും വലിയ കൃഷി അധിഷ്‌ഠിത (Agro-based) വ്യവസായം ഏതാണ്?",
+      "options_ml": {
+        "a": "പരുത്തിത്തുണി വ്യവസായം",
+        "b": "ഇരുമ്പുരുക്ക് വ്യവസായം",
+        "c": "പഞ്ചസാര വ്യവസായം",
+        "d": "ചണ വ്യവസായം"
+      },
+      "correctFeedback_ml": "ശരി! പരുത്തിത്തുണി വ്യവസായമാണ് ഏറ്റവും വലിയ കൃഷി അധിഷ്‌ഠിത വ്യവസായം.",
+      "wrongFeedback_ml": "ഇരുമ്പുരുക്ക് വ്യവസായം ഒരു ധാതു അധിഷ്ഠിത വ്യവസായമാണ്. കാർഷിക ഉൽപ്പന്നം അസംസ്കൃത വസ്തുവായി ഉപയോഗിക്കുന്ന ഏറ്റവും വലിയ വ്യവസായം കണ്ടെത്തുക.",
+      "hint_ml": "വസ്ത്ര നിർമ്മാണത്തിനായി ഉപയോഗിക്കുന്ന പ്രധാന കാർഷിക ഉൽപ്പന്നമാണിത്.",
+      "explanation_ml": "ഇന്ത്യയിലെ ഏറ്റവും പഴക്കമേറിയതും വലുതുമായ കൃഷി അധിഷ്ഠിത വ്യവസായമാണ് പരുത്തിത്തുണി വ്യവസായം (Cotton textile industry). ഉൽപ്പാദനം, തൊഴിലവസരങ്ങൾ സൃഷ്ടിക്കൽ, വിദേശനാണ്യ ശേഖരം എന്നീ മേഖലകളിൽ ഈ വ്യവസായം വലിയ സംഭാവന നൽകുന്നു."
+    },
+    {
+      "level": 1,
+      "order": 5,
+      "title": "GST Council Chairman",
+      "difficulty": "easy",
+      "points": 10,
+      "tags": [
+        "economics",
+        "gst",
+        "taxation",
+        "psc-kerala"
+      ],
+      "questionText": "Who is the Chairman of the Goods and Services Tax (GST) Council in India?",
+      "options": {
+        "a": "Union Finance Minister",
+        "b": "Prime Minister",
+        "c": "President",
+        "d": "Vice President"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! The Union Finance Minister is the Chairman of the GST Council.",
+      "wrongFeedback": "The GST Council is a financial body, so it is headed by the minister in charge of national finances.",
+      "hint": "The head of this council is responsible for presenting the national budget.",
+      "explanation": "The GST Council is a constitutional body (Article 279A) established to make recommendations on issues related to the implementation of GST. It is chaired by the Union Finance Minister. The other members include the Union Minister of State for Finance and the finance ministers of all states.",
+      "questionText_ml": "ജി.എസ്.ടി (GST) കൗൺസിലിൻ്റെ അധ്യക്ഷൻ ആരാണ്?",
+      "options_ml": {
+        "a": "കേന്ദ്ര ധനകാര്യ മന്ത്രി",
+        "b": "പ്രധാനമന്ത്രി",
+        "c": "രാഷ്ട്രപതി",
+        "d": "ഉപരാഷ്ട്രപതി"
+      },
+      "correctFeedback_ml": "ശരി! കേന്ദ്ര ധനകാര്യ മന്ത്രിയാണ് ജി.എസ്.ടി കൗൺസിലിൻ്റെ അധ്യക്ഷൻ.",
+      "wrongFeedback_ml": "നികുതിയുമായി ബന്ധപ്പെട്ട സമിതിയായതിനാൽ, രാജ്യത്തിന്റെ സാമ്പത്തിക കാര്യങ്ങൾ കൈകാര്യം ചെയ്യുന്ന മന്ത്രിയാണ് അധ്യക്ഷൻ.",
+      "hint_ml": "ഇന്ത്യയുടെ പൊതുബജറ്റ് അവതരിപ്പിക്കുന്ന കേന്ദ്ര മന്ത്രിയാണ് ഉത്തരം.",
+      "explanation_ml": "ചരക്ക് സേവന നികുതിയുമായി (GST) ബന്ധപ്പെട്ട കാര്യങ്ങൾ തീരുമാനിക്കുന്ന ഭരണഘടനാ സ്ഥാപനമാണ് ജി.എസ്.ടി കൗൺസിൽ (ആർട്ടിക്കിൾ 279A). കേന്ദ്ര ധനകാര്യ മന്ത്രിയാണ് ഇതിന്റെ അധ്യക്ഷൻ. സംസ്ഥാന ധനകാര്യ മന്ത്രിമാരും കേന്ദ്ര ധനകാര്യ സഹമന്ത്രിയുമാണ് മറ്റ് അംഗങ്ങൾ."
+    },
+    {
+      "level": 2,
+      "order": 1,
+      "title": "NITI Aayog Headquarters",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "economics",
+        "niti-aayog",
+        "planning",
+        "psc-kerala"
+      ],
+      "questionText": "Where is the headquarters of NITI Aayog located?",
+      "options": {
+        "a": "Kolkata",
+        "b": "Chennai",
+        "c": "Mumbai",
+        "d": "New Delhi"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! NITI Aayog is headquartered in New Delhi.",
+      "wrongFeedback": "NITI Aayog replaced the Planning Commission and operates from the national capital.",
+      "hint": "It is located in the same city as the Indian Parliament.",
+      "explanation": "NITI Aayog (National Institution for Transforming India) is the premier policy 'Think Tank' of the Government of India. It was formed on January 1, 2015, replacing the Planning Commission. Its headquarters is located in New Delhi.",
+      "questionText_ml": "നീതി ആയോഗിൻ്റെ (NITI Aayog) ആസ്ഥാനം എവിടെയാണ്?",
+      "options_ml": {
+        "a": "കൊൽക്കത്ത",
+        "b": "ചെന്നൈ",
+        "c": "മുംബൈ",
+        "d": "ന്യൂഡൽഹി"
+      },
+      "correctFeedback_ml": "ശരി! ന്യൂഡൽഹിയിലാണ് നീതി ആയോഗിന്റെ ആസ്ഥാനം.",
+      "wrongFeedback_ml": "ആസൂത്രണ കമ്മീഷന് പകരമായി വന്ന ഈ സ്ഥാപനം ഇന്ത്യയുടെ തലസ്ഥാനത്ത് നിന്നാണ് പ്രവർത്തിക്കുന്നത്.",
+      "hint_ml": "ഇന്ത്യൻ പാർലമെൻ്റ് സ്ഥിതിചെയ്യുന്ന നഗരമാണ് ഉത്തരം.",
+      "explanation_ml": "ഇന്ത്യൻ സർക്കാരിന്റെ ഒരു പ്രധാന നയരൂപീകരണ (Think Tank) സ്ഥാപനമാണ് നീതി ആയോഗ്. 2015 ജനുവരി 1-ന് ആസൂത്രണ കമ്മീഷന് പകരമായാണ് ഇത് രൂപീകരിച്ചത്. ഇതിന്റെ ആസ്ഥാനം ന്യൂഡൽഹിയാണ്."
+    },
+    {
+      "level": 2,
+      "order": 2,
+      "title": "Mahalanobis Model",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "economics",
+        "five-year-plans",
+        "psc-kerala"
+      ],
+      "questionText": "Which Five-Year Plan in India is known as the 'Mahalanobis Model'?",
+      "options": {
+        "a": "First Five-Year Plan",
+        "b": "Second Five-Year Plan",
+        "c": "Third Five-Year Plan",
+        "d": "Fourth Five-Year Plan"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The Second Five-Year Plan is known as the Mahalanobis Model.",
+      "wrongFeedback": "The first plan focused on agriculture, while the Mahalanobis model focused on heavy industries.",
+      "hint": "This plan (1956–1961) focused heavily on rapid industrialization.",
+      "explanation": "The Second Five-Year Plan (1956–1961) was based on the Mahalanobis model, named after the Indian statistician Prasanta Chandra Mahalanobis. Unlike the First Plan which focused on agriculture, this plan focused on rapid industrialization, particularly the development of heavy industries and capital goods.",
+      "questionText_ml": "മഹലനോബിസ് മോഡൽ എന്നറിയപ്പെടുന്ന പഞ്ചവത്സര പദ്ധതി ഏത്?",
+      "options_ml": {
+        "a": "ഒന്നാം പഞ്ചവത്സര പദ്ധതി",
+        "b": "രണ്ടാം പഞ്ചവത്സര പദ്ധതി",
+        "c": "മൂന്നാം പഞ്ചവത്സര പദ്ധതി",
+        "d": "നാലാം പഞ്ചവത്സര പദ്ധതി"
+      },
+      "correctFeedback_ml": "ശരി! രണ്ടാം പഞ്ചവത്സര പദ്ധതിയാണ് മഹലനോബിസ് മോഡൽ എന്നറിയപ്പെടുന്നത്.",
+      "wrongFeedback_ml": "ഒന്നാം പദ്ധതി കാർഷിക മേഖലയ്ക്ക് പ്രാധാന്യം നൽകിയപ്പോൾ, മഹലനോബിസ് മോഡൽ വ്യവസായങ്ങൾക്കാണ് പ്രാധാന്യം നൽകിയത്.",
+      "hint_ml": "വൻകിട വ്യവസായങ്ങൾക്ക് പ്രാധാന്യം നൽകിയ 1956–1961 കാലത്തെ പദ്ധതിയാണിത്.",
+      "explanation_ml": "പ്രശസ്ത ഇന്ത്യൻ സ്ഥിതിവിവരക്കണക്ക് ശാസ്ത്രജ്ഞനായ പി.സി. മഹലനോബിസ് തയ്യാറാക്കിയ മാതൃകയെ അടിസ്ഥാനമാക്കിയുള്ളതാണ് രണ്ടാം പഞ്ചവത്സര പദ്ധതി (1956–1961). അടിസ്ഥാന സൗകര്യ വികസനത്തിനും വൻകിട വ്യവസായങ്ങൾക്കും (Heavy industries) ഊന്നൽ നൽകിയ പദ്ധതിയാണിത്."
+    },
+    {
+      "level": 2,
+      "order": 3,
+      "title": "NITI Aayog Chairman",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "economics",
+        "niti-aayog",
+        "psc-kerala"
+      ],
+      "questionText": "Who acts as the ex-officio Chairman of NITI Aayog?",
+      "options": {
+        "a": "Prime Minister",
+        "b": "Finance Minister",
+        "c": "President",
+        "d": "Vice President"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! The Prime Minister is the ex-officio Chairman of NITI Aayog.",
+      "wrongFeedback": "Just like the erstwhile Planning Commission, NITI Aayog is headed by the head of the Union government.",
+      "hint": "The head of the Council of Ministers holds this position.",
+      "explanation": "The Prime Minister of India serves as the ex-officio Chairperson of NITI Aayog. This was also the case with the erstwhile Planning Commission. The Vice-Chairperson is appointed by the Prime Minister.",
+      "questionText_ml": "നീതി ആയോഗിൻ്റെ അധ്യക്ഷൻ ആര്?",
+      "options_ml": {
+        "a": "പ്രധാനമന്ത്രി",
+        "b": "ധനമന്ത്രി",
+        "c": "രാഷ്ട്രപതി",
+        "d": "ഉപരാഷ്ട്രപതി"
+      },
+      "correctFeedback_ml": "ശരി! പ്രധാനമന്ത്രിയാണ് നീതി ആയോഗിന്റെ അധ്യക്ഷൻ.",
+      "wrongFeedback_ml": "പഴയ ആസൂത്രണ കമ്മീഷനെപ്പോലെ തന്നെ കേന്ദ്ര സർക്കാരിന്റെ തലവനാണ് ഇതിന്റെയും അധ്യക്ഷൻ.",
+      "hint_ml": "ഇന്ത്യൻ കാബിനറ്റിന്റെ തലവനാണ് ഇതിനും നേതൃത്വം നൽകുന്നത്.",
+      "explanation_ml": "ഇന്ത്യയുടെ പ്രധാനമന്ത്രിയാണ് നീതി ആയോഗിന്റെ എക്സ്-ഒഫീഷ്യോ ചെയർമാൻ (അധ്യക്ഷൻ). മുമ്പ് ഉണ്ടായിരുന്ന ആസൂത്രണ കമ്മീഷന്റെ അധ്യക്ഷനും പ്രധാനമന്ത്രി തന്നെയായിരുന്നു. നീതി ആയോഗിന്റെ വൈസ് ചെയർമാനെ നിയമിക്കുന്നത് പ്രധാനമന്ത്രിയാണ്."
+    },
+    {
+      "level": 2,
+      "order": 4,
+      "title": "Types of Taxes",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "economics",
+        "taxation",
+        "psc-kerala"
+      ],
+      "questionText": "Excise duty, Value Added Tax (VAT), and Service tax fall under which category of taxes?",
+      "options": {
+        "a": "Indirect Tax",
+        "b": "Direct Tax",
+        "c": "Composite Tax",
+        "d": "Corporate Tax"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! These are all forms of Indirect Taxes.",
+      "wrongFeedback": "Unlike Income Tax where the burden falls directly on the earner, the burden of these taxes is passed on to the final consumer.",
+      "hint": "The incidence and impact of these taxes fall on different people.",
+      "explanation": "Indirect taxes are those whose burden can be shifted to another person. Excise duty, VAT, Sales Tax, and Service Tax (now largely subsumed under GST) are indirect taxes because they are collected from manufacturers or sellers but ultimately paid by the end consumers.",
+      "questionText_ml": "എക്സൈസ് നികുതി, മൂല്യവർദ്ധിത നികുതി (VAT), സേവന നികുതി എന്നിവ ഏത് വിഭാഗത്തിലാണ് ഉൾപ്പെടുന്നത്?",
+      "options_ml": {
+        "a": "പരോക്ഷ നികുതി (Indirect Tax)",
+        "b": "പ്രത്യക്ഷ നികുതി (Direct Tax)",
+        "c": "സമ്മിശ്ര നികുതി",
+        "d": "കോർപ്പറേറ്റ് നികുതി"
+      },
+      "correctFeedback_ml": "ശരി! ഇവയെല്ലാം പരോക്ഷ നികുതികൾക്ക് ഉദാഹരണമാണ്.",
+      "wrongFeedback_ml": "ആദായനികുതി പോലെയല്ല ഇത്. നികുതി അടയ്ക്കുന്ന വ്യക്തിയും അതിന്റെ ഭാരം സഹിക്കുന്ന വ്യക്തിയും രണ്ടാളുകളാണ്.",
+      "hint_ml": "നികുതിയുടെ ഭാരം അന്തിമ ഉപഭോക്താവിലേക്ക് കൈമാറ്റം ചെയ്യപ്പെടുന്ന നികുതികളാണിവ.",
+      "explanation_ml": "നികുതിയുടെ ഭാരം മറ്റൊരാളിലേക്ക് മാറ്റാൻ കഴിയുന്ന നികുതികളെയാണ് പരോക്ഷ നികുതികൾ (Indirect Taxes) എന്ന് വിളിക്കുന്നത്. എക്സൈസ് നികുതി, വാറ്റ് (VAT), സേവന നികുതി (ഇവയെല്ലാം ഇപ്പോൾ GST യുടെ ഭാഗമാണ്) എന്നിവയുടെ യഥാർത്ഥ ഭാരം ഉപഭോക്താക്കളാണ് വഹിക്കുന്നത്. ആദായനികുതി (Income Tax) പ്രത്യക്ഷ നികുതിക്ക് ഉദാഹരണമാണ്."
+    },
+    {
+      "level": 2,
+      "order": 5,
+      "title": "First Talking ATM",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "economics",
+        "banking",
+        "psc-kerala"
+      ],
+      "questionText": "Which was the first bank in India to introduce a 'Talking ATM' for the visually impaired?",
+      "options": {
+        "a": "HDFC Bank",
+        "b": "ICICI Bank",
+        "c": "State Bank of India",
+        "d": "Union Bank of India"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! Union Bank of India introduced the first Talking ATM.",
+      "wrongFeedback": "It was a public sector bank, but not the State Bank of India.",
+      "hint": "This bank has its headquarters in Mumbai and the word 'Union' in its name.",
+      "explanation": "Union Bank of India was the first bank in India to launch a 'Talking ATM' to assist visually impaired individuals. It was inaugurated in 2012 in Ahmedabad, Gujarat. The ATM has a voice-guided navigation system that guides the user through the transaction process.",
+      "questionText_ml": "കാഴ്ചപരിമിതിയുള്ളവർക്കായി സംസാരിക്കുന്ന എ.ടി.എം (Talking ATM) അവതരിപ്പിച്ച ഇന്ത്യയിലെ ആദ്യത്തെ ബാങ്ക് ഏത്?",
+      "options_ml": {
+        "a": "HDFC ബാങ്ക്",
+        "b": "ICICI ബാങ്ക്",
+        "c": "സ്റ്റേറ്റ് ബാങ്ക് ഓഫ് ഇന്ത്യ",
+        "d": "യൂണിയൻ ബാങ്ക് ഓഫ് ഇന്ത്യ"
+      },
+      "correctFeedback_ml": "ശരി! യൂണിയൻ ബാങ്ക് ഓഫ് ഇന്ത്യയാണ് ആദ്യത്തെ ടോക്കിംഗ് എ.ടി.എം അവതരിപ്പിച്ചത്.",
+      "wrongFeedback_ml": "ഇതൊരു പൊതുമേഖലാ ബാങ്കാണ്, എന്നാൽ എസ്.ബി.ഐ അല്ല.",
+      "hint_ml": "പേരിൽ 'യൂണിയൻ' എന്നുള്ള ബാങ്കാണിത്.",
+      "explanation_ml": "കാഴ്ചപരിമിതിയുള്ളവർക്കായി ഇന്ത്യയിൽ ആദ്യമായി സംസാരിക്കുന്ന എ.ടി.എം (Talking ATM) അവതരിപ്പിച്ചത് യൂണിയൻ ബാങ്ക് ഓഫ് ഇന്ത്യയാണ് (Union Bank of India). 2012-ൽ ഗുജറാത്തിലെ അഹമ്മദാബാദിലാണ് ഇത് ആദ്യമായി സ്ഥാപിച്ചത്. ഹെഡ്‌ഫോൺ വഴി ലഭിക്കുന്ന ശബ്ദ നിർദ്ദേശങ്ങൾ ഇടപാടുകൾ നടത്താൻ സഹായിക്കുന്നു."
+    },
+    {
+      "level": 3,
+      "order": 1,
+      "title": "Concept of Trusteeship",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "economics",
+        "economic-concepts",
+        "psc-kerala"
+      ],
+      "questionText": "The socio-economic concept of 'Trusteeship' was proposed by:",
+      "options": {
+        "a": "Jawaharlal Nehru",
+        "b": "Ramesh Chandra Dutt",
+        "c": "Mahatma Gandhi",
+        "d": "Shriman Narayan"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Mahatma Gandhi proposed the concept of Trusteeship.",
+      "wrongFeedback": "This concept suggests that wealthy people should act as trustees of their wealth for the welfare of the people.",
+      "hint": "The 'Father of the Nation' proposed this idea.",
+      "explanation": "Trusteeship is a socio-economic philosophy developed by Mahatma Gandhi. He believed that wealthy individuals should not consider their wealth entirely their own, but rather hold it in 'trust' for the welfare of society, using only what they need for a decent life and using the rest for the community's benefit.",
+      "questionText_ml": "'ട്രസ്റ്റിഷിപ്പ്' (Trusteeship) എന്ന സാമ്പത്തിക-സാമൂഹ്യ ആശയം ആരുടേതായിരുന്നു?",
+      "options_ml": {
+        "a": "ജവഹർലാൽ നെഹ്റു",
+        "b": "രമേശ് ചന്ദ്രദത്ത്",
+        "c": "മഹാത്മാ ഗാന്ധി",
+        "d": "ശ്രീമൻ നാരായൺ"
+      },
+      "correctFeedback_ml": "ശരി! മഹാത്മാ ഗാന്ധിയുടേതാണ് ട്രസ്റ്റിഷിപ്പ് എന്ന ആശയം.",
+      "wrongFeedback_ml": "സമ്പന്നരായ ആളുകൾ തങ്ങളുടെ സമ്പത്ത് സമൂഹത്തിന്റെ നന്മയ്ക്കായി സൂക്ഷിക്കുന്ന ട്രസ്റ്റികളായി പ്രവർത്തിക്കണമെന്ന് വാദിച്ച വ്യക്തിയാണ് ഉത്തരം.",
+      "hint_ml": "രാഷ്ട്രപിതാവാണ് ഈ ആശയം മുന്നോട്ടുവച്ചത്.",
+      "explanation_ml": "മഹാത്മാ ഗാന്ധി മുന്നോട്ടുവച്ച ഒരു സാമൂഹ്യ-സാമ്പത്തിക ദർശനമാണ് ട്രസ്റ്റിഷിപ്പ്. സമ്പന്നരായ ആളുകൾ തങ്ങളുടെ സമ്പത്തിന്റെ പൂർണ്ണ ഉടമസ്ഥരായി സ്വയം കണക്കാക്കാതെ, സമൂഹത്തിന്റെ നന്മയ്ക്കായി ആ സമ്പത്ത് കൈകാര്യം ചെയ്യുന്ന 'ട്രസ്റ്റികളായി' (സൂക്ഷിപ്പുകാരായി) മാറണമെന്നാണ് ഈ ആശയം വ്യക്തമാക്കുന്നത്."
+    },
+    {
+      "level": 3,
+      "order": 2,
+      "title": "Per Capita Income Dynamics",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "economics",
+        "national-income",
+        "psc-kerala"
+      ],
+      "questionText": "If the national income remains constant and the population increases, what will happen to the per capita income?",
+      "options": {
+        "a": "It increases",
+        "b": "It decreases",
+        "c": "It remains unchanged",
+        "d": "It doubles"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The per capita income will decrease.",
+      "wrongFeedback": "Per capita income is calculated by dividing national income by population. Think about basic math.",
+      "hint": "If a fixed amount of money is shared among a larger group of people, each person gets less.",
+      "explanation": "Per Capita Income = Total National Income / Total Population. If the numerator (national income) remains constant while the denominator (population) increases, the resulting value (per capita income) will naturally decrease.",
+      "questionText_ml": "ദേശീയ വരുമാനം സ്ഥിരമായി നിൽക്കുകയും ജനസംഖ്യ വർദ്ധിക്കുകയും ചെയ്‌താൽ ആളോഹരി വരുമാനം (Per capita income):",
+      "options_ml": {
+        "a": "കൂടുന്നു",
+        "b": "കുറയുന്നു",
+        "c": "മാറ്റമില്ല",
+        "d": "ഇരട്ടിയാകുന്നു"
+      },
+      "correctFeedback_ml": "ശരി! ആളോഹരി വരുമാനം കുറയും.",
+      "wrongFeedback_ml": "ദേശീയ വരുമാനത്തെ ജനസംഖ്യ കൊണ്ട് ഹരിക്കുമ്പോഴാണ് ആളോഹരി വരുമാനം ലഭിക്കുന്നത്. ഈ കണക്ക് ഓർക്കുക.",
+      "hint_ml": "സ്ഥിരമായ ഒരു തുക കൂടുതൽ ആളുകൾക്കിടയിൽ വീതിക്കുമ്പോൾ ഓരോരുത്തർക്കും ലഭിക്കുന്ന വിഹിതം കുറയും.",
+      "explanation_ml": "ഒരു രാജ്യത്തെ ഒരാളുടെ ഒരു വർഷത്തെ ശരാശരി വരുമാനമാണ് ആളോഹരി വരുമാനം അഥവാ പ്രതിശീർഷ വരുമാനം. ഇത് കണ്ടുപിടിക്കുന്നത് ആകെ ദേശീയ വരുമാനത്തെ ആകെ ജനസംഖ്യ കൊണ്ട് ഹരിച്ചാണ്. അതിനാൽ ദേശീയ വരുമാനം വർദ്ധിക്കാതെ ജനസംഖ്യ കൂടിയാൽ ആളോഹരി വരുമാനം കുറയുകയേ ഉള്ളൂ."
+    },
+    {
+      "level": 3,
+      "order": 3,
+      "title": "Kerala Gramin Bank",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "economics",
+        "banking",
+        "kerala-economy",
+        "psc-kerala"
+      ],
+      "questionText": "Consider the following statements about Kerala Gramin Bank:\n1. It was established on July 8, 2013.\n2. It was formed by merging South Malabar Gramin Bank and North Malabar Gramin Bank.\n\nWhich of the statements is/are correct?",
+      "options": {
+        "a": "1 only",
+        "b": "2 only",
+        "c": "Both 1 and 2",
+        "d": "Neither 1 nor 2"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Both statements are true regarding Kerala Gramin Bank.",
+      "wrongFeedback": "The bank was indeed formed by merging two regional rural banks in Kerala in the year 2013.",
+      "hint": "Both statements provide factually accurate history about this Regional Rural Bank.",
+      "explanation": "Kerala Gramin Bank (KGB) is a Regional Rural Bank (RRB) in Kerala. It was established on July 8, 2013, by the amalgamation of North Malabar Gramin Bank and South Malabar Gramin Bank. Its headquarters is situated in Malappuram.",
+      "questionText_ml": "കേരള ഗ്രാമീൺ ബാങ്കുമായി ബന്ധപ്പെട്ട പ്രസ്‌താവനകളിൽ ശരിയായവ തിരഞ്ഞെടുക്കുക.\n1. 2013 ജൂലൈ 8-നാണ് കേരള ഗ്രാമീൺ ബാങ്ക് സ്ഥാപിതമായത്.\n2. സൗത്ത് മലബാർ ഗ്രാമീൺ ബാങ്കും, നോർത്ത് മലബാർ ഗ്രാമീൺ ബാങ്കും തമ്മിൽ ലയിപ്പിച്ചാണ് ഇത് രൂപീകരിച്ചത്.",
+      "options_ml": {
+        "a": "1 മാത്രം",
+        "b": "2 മാത്രം",
+        "c": "1 ഉം 2 ഉം",
+        "d": "1 ഉം 2 ഉം തെറ്റാണ്"
+      },
+      "correctFeedback_ml": "ശരി! നൽകിയിരിക്കുന്ന രണ്ട് പ്രസ്താവനകളും ശരിയാണ്.",
+      "wrongFeedback_ml": "കേരളത്തിലെ രണ്ട് ഗ്രാമീൺ ബാങ്കുകൾ ലയിപ്പിച്ചാണ് 2013-ൽ ഈ ബാങ്ക് രൂപീകരിച്ചത്.",
+      "hint_ml": "രണ്ട് പ്രസ്താവനകളും ബാങ്കിന്റെ ചരിത്രത്തെക്കുറിച്ച് ശരിയായ വിവരങ്ങളാണ് നൽകുന്നത്.",
+      "explanation_ml": "രണ്ട് പ്രസ്താവനകളും ശരിയാണ്. കേരളത്തിലെ ഒരു പ്രാദേശിക ഗ്രാമീണ ബാങ്കാണ് (RRB) കേരള ഗ്രാമീൺ ബാങ്ക്. നോർത്ത് മലബാർ ഗ്രാമീൺ ബാങ്കും സൗത്ത് മലബാർ ഗ്രാമീൺ ബാങ്കും ലയിപ്പിച്ച് 2013 ജൂലൈ 8-നാണ് ഇത് രൂപീകരിച്ചത്. ഇതിന്റെ ആസ്ഥാനം മലപ്പുറത്താണ്."
+    },
+    {
+      "level": 3,
+      "order": 4,
+      "title": "Sector Contributing Most to GDP",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "economics",
+        "gdp",
+        "sectors",
+        "psc-kerala"
+      ],
+      "questionText": "Which sector contributes the most to India's Gross Domestic Product (GDP)?",
+      "options": {
+        "a": "Primary Sector (Agriculture)",
+        "b": "Secondary Sector (Manufacturing)",
+        "c": "Tertiary Sector (Services)",
+        "d": "None of the above"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! The tertiary (services) sector contributes the largest share to India's GDP.",
+      "wrongFeedback": "While agriculture employs the most people, it does not produce the highest monetary value. Think about IT, banking, and tourism.",
+      "hint": "This sector includes software, banking, hospitality, and communication.",
+      "explanation": "In India, while the primary sector (agriculture) employs the largest percentage of the workforce, the tertiary sector (services) contributes the highest percentage to the Gross Domestic Product (over 50%). The secondary sector includes manufacturing and construction.",
+      "questionText_ml": "ഇന്ത്യയുടെ ജിഡിപിയിൽ (GDP) ഏറ്റവും കൂടുതൽ സംഭാവന നൽകുന്നത് ഏത് മേഖലയാണ്?",
+      "options_ml": {
+        "a": "പ്രാഥമിക മേഖല (കൃഷി)",
+        "b": "ദ്വിതീയ മേഖല (വ്യവസായം)",
+        "c": "തൃതീയ മേഖല (സേവന മേഖല)",
+        "d": "ഇവയൊന്നും അല്ല"
+      },
+      "correctFeedback_ml": "ശരി! സേവന മേഖലയാണ് (തൃതീയ മേഖല) ജിഡിപിയിൽ ഏറ്റവും വലിയ പങ്ക് വഹിക്കുന്നത്.",
+      "wrongFeedback_ml": "കൃഷിയിൽ കൂടുതൽ ആളുകൾ ജോലി ചെയ്യുന്നുണ്ടെങ്കിലും വരുമാനത്തിന്റെ കാര്യത്തിൽ സേവനമേഖലയാണ് മുന്നിൽ.",
+      "hint_ml": "ഐ.ടി, ബാങ്കിംഗ്, ഗതാഗതം, ടൂറിസം എന്നിവ ഉൾപ്പെടുന്ന മേഖലയാണിത്.",
+      "explanation_ml": "ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥയിൽ ഏറ്റവും കൂടുതൽ ആളുകൾക്ക് തൊഴിൽ നൽകുന്നത് കാർഷിക മേഖലയാണെങ്കിലും, മൊത്ത ആഭ്യന്തര ഉൽപ്പാദനത്തിൽ (GDP) ഏറ്റവും കൂടുതൽ സംഭാവന നൽകുന്നത് തൃതീയ മേഖലയാണ് (സേവന മേഖല). ഇന്ത്യയുടെ ജിഡിപിയുടെ പകുതിയിലധികവും വരുന്നത് ബാങ്കിംഗ്, ഗതാഗതം, വാർത്താവിനിമയം, ഐ.ടി തുടങ്ങിയ സേവന മേഖലകളിൽ നിന്നാണ്."
+    },
+    {
+      "level": 3,
+      "order": 5,
+      "title": "Bretton Woods Twins",
+      "difficulty": "medium",
+      "points": 15,
+      "tags": [
+        "economics",
+        "international-orgs",
+        "psc-kerala"
+      ],
+      "questionText": "Which two international organizations are known as the 'Bretton Woods Twins'?",
+      "options": {
+        "a": "WTO and WHO",
+        "b": "World Bank and IMF",
+        "c": "UNICEF and UNESCO",
+        "d": "World Bank and WTO"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! The World Bank and IMF are called the Bretton Woods twins.",
+      "wrongFeedback": "These two financial institutions were established at a conference in New Hampshire, USA, in 1944.",
+      "hint": "Both are major international financial institutions created to help rebuild the post-WWII economy.",
+      "explanation": "The World Bank and the International Monetary Fund (IMF) are collectively known as the Bretton Woods Twins because both were created during the Bretton Woods Conference held in New Hampshire, USA, in July 1944 to rebuild the international economic system after World War II. They both have their headquarters in Washington D.C.",
+      "questionText_ml": "'ബ്രറ്റൺവുഡ് ഇരട്ടകൾ' (Bretton Woods Twins) എന്നറിയപ്പെടുന്ന അന്താരാഷ്ട്ര സംഘടനകൾ ഏവ?",
+      "options_ml": {
+        "a": "ലോക വ്യാപാര സംഘടനയും (WTO) ലോകാരോഗ്യ സംഘടനയും (WHO)",
+        "b": "ലോകബാങ്കും (World Bank) അന്താരാഷ്ട്ര നാണയനിധിയും (IMF)",
+        "c": "യൂണിസെഫും (UNICEF) യുനെസ്കോയും (UNESCO)",
+        "d": "ലോകബാങ്കും (World Bank) ലോക വ്യാപാര സംഘടനയും (WTO)"
+      },
+      "correctFeedback_ml": "ശരി! ലോകബാങ്കും ഐ.എം.എഫ് ഉം ആണ് ബ്രറ്റൺവുഡ് ഇരട്ടകൾ.",
+      "wrongFeedback_ml": "1944-ൽ അമേരിക്കയിലെ ബ്രറ്റൺവുഡ്സ് സമ്മേളനത്തിൽ രൂപീകരിച്ച രണ്ട് പ്രധാന സാമ്പത്തിക സ്ഥാപനങ്ങളാണിവ.",
+      "hint_ml": "രണ്ടാം ലോകമഹായുദ്ധത്തിന് ശേഷം സാമ്പത്തിക സ്ഥിരത കൈവരിക്കാൻ രൂപീകരിച്ച രണ്ട് സ്ഥാപനങ്ങളാണിത്.",
+      "explanation_ml": "രണ്ടാം ലോകമഹായുദ്ധത്തിന് ശേഷം തകർന്ന ലോക സമ്പദ്‌വ്യവസ്ഥയെ പുനർനിർമ്മിക്കാൻ 1944-ൽ അമേരിക്കയിലെ ബ്രറ്റൺവുഡ്സ് എന്ന സ്ഥലത്ത് ഒരു സമ്മേളനം നടന്നു. ആ സമ്മേളനത്തിൽ രൂപീകരിച്ച രണ്ട് അന്താരാഷ്ട്ര സാമ്പത്തിക സ്ഥാപനങ്ങളായ ലോകബാങ്കിനെയും (World Bank) അന്താരാഷ്ട്ര നാണയനിധിയെയും (IMF) ആണ് 'ബ്രറ്റൺവുഡ് ഇരട്ടകൾ' എന്ന് വിളിക്കുന്നത്. ഇവയുടെ ആസ്ഥാനം വാഷിംഗ്ടൺ ഡി.സി. ആണ്."
+    },
+        {
+      "level": 4,
+      "order": 1,
+      "title": "FRBMA 2003",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "economics",
+        "taxation",
+        "budget",
+        "psc-kerala"
+      ],
+      "questionText": "Regarding the Fiscal Responsibility and Budget Management Act (FRBMA) 2003, which statement is correct?\n1. The Medium-term Fiscal Policy Statement, Fiscal Policy Strategy Statement, and Macroeconomic Framework Statement must be laid before both Houses of Parliament.\n2. All rules under this Act came into force in July 2005.",
+      "options": {
+        "a": "Both 1 and 2 are correct",
+        "b": "Only 1 is correct",
+        "c": "Neither 1 nor 2 is correct",
+        "d": "Only 2 is correct"
+      },
+      "correctAnswer": "b",
+      "correctFeedback": "Correct! Statement 1 is correct, but statement 2 is wrong.",
+      "wrongFeedback": "The act mandates certain documents to be presented to parliament. The enforcement date mentioned in statement 2 is incorrect.",
+      "hint": "The rules came into force earlier than 2005. The first statement about parliamentary documents is accurate.",
+      "explanation": "Statement 1 is correct: The FRBM Act mandates the government to lay three policy statements (Medium-term Fiscal Policy Statement, Fiscal Policy Strategy Statement, and Macroeconomic Framework Statement) in both Houses of Parliament along with the Annual Financial Statement (Budget). Statement 2 is incorrect because the FRBM rules actually came into force on July 5, 2004, not 2005.",
+      "questionText_ml": "ധനഉത്തരവാദിത്വ ബജറ്റ് പരിപാലന നിയമവുമായി (FRBMA 2003) ബന്ധപ്പെട്ട ശരിയായ പ്രസ്‌താവനകൾ ഏതെല്ലാം?\n1. മധ്യകാല ധനനയ പ്രസ്‌താവന, ധനനയതന്ത്ര പ്രസ്‌താവന, സ്ഥൂല സാമ്പത്തിക പ്രസ്‌താവന എന്നിവ പാർലമെൻ്റിൻ്റെ ഇരു സഭകളിലും അവതരിപ്പിക്കണം.\n2. ഈ നിയമത്തിലെ എല്ലാ ചട്ടങ്ങളും പ്രാബല്യത്തിൽ വന്നത് 2005 ജൂലൈ മാസത്തിലാണ്.",
+      "options_ml": {
+        "a": "ഒന്നും രണ്ടും ശരിയാണ്",
+        "b": "ഒന്നുമാത്രം ശരിയാണ്",
+        "c": "ഒന്നും രണ്ടും തെറ്റാണ്",
+        "d": "രണ്ടുമാത്രം ശരിയാണ്"
+      },
+      "correctFeedback_ml": "ശരി! ഒന്നാമത്തെ പ്രസ്താവന മാത്രമാണ് ശരി.",
+      "wrongFeedback_ml": "ബജറ്റിനൊപ്പം അവതരിപ്പിക്കേണ്ട രേഖകളെക്കുറിച്ചുള്ള ആദ്യ പ്രസ്താവന ശരിയാണ്; എന്നാൽ നിയമം പ്രാബല്യത്തിൽ വന്ന വർഷം തെറ്റാണ്.",
+      "hint_ml": "നിയമച്ചട്ടങ്ങൾ പ്രാബല്യത്തിൽ വന്നത് 2005-ൽ അല്ല, അതിനുമുമ്പാണ്.",
+      "explanation_ml": "പ്രസ്താവന 1 ശരിയാണ്: FRBM ആക്ട് പ്രകാരം വാർഷിക ബജറ്റിനൊപ്പം മധ്യകാല ധനനയ പ്രസ്‌താവന, ധനനയതന്ത്ര പ്രസ്‌താവന, സ്ഥൂല സാമ്പത്തിക (Macroeconomic) പ്രസ്‌താവന എന്നീ മൂന്ന് രേഖകൾ കേന്ദ്ര സർക്കാർ പാർലമെന്റിന്റെ ഇരുസഭകളിലും അവതരിപ്പിക്കേണ്ടതുണ്ട്. പ്രസ്താവന 2 തെറ്റാണ്: ഈ നിയമച്ചട്ടങ്ങൾ പ്രാബല്യത്തിൽ വന്നത് 2005-ൽ അല്ല, 2004 ജൂലൈ 5-നാണ്."
+    },
+    {
+      "level": 4,
+      "order": 2,
+      "title": "GDP at Factor Cost",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "economics",
+        "gdp",
+        "national-income",
+        "psc-kerala"
+      ],
+      "questionText": "Evaluate the following statements regarding GDP at Factor Cost:\n1. It is obtained by subtracting net product taxes from the Gross Domestic Product.\n2. Factor cost represents the price received by the producers for the product.\n3. Subtracting net indirect taxes from the market price yields the factor cost.",
+      "options": {
+        "a": "All 1, 2, and 3 are correct",
+        "b": "Only 1 and 2 are correct",
+        "c": "Only 2 and 3 are correct",
+        "d": "Only 1 and 3 are correct"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! All three statements accurately describe GDP at Factor Cost.",
+      "wrongFeedback": "Factor cost is the actual production cost. Market price includes taxes. Subtracting taxes from market price gives you the factor cost.",
+      "hint": "Market Price = Factor Cost + Net Indirect Taxes. Use this formula to evaluate the statements.",
+      "explanation": "All three statements are correct. GDP at Factor Cost is the sum of all factor incomes (rent, wages, interest, profit) generated within the domestic territory. It represents the actual cost of production received by producers (Statement 2). It can be calculated from GDP at Market Price by subtracting net indirect taxes (indirect taxes minus subsidies) (Statements 1 and 3).",
+      "questionText_ml": "ഘടക ചെലവിനെ (Factor Cost) അടിസ്ഥാനമാക്കിയുള്ള ജി.ഡി.പി യെ സംബന്ധിച്ച പ്രസ്‌താവനകളെ വിലയിരുത്തുക.\n1. മൊത്ത ആഭ്യന്തര ഉൽപ്പന്നത്തിൽ (Market Price) നിന്ന് അറ്റ ഉൽപന്ന നികുതി കുറയ്ക്കുമ്പോൾ ലഭിക്കുന്നതാണിത്.\n2. ഘടക ചെലവ് എന്നാൽ ഉൽപാദകർക്ക് ഉൽപ്പന്നത്തിന് ലഭിക്കുന്ന വിലയാണ്.\n3. കമ്പോള വിലയിൽ നിന്ന് അറ്റ പരോക്ഷ നികുതി കുറച്ചാൽ ഘടക ചെലവ് ലഭിക്കുന്നു.",
+      "options_ml": {
+        "a": "എല്ലാം ശരിയാണ്",
+        "b": "ഒന്നും രണ്ടും ശരിയാണ്",
+        "c": "രണ്ടും മൂന്നും ശരിയാണ്",
+        "d": "ഒന്നും മൂന്നും ശരിയാണ്"
+      },
+      "correctFeedback_ml": "ശരി! നൽകിയിട്ടുള്ള മൂന്ന് പ്രസ്താവനകളും ശരിയാണ്.",
+      "wrongFeedback_ml": "കമ്പോളവിലയിൽ (Market price) നികുതികൾ ഉൾപ്പെടുന്നുണ്ട്. അതിൽ നിന്ന് നികുതി കുറച്ചാൽ ഘടകച്ചെലവ് (Factor cost) ലഭിക്കും.",
+      "hint_ml": "കമ്പോളവില = ഘടകച്ചെലവ് + പരോക്ഷ നികുതികൾ. ഈ സമവാക്യം ഉപയോഗിച്ച് പ്രസ്താവനകൾ പരിശോധിക്കുക.",
+      "explanation_ml": "മൂന്ന് പ്രസ്താവനകളും ശരിയാണ്. ഉൽപ്പാദനത്തിനായി ചെലവായ യഥാർത്ഥ തുകയെയാണ് (വാടക, കൂലി, പലിശ, ലാഭം) ഘടകച്ചെലവ് അഥവാ Factor Cost എന്ന് വിളിക്കുന്നത്. ഒരു സാധനത്തിന്റെ കമ്പോള വിലയിൽ (Market Price) പരോക്ഷ നികുതികൾ കൂടി ഉൾപ്പെട്ടിട്ടുണ്ടാകും. അതിനാൽ കമ്പോള വിലയിൽ നിന്നും അറ്റ പരോക്ഷ നികുതികൾ (പരോക്ഷ നികുതി - സബ്സിഡി) കുറയ്ക്കുമ്പോൾ ഘടകച്ചെലവ് ലഭിക്കും."
+    },
+    {
+      "level": 4,
+      "order": 3,
+      "title": "Functions of RBI",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "economics",
+        "rbi",
+        "banking",
+        "psc-kerala"
+      ],
+      "questionText": "Which of the following are the primary functions of the Reserve Bank of India (RBI)?\n1. Credit control\n2. Issue of currency notes\n3. Acting as the bankers' bank\n4. Acting as the banker to the government",
+      "options": {
+        "a": "1, 2, and 3 only",
+        "b": "2, 3, and 4 only",
+        "c": "1, 3, and 4 only",
+        "d": "1, 2, 3, and 4"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! All four are primary functions of the RBI.",
+      "wrongFeedback": "The central bank of a country performs a wide variety of macroeconomic and regulatory roles.",
+      "hint": "The RBI handles currency, manages government accounts, regulates other banks, and controls inflation.",
+      "explanation": "The Reserve Bank of India is the central bank of the country. Its primary functions include: monopoly of note issue (printing currency), banker to the government (managing government accounts), bankers' bank (holding reserves of commercial banks and acting as lender of last resort), and controller of credit (regulating money supply and interest rates to control inflation).",
+      "questionText_ml": "ഭാരതീയ റിസർവ്വ് ബാങ്കിൻ്റെ (RBI) പ്രധാന ധർമ്മങ്ങൾ ഏതെല്ലാം?\n1. വായ്‌പ നിയന്ത്രിക്കൽ (Credit control)\n2. നോട്ട് അച്ചടിച്ചിറക്കൽ\n3. ബാങ്കുകളുടെ ബാങ്ക് ആയി പ്രവർത്തിക്കൽ\n4. സർക്കാരിൻ്റെ ബാങ്ക് ആയി പ്രവർത്തിക്കൽ",
+      "options_ml": {
+        "a": "1, 2, 3 മാത്രം",
+        "b": "2, 3, 4 മാത്രം",
+        "c": "1, 3, 4 മാത്രം",
+        "d": "1, 2, 3, 4 എന്നിവ"
+      },
+      "correctFeedback_ml": "ശരി! പറഞ്ഞിരിക്കുന്ന നാലും ആർ.ബി.ഐയുടെ ധർമ്മങ്ങളാണ്.",
+      "wrongFeedback_ml": "ഒരു രാജ്യത്തിന്റെ കേന്ദ്ര ബാങ്ക് എന്ന നിലയിൽ ഈ നാല് ചുമതലകളും ആർ.ബി.ഐ നിർവ്വഹിക്കുന്നുണ്ട്.",
+      "hint_ml": "കറൻസി അച്ചടിക്കുക, പണപ്പെരുപ്പം നിയന്ത്രിക്കുക, മറ്റ് ബാങ്കുകളെ നിയന്ത്രിക്കുക എന്നിവ ആർ.ബി.ഐയുടെ ചുമതലകളാണ്.",
+      "explanation_ml": "റിസർവ് ബാങ്ക് ഓഫ് ഇന്ത്യയാണ് രാജ്യത്തെ കേന്ദ്ര ബാങ്ക്. നോട്ട് അച്ചടിച്ചിറക്കൽ, സർക്കാരിന്റെ സാമ്പത്തിക ഇടപാടുകൾ കൈകാര്യം ചെയ്യൽ (Banker to the government), മറ്റ് വാണിജ്യ ബാങ്കുകളെ നിയന്ത്രിക്കലും അവയ്ക്ക് വായ്പ നൽകലും (Bankers' bank), പണപ്പെരുപ്പവും പണലഭ്യതയും നിയന്ത്രിക്കൽ (Credit control) എന്നിവയെല്ലാം ആർ.ബി.ഐയുടെ പ്രധാന ധർമ്മങ്ങളാണ്."
+    },
+    {
+      "level": 4,
+      "order": 4,
+      "title": "Definition of GDP",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "economics",
+        "gdp",
+        "macroeconomics",
+        "psc-kerala"
+      ],
+      "questionText": "Consider the following statements about Gross Domestic Product (GDP):\n1. GDP is the total value of all final goods and services produced within the domestic territory of a country.\n2. GDP = Consumption + Investment + Government Spending + (Exports - Imports).",
+      "options": {
+        "a": "Both 1 and 2 are correct",
+        "b": "Only 1 is correct",
+        "c": "Only 2 is correct",
+        "d": "Neither 1 nor 2 is correct"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Both statements provide accurate definitions and formulas for GDP.",
+      "wrongFeedback": "Statement 1 is the standard definition, and statement 2 is the standard expenditure approach formula.",
+      "hint": "The expenditure formula for GDP is C + I + G + (X - M).",
+      "explanation": "Statement 1 is the standard definition of GDP: the market value of all final goods and services produced within a country's borders in a specific time period. Statement 2 represents the expenditure method of calculating GDP: GDP = C (Consumption) + I (Investment) + G (Government spending) + (X - M) (Net exports). Both are correct.",
+      "questionText_ml": "ജിഡിപിയെക്കുറിച്ചുള്ള (GDP) ഇനിപ്പറയുന്ന പ്രസ്‌താവനകൾ പരിഗണിക്കുക.\n1. രാജ്യത്തിന്റെ ആഭ്യന്തര അതിർത്തിക്കുള്ളിൽ ഉൽപ്പാദിപ്പിക്കുന്ന എല്ലാ അന്തിമ ചരക്കുകളുടെയും സേവനങ്ങളുടെയും മൊത്തത്തിലുള്ള മൂല്യമാണ് ജിഡിപി.\n2. ജിഡിപി = ഉപഭോഗം (Consumption) + നിക്ഷേപം (Investment) + സർക്കാർ ചെലവ് (Government Spending) + (കയറ്റുമതി - ഇറക്കുമതി).",
+      "options_ml": {
+        "a": "ഒന്നും രണ്ടും ശരിയാണ്",
+        "b": "ഒന്ന് മാത്രം ശരിയാണ്",
+        "c": "രണ്ട് മാത്രം ശരിയാണ്",
+        "d": "ഇവയൊന്നുമല്ല"
+      },
+      "correctFeedback_ml": "ശരി! ജിഡിപിയെക്കുറിച്ചുള്ള രണ്ട് പ്രസ്താവനകളും ശരിയാണ്.",
+      "wrongFeedback_ml": "ജിഡിപിയുടെ നിർവചനവും, അത് കണക്കാക്കുന്ന എക്സ്പെൻഡിച്ചർ രീതിയുടെ (Expenditure method) സമവാക്യവുമാണ് നൽകിയിരിക്കുന്നത്.",
+      "hint_ml": "C + I + G + (X - M) എന്നതാണ് ജിഡിപി കണക്കാക്കുന്ന പ്രധാന സമവാക്യം.",
+      "explanation_ml": "രണ്ട് പ്രസ്താവനകളും ശരിയാണ്. ഒരു സാമ്പത്തിക വർഷത്തിൽ രാജ്യത്തിന്റെ അതിർത്തിക്കുള്ളിൽ ഉത്പാദിപ്പിക്കപ്പെടുന്ന അന്തിമ സാധനങ്ങളുടെയും സേവനങ്ങളുടെയും ആകെ പണമൂല്യമാണ് മൊത്ത ആഭ്യന്തര ഉൽപ്പാദനം (GDP). ഇത് കണക്കാക്കാനുള്ള എക്സ്പെൻഡിച്ചർ രീതിയുടെ സമവാക്യമാണ് ജിഡിപി = ഉപഭോഗം + നിക്ഷേപം + സർക്കാർ ചെലവ് + അറ്റ കയറ്റുമതി (കയറ്റുമതി - ഇറക്കുമതി)."
+    },
+    {
+      "level": 4,
+      "order": 5,
+      "title": "Currency Notes in India",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "economics",
+        "currency",
+        "rbi",
+        "psc-kerala"
+      ],
+      "questionText": "Which of the following statements related to currency notes are correct?\n1. The Paper Currency Act of 1861 vested the power to issue currency notes with the Government of India.\n2. Australia was the first country to issue polymer bank notes.\n3. The Union Finance Ministry discontinued the one rupee note in 1994.\n4. RBI started issuing the Mahatma Gandhi series notes from 1996.",
+      "options": {
+        "a": "1 and 2 only",
+        "b": "2 and 3 only",
+        "c": "1, 2, and 4 only",
+        "d": "1, 2, 3, and 4"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! All four statements regarding currency history are factually correct.",
+      "wrongFeedback": "Australia pioneered polymer notes. The one-rupee note was indeed stopped in 1994 (reintroduced later in 2015). The Gandhi series started in 1996.",
+      "hint": "Every single statement provided here is a historical fact.",
+      "explanation": "1. The Paper Currency Act 1861 gave the British Indian government the monopoly to issue notes. 2. Australia introduced the first polymer banknotes in 1988 to prevent counterfeiting. 3. Printing of 1-rupee notes (signed by the Finance Secretary) was stopped in 1994 due to high printing costs (it was resumed in 2015). 4. The RBI introduced the Mahatma Gandhi series of banknotes in 1996 to replace the Lion Capital series.",
+      "questionText_ml": "കറൻസി നോട്ടുകളുമായി ബന്ധപ്പെട്ട താഴെ പറയുന്ന പ്രസ്‌താവനകൾ പരിശോധിച്ച് ശരിയായവ കണ്ടെത്തുക.\n1. കറൻസി നോട്ടുകൾ പുറത്തിറക്കാനുള്ള അധികാരം ഇന്ത്യാ ഗവൺമെൻ്റിൽ നിക്ഷിപ്‌തമാക്കിയ ആക്ട് ആണ് 1861-ലെ പേപ്പർ കറൻസി ആക്ട്.\n2. പോളിമർ ബാങ്ക് നോട്ട് ആദ്യമായി ഇറക്കിയത് ഓസ്ട്രേലിയയാണ്.\n3. 1994-ൽ കേന്ദ്ര ധനകാര്യ മന്ത്രാലയം ഒരു രൂപാ നോട്ട് അച്ചടിക്കുന്നത് നിർത്തലാക്കി.\n4. ആർ.ബി.ഐ മഹാത്മാഗാന്ധി സീരിസിലുള്ള നോട്ടുകൾ പുറത്തിറക്കി തുടങ്ങിയത് 1996 മുതലാണ്.",
+      "options_ml": {
+        "a": "1, 2 എന്നിവ മാത്രം",
+        "b": "2, 3 എന്നിവ മാത്രം",
+        "c": "1, 2, 4 എന്നിവ മാത്രം",
+        "d": "1, 2, 3, 4 എന്നിവ"
+      },
+      "correctFeedback_ml": "ശരി! നൽകിയിട്ടുള്ള നാല് പ്രസ്താവനകളും ചരിത്രപരമായി ശരിയാണ്.",
+      "wrongFeedback_ml": "ഈ നാല് പ്രസ്താവനകളും കറൻസി നോട്ടുകളുടെ ചരിത്രവുമായി ബന്ധപ്പെട്ട ശരിയായ വസ്തുതകളാണ്.",
+      "hint_ml": "നൽകിയിട്ടുള്ള എല്ലാ പ്രസ്താവനകളും കൃത്യമാണ്.",
+      "explanation_ml": "നാല് പ്രസ്താവനകളും ശരിയാണ്. 1) 1861-ലെ പേപ്പർ കറൻസി ആക്ട് പ്രകാരമാണ് ഗവൺമെന്റിന് നോട്ടിറക്കാൻ അധികാരം ലഭിച്ചത്. 2) വ്യാജ നോട്ടുകൾ തടയാൻ 1988-ൽ ഓസ്‌ട്രേലിയയാണ് ആദ്യമായി പോളിമർ നോട്ടുകൾ ഇറക്കിയത്. 3) അച്ചടി ചെലവ് കൂടിയതിനാൽ 1994-ൽ ഒരു രൂപ നോട്ടിന്റെ അച്ചടി നിർത്തിവച്ചു (2015-ൽ പുനരാരംഭിച്ചു). 4) 1996 മുതലാണ് ആർ.ബി.ഐ മഹാത്മാഗാന്ധി സീരിസ് നോട്ടുകൾ വിതരണത്തിൽ കൊണ്ടുവന്നത്."
+    },
+    {
+      "level": 5,
+      "order": 1,
+      "title": "Taxes Subsumed under GST",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "economics",
+        "gst",
+        "taxation",
+        "psc-kerala"
+      ],
+      "questionText": "Which of the following taxes were subsumed (replaced) by the Goods and Services Tax (GST)?\n1. Central Excise Duty\n2. Additional Customs Duty\n3. State VAT\n4. Purchase Tax\n5. Corporate Tax\n6. Securities Transaction Tax",
+      "options": {
+        "a": "1, 5, and 6 only",
+        "b": "2, 3, and 4 only",
+        "c": "1, 3, and 4 only",
+        "d": "1, 2, 3, and 4 only"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! GST absorbed indirect taxes like Excise, VAT, and Customs duties, but not direct taxes like Corporate Tax.",
+      "wrongFeedback": "GST only replaced indirect taxes. Corporate tax and Securities Transaction Tax are direct taxes.",
+      "hint": "Identify and exclude the direct taxes (taxes on income or financial assets) from the list.",
+      "explanation": "GST is an indirect tax that subsumed several existing indirect taxes to create a unified national market. It replaced Central Excise Duty, Service Tax, Additional Customs Duty, State VAT, Purchase Tax, Luxury Tax, etc. However, Corporate Tax (tax on company profits) and Securities Transaction Tax (tax on stock market trades) are direct taxes and were not replaced by GST.",
+      "questionText_ml": "ഇനിപ്പറയുന്നവയിൽ ഏതെല്ലാം നികുതികൾക്ക് പകരമാണ് ചരക്ക് സേവന നികുതി (ജി.എസ്.ടി) നിലവിൽ വന്നത്?\n1. കേന്ദ്ര എക്സൈസ് തീരുവ\n2. അഡീഷണൽ കസ്റ്റംസ് തീരുവ\n3. സ്റ്റേറ്റ് വാറ്റ്\n4. പർച്ചേഴ്‌സ് നികുതി\n5. കോർപ്പറേറ്റ് നികുതി\n6. സെക്യൂരിറ്റി ട്രാൻസാക്ഷൻ നികുതി",
+      "options_ml": {
+        "a": "1, 5, 6 എന്നിവ മാത്രം",
+        "b": "2, 3, 4 എന്നിവ മാത്രം",
+        "c": "1, 3, 4 എന്നിവ മാത്രം",
+        "d": "1, 2, 3, 4 എന്നിവ മാത്രം"
+      },
+      "correctFeedback_ml": "ശരി! പരോക്ഷ നികുതികൾ മാത്രമാണ് ജി.എസ്.ടിയിൽ ലയിപ്പിച്ചത്.",
+      "wrongFeedback_ml": "ജി.എസ്.ടി ഒരു പരോക്ഷ നികുതിയാണ്. അതിനാൽ പ്രത്യക്ഷ നികുതികളായ കോർപ്പറേറ്റ് നികുതിയും സെക്യൂരിറ്റി നികുതിയും ഇതിൽ ഉൾപ്പെടില്ല.",
+      "hint_ml": "വരുമാനത്തിന്മേൽ ചുമത്തുന്ന കോർപ്പറേറ്റ് നികുതി പോലുള്ള പ്രത്യക്ഷ നികുതികളെ പട്ടികയിൽ നിന്ന് ഒഴിവാക്കുക.",
+      "explanation_ml": "ഇന്ത്യയിലുണ്ടായിരുന്ന നിരവധി പരോക്ഷ നികുതികളെ ഒന്നാക്കി മാറ്റിക്കൊണ്ടാണ് ജി.എസ്.ടി (GST) കൊണ്ടുവന്നത്. കേന്ദ്ര എക്സൈസ് ഡ്യൂട്ടി, വാറ്റ് (VAT), പർച്ചേസ് നികുതി, വിനോദ നികുതി, സേവന നികുതി എന്നിവയെല്ലാം ഇതിൽ ലയിപ്പിച്ചു. എന്നാൽ കോർപ്പറേറ്റ് നികുതി (കമ്പനികളുടെ ലാഭത്തിന്മേലുള്ള നികുതി), സെക്യൂരിറ്റി ട്രാൻസാക്ഷൻ നികുതി (ഓഹരി ഇടപാടുകളിലെ നികുതി) എന്നിവ പ്രത്യക്ഷ നികുതികളായതിനാൽ അവ ജി.എസ്.ടിയിൽ ലയിപ്പിച്ചിട്ടില്ല."
+    },
+    {
+      "level": 5,
+      "order": 2,
+      "title": "Match Economic Plans & Authors",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "economics",
+        "economic-planning",
+        "psc-kerala"
+      ],
+      "questionText": "Evaluate the following statements connecting economic plans to their authors:\n1. Shriman Narayan Agarwal formulated the Gandhian Plan in 1944.\n2. Jayaprakash Narayan was the architect of the Sarvodaya Plan.\n3. J. C. Kumarappa was a key proponent of the Gandhian economy concept.",
+      "options": {
+        "a": "Only 2 is correct",
+        "b": "Only 1 and 3 are correct",
+        "c": "Only 1 and 2 are correct",
+        "d": "All 1, 2, and 3 are correct"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! All three statements regarding early economic planning in India are true.",
+      "wrongFeedback": "Review the history of pre-independence and early post-independence economic plans.",
+      "hint": "S.N. Agarwal wrote the Gandhian Plan, J.P. Narayan wrote the Sarvodaya Plan, and J.C. Kumarappa popularized 'Economy of Permanence'.",
+      "explanation": "1. Shriman Narayan Agarwal formulated the 'Gandhian Plan' in 1944 focusing on agriculture and village industries. 2. Jayaprakash Narayan published the 'Sarvodaya Plan' in 1950, inspired by Gandhi and Vinoba Bhave, focusing on decentralized planning. 3. J.C. Kumarappa, a close associate of Gandhi, pioneered rural economic development theories and is credited with formalizing Gandhian economics.",
+      "questionText_ml": "ചുവടെ നൽകിയിരിക്കുന്ന സാമ്പത്തിക പദ്ധതികളെയും വ്യക്തികളെയും കുറിച്ചുള്ള പ്രസ്‌താവനകളെ വിലയിരുത്തുക.\n1. ശ്രീമൻ നാരായൺ അഗർവാളാണ് 1944 ലെ ഗാന്ധിയൻ പദ്ധതിയുടെ (Gandhian Plan) ഉപജ്ഞാതാവ്.\n2. സർവ്വോദയ പദ്ധതിയുടെ (Sarvodaya Plan) ഉപജ്ഞാതാവ് ജയപ്രകാശ് നാരായണൻ ആണ്.\n3. ഗാന്ധിയൻ സമ്പദ് വ്യവസ്ഥ എന്ന ആശയത്തിൻറെ വക്താവ് ജെ.സി കുമരപ്പ ആണ്.",
+      "options_ml": {
+        "a": "2 മാത്രം ശരിയാണ്",
+        "b": "1, 3 മാത്രം ശരിയാണ്",
+        "c": "1, 2 മാത്രം ശരിയാണ്",
+        "d": "എല്ലാം ശരിയാണ്"
+      },
+      "correctFeedback_ml": "ശരി! മുൻകാല സാമ്പത്തിക പദ്ധതികളെക്കുറിച്ചുള്ള മൂന്ന് പ്രസ്താവനകളും ശരിയാണ്.",
+      "wrongFeedback_ml": "സ്വാതന്ത്ര്യത്തിനു മുൻപും പിൻപും ഇന്ത്യയിൽ അവതരിപ്പിച്ച പ്രധാന സാമ്പത്തിക പദ്ധതികളുടെ ഉപജ്ഞാതാക്കളാണ് ഇവർ.",
+      "hint_ml": "നൽകിയിട്ടുള്ള മൂന്ന് വ്യക്തികളും അവരുമായി ബന്ധപ്പെട്ട പദ്ധതികളും കൃത്യമാണ്.",
+      "explanation_ml": "മൂന്ന് പ്രസ്താവനകളും ശരിയാണ്. 1) ഗ്രാമീണ വ്യവസായങ്ങൾക്കും കൃഷിക്കും ഊന്നൽ നൽകി എസ്. എൻ അഗർവാൾ 1944-ൽ ഗാന്ധിയൻ പ്ലാൻ അവതരിപ്പിച്ചു. 2) വിനോബ ഭാവെയുടെ ആശയങ്ങളിൽ നിന്ന് പ്രചോദനമുൾക്കൊണ്ട് ജയപ്രകാശ് നാരായൺ 1950-ൽ സർവ്വോദയ പ്ലാൻ അവതരിപ്പിച്ചു. 3) ഗാന്ധിയൻ സാമ്പത്തിക ശാസ്ത്രത്തിന്റെ (Gandhian economics) പ്രധാന വക്താവായിരുന്നു ജെ.സി കുമരപ്പ."
+    },
+    {
+      "level": 5,
+      "order": 3,
+      "title": "Types of Economies",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "economics",
+        "economic-systems",
+        "psc-kerala"
+      ],
+      "questionText": "Consider the following pairs regarding economic systems:\n1. Capitalist Economy - Goods are distributed strictly on the basis of people's needs.\n2. Socialist Economy - The government decides how goods are to be produced and distributed.\n3. Mixed Economy - Both public and private sectors produce goods.\n\nWhich of the above pairs is INCORRECT?",
+      "options": {
+        "a": "1 only",
+        "b": "2 only",
+        "c": "2 and 3",
+        "d": "1 and 2 only"
+      },
+      "correctAnswer": "a",
+      "correctFeedback": "Correct! Pair 1 is incorrect. In a capitalist economy, goods are distributed based on purchasing power, not needs.",
+      "wrongFeedback": "Think about how capitalism works. Does it care about what people 'need', or what they can 'pay for'?",
+      "hint": "Capitalism is driven by profit and market forces, not by social needs.",
+      "explanation": "Pair 1 is incorrect because in a Capitalist economy, goods are produced and distributed based on market demand and people's purchasing power, not their needs. Distribution based on needs is a characteristic of a pure Communist/Socialist system. Pairs 2 and 3 correctly describe Socialist and Mixed economies, respectively.",
+      "questionText_ml": "സമ്പദ്‌വ്യവസ്ഥകളെക്കുറിച്ചുള്ള ഇനിപ്പറയുന്ന ജോഡികൾ പരിഗണിക്കുക:\n1. മുതലാളിത്ത സമ്പദ്വ്യവസ്ഥ (Capitalist) - ജനങ്ങളുടെ ആവശ്യത്തിന്റെ അടിസ്ഥാനത്തിലാണ് സാധനങ്ങൾ വിതരണം ചെയ്യുന്നത്.\n2. സോഷ്യലിസ്റ്റ് സമ്പദ്‌വ്യവസ്ഥ - ചരക്കുകൾ എങ്ങനെ നിർമ്മിക്കണമെന്നും വിതരണം ചെയ്യണമെന്നും സർക്കാർ തീരുമാനിക്കുന്നു.\n3. മിശ്ര സമ്പദ്വ്യവസ്ഥ (Mixed) - പൊതു-സ്വകാര്യ സ്ഥാപനങ്ങളാണ് ചരക്കുകൾ നിർമ്മിക്കുന്നത്.\n\nമേൽപ്പറഞ്ഞ ജോഡികളിൽ തെറ്റായത് ഏതാണ്?",
+      "options_ml": {
+        "a": "1 മാത്രം",
+        "b": "2 മാത്രം",
+        "c": "2 ഉം 3 ഉം",
+        "d": "1 ഉം 2 ഉം മാത്രം"
+      },
+      "correctFeedback_ml": "ശരി! ഒന്നാമത്തെ ജോഡി തെറ്റാണ്. മുതലാളിത്ത വ്യവസ്ഥയിൽ ഉൽപ്പന്നങ്ങൾ വിതരണം ചെയ്യുന്നത് ആളുകളുടെ ആവശ്യകത നോക്കിയല്ല, പണം നൽകാനുള്ള ശേഷി നോക്കിയാണ്.",
+      "wrongFeedback_ml": "മുതലാളിത്ത വ്യവസ്ഥ (Capitalism) ലാഭത്തെ അടിസ്ഥാനമാക്കിയുള്ളതാണ്. അവിടെ ആളുകളുടെ ആവശ്യങ്ങൾക്ക് (needs) പ്രാധാന്യമുണ്ടോ?",
+      "hint_ml": "ലാഭവും കമ്പോളവും നിയന്ത്രിക്കുന്ന വ്യവസ്ഥയാണ് മുതലാളിത്തം. ആവശ്യങ്ങൾ നോക്കി സാധനങ്ങൾ നൽകുന്നത് കമ്മ്യൂണിസ്റ്റ്/സോഷ്യലിസ്റ്റ് വ്യവസ്ഥയിലാണ്.",
+      "explanation_ml": "ജോഡി 1 തെറ്റാണ്: മുതലാളിത്ത (Capitalist) സമ്പദ്‌വ്യവസ്ഥയിൽ ഉൽപ്പന്നങ്ങളുടെ വിതരണം നടക്കുന്നത് കമ്പോളത്തിലെ ചോദനത്തിനും ആളുകളുടെ വാങ്ങൽ ശേഷിക്കും (purchasing power) അനുസരിച്ചാണ്, അല്ലാതെ അവരുടെ ആവശ്യങ്ങൾ (needs) പരിഗണിച്ചല്ല. ജോഡി 2 (സർക്കാർ നിയന്ത്രണം), ജോഡി 3 (പൊതു-സ്വകാര്യ പങ്കാളിത്തം) എന്നിവ ശരിയാണ്."
+    },
+    {
+      "level": 5,
+      "order": 4,
+      "title": "Gresham's Law and Economic Sectors",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "economics",
+        "principles",
+        "sectors",
+        "psc-kerala"
+      ],
+      "questionText": "Select the CORRECT statements from the following:\n1. The author of the principle 'Bad money drives good money out' is Thomas Gresham.\n2. Agriculture and mining are examples of the primary sector.\n3. Commerce and banking are examples of the secondary sector.",
+      "options": {
+        "a": "2 and 3 only",
+        "b": "2 only",
+        "c": "1 and 2 only",
+        "d": "1, 2, and 3"
+      },
+      "correctAnswer": "c",
+      "correctFeedback": "Correct! Statements 1 and 2 are true. Commerce and banking belong to the tertiary sector, not the secondary.",
+      "wrongFeedback": "Review the three sectors of the economy. Where do services like banking belong?",
+      "hint": "The secondary sector involves manufacturing. Banking is a service.",
+      "explanation": "Statement 1 is correct: Sir Thomas Gresham formulated Gresham's law ('Bad money drives out good'). Statement 2 is correct: Agriculture, forestry, and mining involve extraction of natural resources, making them part of the primary sector. Statement 3 is incorrect: Commerce and banking are services, so they belong to the tertiary (service) sector, not the secondary (manufacturing) sector.",
+      "questionText_ml": "താഴെ തന്നിരിക്കുന്നവയിൽ ശരിയായ പ്രസ്‌താവനകൾ തെരഞ്ഞെടുക്കുക:\n1. 'മോശം പണം നല്ല പണത്തെ പുറന്തള്ളുന്നു' (Bad money drives good money out) എന്ന നിയമത്തിൻ്റെ ഉപജ്ഞാതാവ് തോമസ് ഗ്രഷാമാണ്.\n2. കൃഷി, ഖനനം എന്നിവ പ്രാഥമിക മേഖലക്കുദാഹരണങ്ങളാണ്.\n3. വാണിജ്യം, ബാങ്കിങ് എന്നിവ ദ്വിതീയ മേഖലക്കുദാഹരണങ്ങളാണ്.",
+      "options_ml": {
+        "a": "2, 3 മാത്രം",
+        "b": "2 മാത്രം",
+        "c": "1, 2 മാത്രം",
+        "d": "1, 2, 3 എന്നിവ"
+      },
+      "correctFeedback_ml": "ശരി! 1, 2 പ്രസ്താവനകൾ ശരിയാണ്. ബാങ്കിംഗ് ഒരു സേവനമായതിനാൽ അത് തൃതീയ മേഖലയിലാണ് വരുന്നത്.",
+      "wrongFeedback_ml": "ബാങ്കിംഗ്, വാണിജ്യം തുടങ്ങിയ സേവനങ്ങൾ സമ്പദ്‌വ്യവസ്ഥയുടെ ഏത് മേഖലയിലാണ് (Primary, Secondary, Tertiary) വരുന്നത് എന്ന് ചിന്തിക്കുക.",
+      "hint_ml": "ദ്വിതീയ മേഖല (Secondary sector) നിർമ്മാണ വ്യവസായങ്ങളെ സൂചിപ്പിക്കുന്നു. ബാങ്കിംഗ് ഒരു സേവനമാണ്.",
+      "explanation_ml": "പ്രസ്താവന 1 ശരിയാണ്: ഗ്രഷാംസ് നിയമം (Gresham's Law) ആവിഷ്ക്കരിച്ചത് തോമസ് ഗ്രഷാം ആണ്. പ്രസ്താവന 2 ശരിയാണ്: പ്രകൃതിവിഭവങ്ങൾ നേരിട്ട് ചൂഷണം ചെയ്യുന്ന കൃഷി, ഖനനം, മത്സ്യബന്ധനം എന്നിവ പ്രാഥമിക മേഖലയിലാണ് (Primary sector). പ്രസ്താവന 3 തെറ്റാണ്: ബാങ്കിംഗ്, വാണിജ്യം തുടങ്ങിയവ സേവനങ്ങളായതിനാൽ അവ തൃതീയ മേഖലയിലാണ് (Tertiary sector) ഉൾപ്പെടുന്നത്. വ്യവസായങ്ങളാണ് ദ്വിതീയ മേഖല."
+    },
+    {
+      "level": 5,
+      "order": 5,
+      "title": "Sectoral Shift in Indian Economy",
+      "difficulty": "hard",
+      "points": 20,
+      "tags": [
+        "economics",
+        "employment",
+        "sectors",
+        "psc-kerala"
+      ],
+      "questionText": "Review the following statements about the Indian economy:\nI. Economic growth relies on the interdependence of the primary, secondary, and tertiary sectors.\nII. The agricultural sector still provides the highest number of employment opportunities in India.\nIII. A key feature of the Indian economy is the increase in employment in the secondary and tertiary sectors while employment in the primary sector decreases.",
+      "options": {
+        "a": "I only",
+        "b": "I and II only",
+        "c": "I and III only",
+        "d": "All I, II, and III are correct"
+      },
+      "correctAnswer": "d",
+      "correctFeedback": "Correct! All three statements accurately describe the structural transition of the Indian economy.",
+      "wrongFeedback": "Consider the current employment trends. Agriculture still employs the most people, but the trend is shifting towards services.",
+      "hint": "Even though agriculture's share in GDP has fallen, it remains the largest employer. Meanwhile, jobs in services and manufacturing are growing.",
+      "explanation": "All statements are correct. I. The three sectors are highly interdependent (e.g., industry needs raw materials from agriculture). II. Despite contributing less than 20% to the GDP, agriculture still employs the largest segment of the Indian workforce (around 40-45%). III. As the economy develops, there is a gradual structural shift: employment and GDP share in the primary sector decrease, while the secondary and tertiary sectors grow.",
+      "questionText_ml": "താഴെ തന്നിരിക്കുന്ന പ്രസ്‌താവനകൾ പരിശോധിക്കുക.\nI. പ്രാഥമിക, ദ്വിതീയ, തൃതീയ മേഖലകളുടെ പരസ്‌പര ബന്ധമാണ് സാമ്പത്തികവളർച്ചയ്ക്ക് ആധാരം.\nII. സമ്പദ്ഘടനയിലെ വിവിധ മേഖലകളിൽ കാർഷികമേഖലയാണ് ഇന്ത്യയിൽ ഇന്നും കൂടുതൽ തൊഴിലവസരങ്ങൾ പ്രദാനം ചെയ്യുന്നത്.\nIII. ദ്വിതീയ, തൃതീയ മേഖലകളിലെ തൊഴിലവസരങ്ങൾ കൂടി വരികയും പ്രാഥമികമേഖലയിലെ തൊഴിലവസരങ്ങൾ കുറഞ്ഞുവരികയും ചെയ്യുന്ന ഒരു സവിശേഷതയാണ് ഇന്ത്യൻ സമ്പദ്ഘടനയിൽ കാണുന്നത്.",
+      "options_ml": {
+        "a": "I മാത്രം",
+        "b": "I ഉം II ഉം",
+        "c": "I ഉം III ഉം മാത്രം",
+        "d": "എല്ലാം ശരിയാണ്"
+      },
+      "correctFeedback_ml": "ശരി! ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥയുടെ ഘടനാപരമായ മാറ്റത്തെക്കുറിച്ചുള്ള ഈ മൂന്ന് പ്രസ്താവനകളും ശരിയാണ്.",
+      "wrongFeedback_ml": "ജിഡിപിയിലെ പങ്ക് കുറഞ്ഞെങ്കിലും, ഇന്ത്യയിൽ ഇപ്പോഴും ഏറ്റവും കൂടുതൽ ആളുകൾ തൊഴിൽ ചെയ്യുന്നത് കാർഷിക മേഖലയിലാണെന്ന കാര്യം ഓർക്കുക.",
+      "hint_ml": "ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ ഇപ്പോൾ കാർഷിക മേഖലയിൽ നിന്ന് സേവന-വ്യവസായ മേഖലകളിലേക്ക് മാറിക്കൊണ്ടിരിക്കുകയാണ്, എങ്കിലും ഏറ്റവും കൂടുതൽ തൊഴിൽ നൽകുന്നത് ഇപ്പോഴും കൃഷിയാണ്.",
+      "explanation_ml": "മൂന്ന് പ്രസ്താവനകളും ശരിയാണ്. I. മൂന്ന് മേഖലകളും പരസ്പരം ആശ്രയിച്ചാണ് നിലനിൽക്കുന്നത് (ഉദാഹരണത്തിന്, വ്യവസായങ്ങൾക്ക് അസംസ്കൃത വസ്തുക്കൾ നൽകുന്നത് കൃഷിയാണ്). II. ജിഡിപിയിൽ കാർഷിക മേഖലയുടെ പങ്ക് കുറവാണെങ്കിലും, ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ ആളുകൾക്ക് (40 ശതമാനത്തിലധികം) തൊഴിൽ നൽകുന്നത് ഇപ്പോഴും കാർഷിക മേഖലയാണ്. III. രാജ്യം വികസിക്കുന്നതിനനുസരിച്ച് കൃഷിയിലെ തൊഴിലവസരങ്ങൾ കുറയുകയും വ്യവസായ-സേവന മേഖലകളിലെ അവസരങ്ങൾ വർദ്ധിക്കുകയും ചെയ്യുന്നതാണ് ഇപ്പോഴത്തെ പ്രവണത."
+    }
+  ]
+}

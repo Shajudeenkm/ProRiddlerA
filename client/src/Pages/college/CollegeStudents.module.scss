@@ -1,0 +1,377 @@
+// client/src/Pages/college/CollegeStudents.module.scss
+
+@use '@/styles/variables' as v;
+
+.wrapper {
+  background: var(--color-bg-alt);
+  min-height: calc(100vh - 64px);
+  padding: 40px 20px;
+
+  @media (max-width: v.$bp-md) { padding: 28px 16px; }
+  @media (max-width: v.$bp-sm) { padding: 20px 12px; }
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ─── Page header ────────────────────────────────────── */
+.pageHeader {
+  margin-bottom: 24px;
+
+  h1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: clamp(1.3rem, 3vw, 1.8rem);
+    font-weight: 700;
+    color: var(--color-text);
+    margin: 0 0 6px;
+  }
+}
+
+.subtitle {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* ─── Tabs ────────────────────────────────────────────── */
+.tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid var(--color-border);
+  margin-bottom: 20px;
+  background: var(--color-card);
+  border-radius: v.$radius-md v.$radius-md 0 0;
+  padding: 0 8px;
+  box-shadow: var(--shadow-sm);
+}
+
+.tab,
+.tabActive {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 24px;
+  background: transparent;
+  border: none;
+  font-family: v.$font-primary;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  transition: v.$transition;
+  min-height: 44px;
+
+  &:hover { color: var(--color-text); }
+
+  @media (max-width: v.$bp-sm) { padding: 12px 16px; font-size: 0.82rem; }
+}
+
+.tabActive {
+  color: v.$color-primary;
+  border-bottom-color: v.$color-primary;
+}
+
+.tabBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  background: v.$color-primary;
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  border-radius: 999px;
+}
+
+/* ─── Search bar ─────────────────────────────────────── */
+.searchBar {
+  position: relative;
+  margin-bottom: 16px;
+  max-width: 400px;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+
+.searchBar input {
+  width: 100%;
+  padding: 10px 36px 10px 38px;
+  border: 1.5px solid var(--color-border);
+  border-radius: v.$radius-md;
+  font-family: v.$font-primary;
+  font-size: 0.875rem;
+  color: var(--color-text);
+  background: var(--color-input-bg);
+  transition: v.$transition;
+  box-sizing: border-box;
+
+  &:focus {
+    outline: none;
+    border-color: v.$color-secondary;
+    background: var(--color-card);
+  }
+}
+
+.clearSearch {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  display: flex;
+  padding: 4px;
+  border-radius: 50%;
+  transition: v.$transition;
+
+  &:hover { color: var(--color-text); background: var(--color-bg-alt); }
+}
+
+/* ─── Table ──────────────────────────────────────────── */
+.tableWrap {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: v.$radius-lg;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+
+  th {
+    background: var(--color-bg-alt);
+    color: var(--color-text-muted);
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--color-border);
+    white-space: nowrap;
+  }
+
+  td {
+    padding: 14px 16px;
+    color: var(--color-text);
+    font-size: 0.875rem;
+    border-bottom: 1px solid var(--color-border);
+    vertical-align: middle;
+  }
+
+  tbody tr {
+    transition: background 0.15s;
+
+    &:hover td { background: var(--color-bg-alt); }
+    &:last-child td { border-bottom: none; }
+  }
+}
+
+/* ─── User cell ──────────────────────────────────────── */
+.userCell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.userName {
+  font-weight: 600;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: v.$color-secondary;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  overflow: hidden;
+
+  img { width: 100%; height: 100%; object-fit: cover; }
+}
+
+.avatarSm {
+  width: 28px;
+  height: 28px;
+  font-size: 0.75rem;
+  background: v.$color-primary;
+}
+
+.emailCell {
+  color: var(--color-text-muted) !important;
+  font-size: 0.82rem !important;
+}
+
+.messageCell {
+  font-size: 0.82rem !important;
+  color: var(--color-text-muted) !important;
+  max-width: 200px;
+
+  em {
+    font-style: italic;
+    color: var(--color-text-light);
+  }
+}
+
+.dateCell {
+  color: var(--color-text-muted) !important;
+  font-size: 0.82rem !important;
+  white-space: nowrap;
+}
+
+.muted {
+  color: var(--color-text-muted);
+  font-size: 0.82rem;
+}
+
+/* ─── Action buttons ─────────────────────────────────── */
+.actionBtns {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.approveBtn,
+.rejectBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: v.$radius-sm;
+  font-family: v.$font-primary;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: v.$transition;
+  min-height: 32px;
+  white-space: nowrap;
+
+  &:disabled { opacity: 0.5; cursor: not-allowed; }
+}
+
+.approveBtn {
+  background: rgba(40, 167, 69, 0.12);
+  color: #28a745;
+
+  &:hover:not(:disabled) { background: #28a745; color: #fff; }
+}
+
+.rejectBtn {
+  background: rgba(220, 53, 69, 0.12);
+  color: v.$color-error;
+
+  &:hover:not(:disabled) { background: v.$color-error; color: #fff; }
+}
+
+/* ─── Status chips ───────────────────────────────────── */
+.activeChip {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  background: rgba(40, 167, 69, 0.12);
+  color: #28a745;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+/* ─── Empty ──────────────────────────────────────────── */
+.empty {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: v.$radius-lg;
+  padding: 60px 20px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+
+  p { color: var(--color-text-muted); font-size: 0.95rem; margin: 0; }
+}
+
+.emptyIcon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 12px;
+}
+
+/* ─── Loading wrap ───────────────────────────────────── */
+.loadingWrap {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: v.$radius-lg;
+  padding: 40px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ─── Pagination ─────────────────────────────────────── */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+
+  span { color: var(--color-text-muted); font-size: 0.875rem; }
+}
+
+.pageBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 16px;
+  border: 1.5px solid var(--color-border);
+  border-radius: v.$radius-sm;
+  background: var(--color-card);
+  font-family: v.$font-primary;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-text);
+  cursor: pointer;
+  transition: v.$transition;
+  min-height: 40px;
+
+  &:hover:not(:disabled) {
+    background: v.$color-secondary;
+    color: #fff;
+    border-color: v.$color-secondary;
+  }
+
+  &:disabled { opacity: 0.4; cursor: not-allowed; }
+}
+
+/* ─── No college ─────────────────────────────────────── */
+.noCollege {
+  text-align: center;
+  padding: 80px 20px;
+
+  h2 { color: var(--color-text); margin-bottom: 8px; }
+  p  { color: var(--color-text-muted); }
+}
